@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T22:56:27.091951+00:00",
-  "updated_fmt": "29 November 2026 om 22:56",
+  "updated": "2026-11-30T03:51:44.949735+00:00",
+  "updated_fmt": "30 November 2026 om 03:51",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 29 Nov 2026 22:56 UTC",
+      "note": "bol.com — gescraped 30 Nov 2026 03:51 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 29 Nov 2026 22:56 UTC",
+      "note": "amazon.nl — gescraped 30 Nov 2026 03:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -715,11 +715,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "L'Oréal Paris Infaillible 3-second Setting Mist | Fixeermist zorgt voor een lang",
+          "n": "Neutrogena Hydro Boost Aqua Gel 50 ml | vochtinbrengende gel, vochtinbrengende c",
           "c": "Algemeen"
         },
         {
-          "n": "Philips Tower Elektrische Kachel 5000 Serie, 2000W, 60° Oscillatie, Zwart | Tot ",
+          "n": "Philips 5000 Series Connected Torenkachel, 2000 W, Donkergrijs | 50% energiebesp",
           "c": "Algemeen"
         },
         {
@@ -731,15 +731,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "Stanley 1913 Classic Legendary Thermal Flask",
-          "c": "Algemeen"
-        },
-        {
           "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
           "c": "Algemeen"
         },
         {
-          "n": "Philips Luchtreiniger 600 Serie - 2-laags HEPA filtratie, Ultrastil, | Energiezu",
+          "n": "Stanley 1913 Classic Legendary Thermal Flask",
+          "c": "Algemeen"
+        },
+        {
+          "n": "BOSKA Kaasschaaf Monaco+ - Premium schaaf - Multifunctionele kaasschaaf - Geschi",
           "c": "Algemeen"
         },
         {
@@ -760,14 +760,6 @@
         },
         {
           "n": "The Best of Sade",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Greatest Hits [Vinyl LP]",
-          "c": "Algemeen"
-        },
-        {
-          "n": "A Dictionary of Color Combinations",
           "c": "Algemeen"
         },
         {
@@ -815,11 +807,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "SANDISK Extreme microSD kaart 128 GB + adapter, tot 190 MB/s lezen | UHS-I, V30,",
+          "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
+          "n": "SANDISK Extreme microSD kaart 128 GB + adapter, tot 190 MB/s lezen | UHS-I, V30,",
           "c": "Elektronica"
         },
         {
@@ -831,11 +823,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "TP-Link 8-poorts Desktop Gigabit Switch, 8 10/100 / 1000M RJ45-poorten, metalen ",
+          "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 2M | Alum",
           "c": "Elektronica"
         },
         {
-          "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 2M | Alum",
+          "n": "TP-Link 8-poorts Desktop Gigabit Switch, 8 10/100 / 1000M RJ45-poorten, metalen ",
           "c": "Elektronica"
         },
         {
@@ -847,11 +839,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Anker 735 Oplader (Nano II), 65W, PPS, 3-Poorts, Opvouwbaar | Compact, voor MacB",
+          "n": "INIU Power Bank 20000mAh, Klein 45W PD Snel Opladen Externe Batterij | met Geïnt",
           "c": "Elektronica"
         },
         {
-          "n": "INIU Power Bank 20000mAh, Klein 45W PD Snel Opladen Externe Batterij | met Geïnt",
+          "n": "Anker 735 Oplader (Nano II), 65W, PPS, 3-Poorts, Opvouwbaar | Compact, voor MacB",
           "c": "Elektronica"
         },
         {
@@ -869,6 +861,14 @@
         {
           "n": "WD Red Plus 4TB NAS 3.5\" Interne Harde Schijf - 5400 RPM, SATA 6Gb/s",
           "c": "Elektronica"
+        },
+        {
+          "n": "Logitech Desk Mat - Studio Series, multifunctionele grote bureauonderlegger, ver",
+          "c": "Elektronica"
+        },
+        {
+          "n": "JETech Privacy Screen Protector voor iPhone 17 Pro, 2 Stuks | Anti-Gluren Scherm",
+          "c": "Elektronica"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 29 Nov 2026 22:56 UTC",
+      "note": "amazon.com.be — gescraped 30 Nov 2026 03:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1126,6 +1126,30 @@
       ],
       "bestsellers": [
         {
+          "n": "Flintronic Thermometer, hygrometer, binnen, kleine thermometer, digitale hygrome",
+          "c": "Algemeen"
+        },
+        {
+          "n": "SONOFF SNZB-02DR2 AirGuard TH, Zigbee-sensor voor binnentemperatuur en vochtighe",
+          "c": "Algemeen"
+        },
+        {
+          "n": "NOKLEAD Hygrometer, indoor thermometer, digitale kantoorthermometer met temperat",
+          "c": "Algemeen"
+        },
+        {
+          "n": "LAMUNI Beschermhoes voor tuinmeubelen, 420D Oxford-stof, afdekzeil voor tuintafe",
+          "c": "Algemeen"
+        },
+        {
+          "n": "PIC Voedselmottenbescherming – 12 x feromonenval voor keuken en kast | Vrij van ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Lifetime Lange tafel Tyrell inklapbaar, 183 x 76 x 74 cm, bont",
+          "c": "Algemeen"
+        },
+        {
           "n": "Calvin Klein Lot de 3 caleçons pour homme",
           "c": "Algemeen"
         },
@@ -1146,31 +1170,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "adidas Cushioned Sportswear Crew Socks 3 paar sokken uniseks (1 stuk)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Flintronic Thermometer, hygrometer, binnen, kleine thermometer, digitale hygrome",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SONOFF SNZB-02DR2 AirGuard TH, Zigbee-sensor voor binnentemperatuur en vochtighe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "NOKLEAD Hygrometer, indoor thermometer, digitale kantoorthermometer met temperat",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Lifetime Lange tafel Tyrell inklapbaar, 183 x 76 x 74 cm, bont",
-          "c": "Algemeen"
-        },
-        {
-          "n": "LAMUNI Beschermhoes voor tuinmeubelen, 420D Oxford-stof, afdekzeil voor tuintafe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "PIC Voedselmottenbescherming – 12 x feromonenval voor keuken en kast | Vrij van ",
+          "n": "Ice-Watch - ICE Smart Junior 3.0 Find My Blue - Geolokaliseerbare blauwe smartwa",
           "c": "Algemeen"
         },
         {
@@ -1202,11 +1202,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "DREAME L50 Ultra AE-A Robotstofzuiger, 100 °C, 28.000 Pa | Dieptereiniging van h",
+          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
           "c": "Algemeen"
         },
         {
-          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
+          "n": "DREAME L50 Ultra AE-A Robotstofzuiger, 100 °C, 28.000 Pa | Dieptereiniging van h",
           "c": "Algemeen"
         },
         {
@@ -1262,11 +1262,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Duracell AA Plus Alkaline Batterijen (Verpakking van 24) 1,5V, LR06 | Gaan tot 1",
+          "n": "Duracell Specialty 2032 Lithium-knoopcelbatterij 3V, verpakking van 4 stuks (DL2",
           "c": "Elektronica"
         },
         {
-          "n": "Duracell Specialty 2032 Lithium-knoopcelbatterij 3V, verpakking van 4 stuks (DL2",
+          "n": "Duracell AA Plus Alkaline Batterijen (Verpakking van 24) 1,5V, LR06 | Gaan tot 1",
           "c": "Elektronica"
         },
         {
@@ -1274,11 +1274,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Apple EarPods (USB-C)​​​​​​​",
+          "n": "TOCOL Beschermhoes voor iPhone 18 Pro Max, compatibel met MagSafe | Geïntegreerd",
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL Beschermhoes voor iPhone 18 Pro Max, compatibel met MagSafe | Geïntegreerd",
+          "n": "Apple EarPods (USB-C)​​​​​​​",
           "c": "Elektronica"
         },
         {
@@ -1298,19 +1298,15 @@
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Kindle 16 GB (nieuwste generatie), nu dunner, lichter en sneller, scherm ",
-          "c": "Elektronica"
-        },
-        {
           "n": "Fujifilm INSTAX Mini WW 2 Fuji 16386016 MINI Instant Film geschikt voor polaroid",
           "c": "Elektronica"
         },
         {
-          "n": "VARTA AA-batterijen, 40 stuks, Industrial Pro, alkalinebatterij, 1,5 V, opbergpa",
+          "n": "Amazon Kindle 16 GB (nieuwste generatie), nu dunner, lichter en sneller, scherm ",
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
+          "n": "VARTA AA-batterijen, 40 stuks, Industrial Pro, alkalinebatterij, 1,5 V, opbergpa",
           "c": "Elektronica"
         },
         {
@@ -1319,6 +1315,10 @@
         },
         {
           "n": "Amazon Basics 36 x 1,5 V krachtige AAA alkalinebatterijen (uiterlijk kan variëre",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
           "c": "Elektronica"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 29 Nov 2026 22:56 UTC",
+      "note": "amazon.de — gescraped 30 Nov 2026 03:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1517,7 +1517,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD1835USD1835",
+          "n": "3 aanbiedingen vanUSD1835USD1835",
           "c": "Algemeen"
         },
         {
@@ -1545,11 +1545,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "roborock Qrevo EdgeT Robotstofzuiger met dweilfunctie, 18.500 Pa zuigkracht | Du",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD43951USD43951",
+          "n": "6 aanbiedingen vanUSD989USD989",
           "c": "Algemeen"
         },
         {
@@ -1573,7 +1569,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "6 aanbiedingen vanUSD2124USD2124",
+          "n": "6 aanbiedingen vanUSD2233USD2233",
           "c": "Algemeen"
         },
         {
@@ -1641,7 +1637,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "16 aanbiedingen vanUSD1961USD1961",
+          "n": "USD 16,48",
           "c": "Algemeen"
         },
         {
@@ -1701,15 +1697,19 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD2082USD2082",
-          "c": "Algemeen"
-        },
-        {
           "n": "medicube Zero Pore Pad 2.0 Peeling Tonerpads voor poriënverzorging | Dubbelzijdi",
           "c": "Algemeen"
         },
         {
           "n": "11 aanbiedingen vanUSD2966USD2966",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD2082USD2082",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Mixa Urea Cica Repair Crème voor droge, ruwe en oneffen huid, 400 ml | Met 10% u",
           "c": "Algemeen"
         }
       ]
