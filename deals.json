@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T16:21:23.530211+00:00",
-  "updated_fmt": "30 November 2026 om 16:21",
+  "updated": "2026-12-01T07:23:08.182838+00:00",
+  "updated_fmt": "1 December 2026 om 07:23",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 30 Nov 2026 16:21 UTC",
+      "note": "bol.com — gescraped 1 Dec 2026 07:23 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 30 Nov 2026 16:21 UTC",
+      "note": "amazon.nl — gescraped 1 Dec 2026 07:23 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -707,15 +707,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "DREAME L50 Ultra AE-A robotzuigers, 100 °C zelfreiniging, 28.000 Pa | Diepterein",
-          "c": "Algemeen"
-        },
-        {
           "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
           "c": "Algemeen"
         },
         {
           "n": "Philips PowerPro Compact Stofzuiger - Zakloos, H13 HEPA-filter | 900 W zuigkrach",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DREAME L50 Ultra AE-A robotzuigers, 100 °C zelfreiniging, 28.000 Pa | Diepterein",
           "c": "Algemeen"
         },
         {
@@ -759,35 +759,35 @@
           "c": "Algemeen"
         },
         {
-          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
-          "c": "Algemeen"
-        },
-        {
           "n": "Amazon Echo Show 8 (nieuwste generatie), kleurrijk HD-scherm van 8,7 inch met ru",
           "c": "Algemeen"
         },
         {
-          "n": "Oral-B iO Series Gentle Care Zwart, Originele opzetborstels, voor gevoelig tandv",
+          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
           "c": "Algemeen"
         },
         {
-          "n": "Page wc papier - Compleet Schoon - 96 rollen - Voordeelverpakking",
+          "n": "Christmas",
           "c": "Algemeen"
         },
         {
-          "n": "Oral-B iO2 Night Black Elektrische Tandenborstel, 1 Opzetborstel, 1 Reisetui, 1 ",
+          "n": "Thriller",
           "c": "Algemeen"
         },
         {
-          "n": "Page® Fris en Schoon (Compleet Schoon) - Vochtig Toiletpapier doorspoelbare - 45",
+          "n": "The Best of Sade",
           "c": "Algemeen"
         },
         {
-          "n": "Oral-B Pro Cross Action Zwart Opzetborstels, Set Van 12, Past In Brievenbus",
+          "n": "Songs in the Key of Life",
           "c": "Algemeen"
         },
         {
-          "n": "Philips Sonicare W2 Optimal White, originele opzetborstels ter vervanging, zwart",
+          "n": "Back to Black",
+          "c": "Algemeen"
+        },
+        {
+          "n": "A Dictionary of Color Combinations",
           "c": "Algemeen"
         },
         {
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 30 Nov 2026 16:21 UTC",
+      "note": "amazon.com.be — gescraped 1 Dec 2026 07:23 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1126,6 +1126,30 @@
       ],
       "bestsellers": [
         {
+          "n": "Flintronic Thermometer, hygrometer, binnen, kleine thermometer, digitale hygrome",
+          "c": "Algemeen"
+        },
+        {
+          "n": "SONOFF SNZB-02DR2 AirGuard TH, Zigbee-sensor voor binnentemperatuur en vochtighe",
+          "c": "Algemeen"
+        },
+        {
+          "n": "NOKLEAD Hygrometer, indoor thermometer, digitale kantoorthermometer met temperat",
+          "c": "Algemeen"
+        },
+        {
+          "n": "LAMUNI Beschermhoes voor tuinmeubelen, 420D Oxford-stof, afdekzeil voor tuintafe",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Lifetime Lange tafel Tyrell inklapbaar, 183 x 76 x 74 cm, bont",
+          "c": "Algemeen"
+        },
+        {
+          "n": "PIC Anti-mottenval voor levensmiddelen – 12 x feromonenval voor keuken en | Vrij",
+          "c": "Algemeen"
+        },
+        {
           "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
           "c": "Algemeen"
         },
@@ -1150,7 +1174,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Calvin Klein Lot de 3 caleçons pour homme",
+          "n": "Calvin Klein Set van 3 boxershorts voor heren",
           "c": "Algemeen"
         },
         {
@@ -1171,30 +1195,6 @@
         },
         {
           "n": "Skechers Uno Stand On Air Sneakers voor heren | Skech-Air vrijetijdsschoenen, lu",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Flintronic Thermometer, hygrometer, binnen, kleine thermometer, digitale hygrome",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SONOFF SNZB-02DR2 AirGuard TH, Zigbee-sensor voor binnentemperatuur en vochtighe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "NOKLEAD Hygrometer, indoor thermometer, digitale kantoorthermometer met temperat",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Lifetime Lange tafel Tyrell inklapbaar, 183 x 76 x 74 cm, bont",
-          "c": "Algemeen"
-        },
-        {
-          "n": "LAMUNI Beschermhoes voor tuinmeubelen, 420D Oxford-stof, afdekzeil voor tuintafe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "PIC Anti-mottenval voor levensmiddelen – 12 x feromonenval voor keuken en | Vrij",
           "c": "Algemeen"
         },
         {
@@ -1278,11 +1278,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Apple AirTag (2e generatie): tracker voor sleutelhangers, portemonnee en meer; l",
+          "n": "TOCOL Beschermhoes voor iPhone 17 Pro, compatibel met MagSafe, blauw | Geïntegre",
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL Beschermhoes voor iPhone 17 Pro, compatibel met MagSafe, blauw | Geïntegre",
+          "n": "Apple AirTag (2e generatie): tracker voor sleutelhangers, portemonnee en meer; l",
           "c": "Elektronica"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 30 Nov 2026 16:21 UTC",
+      "note": "amazon.de — gescraped 1 Dec 2026 07:23 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1513,11 +1513,59 @@
       ],
       "bestsellers": [
         {
+          "n": "TP-Link Tapo Smart wifi-stopcontact P110 met energieverbruikregeling, smart home",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 9,18",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Tapo P100 WLAN Smart stopcontact, 4 stuks, Smart Home wifi-stopcontact, Alexa ac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 7,84/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Fischer Duopower Plug",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 0,04/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Ring Outdoor camera 2K, buitencamera, batterij (nieuwste generatie), eenvoudige ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD10943USD10943",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Hama Stekkerdoos 3-voudig, kabel 1,4 m, GS-getest | Meervoudig stopcontact wit m",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 5,50",
+          "c": "Algemeen"
+        },
+        {
+          "n": "100 x ARNOMED® wegwerphandschoenen, zwart, nitril handschoenen, maat L | Wegwerp",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD930USD930",
+          "c": "Algemeen"
+        },
+        {
           "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD1835USD1835",
+          "n": "4 aanbiedingen vanUSD1828USD1828",
           "c": "Algemeen"
         },
         {
@@ -1525,7 +1573,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 129,26",
+          "n": "USD 171,47",
           "c": "Algemeen"
         },
         {
@@ -1533,11 +1581,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD3858USD3858",
+          "n": "1 aanbieding voorUSD6007USD6007",
           "c": "Algemeen"
         },
         {
-          "n": "6 aanbiedingen vanUSD989USD989",
+          "n": "4 aanbiedingen vanUSD1194USD1194",
           "c": "Algemeen"
         },
         {
@@ -1545,15 +1593,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD21965USD21965",
+          "n": "2 aanbiedingen vanUSD26260USD26260",
           "c": "Algemeen"
         },
         {
-          "n": "roborock Qrevo S Pro Set robotstofzuiger met dweilfunctie, 18.500 Pa | Verbeterd",
+          "n": "Swiffer Stofmagneet-navulverpakking, 25er comfortpakket (5 x 5 doeken) | Vangt s",
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD35534USD35534",
+          "n": "(USD 0,74/eenheid)",
           "c": "Algemeen"
         },
         {
@@ -1561,15 +1609,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1228USD1228",
-          "c": "Algemeen"
-        },
-        {
-          "n": "adidas Adilette Aqua Slideslippers, uniseks",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 11,81",
+          "n": "2 aanbiedingen vanUSD1531USD1531",
           "c": "Algemeen"
         },
         {
@@ -1577,7 +1617,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "6 aanbiedingen vanUSD2961USD2961",
+          "n": "6 aanbiedingen vanUSD2949USD2949",
+          "c": "Algemeen"
+        },
+        {
+          "n": "adidas Adilette Aqua Slideslippers, uniseks",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 14,71",
           "c": "Algemeen"
         },
         {
@@ -1585,7 +1633,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 12,75",
+          "n": "USD 12,70",
           "c": "Algemeen"
         },
         {
@@ -1593,7 +1641,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD2851USD2851",
+          "n": "2 aanbiedingen vanUSD4372USD4372",
           "c": "Algemeen"
         },
         {
@@ -1601,11 +1649,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD1076USD1076",
+          "n": "1 aanbieding voorUSD1531USD1531",
           "c": "Algemeen"
         },
         {
-          "n": "USD 12,92",
+          "n": "USD 12,87",
           "c": "Algemeen"
         },
         {
@@ -1613,7 +1661,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 16,43",
+          "n": "USD 16,36",
           "c": "Algemeen"
         },
         {
@@ -1621,7 +1669,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 20,53",
+          "n": "USD 20,44",
           "c": "Algemeen"
         },
         {
@@ -1629,15 +1677,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 14,77",
-          "c": "Algemeen"
-        },
-        {
           "n": "GUINNESS WORLD RECORDS 2027: Das beliebte Rekorde-Buch für Kinder und Erwachsene",
           "c": "Algemeen"
         },
         {
-          "n": "USD 25,67",
+          "n": "USD 25,57",
           "c": "Algemeen"
         },
         {
@@ -1645,7 +1689,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1647USD1647",
+          "n": "2 aanbiedingen vanUSD1641USD1641",
           "c": "Algemeen"
         },
         {
@@ -1653,11 +1697,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "(USD 716,51/l)",
+          "n": "(USD 845,88/l)",
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD2082USD2082",
+          "n": "4 aanbiedingen vanUSD2074USD2074",
           "c": "Algemeen"
         },
         {
@@ -1665,51 +1709,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "11 aanbiedingen vanUSD2966USD2966",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Boss Bottled Eau de Toilette für Männer",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD4217USD4217",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Mixa Urea Cica Repair Crème voor droge, ruwe en oneffen huid, 400 ml | Met 10% u",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 12,34/l)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SALCAR 2 m kerstboomverlichting met ring en 8 slingers, warmwit | Voor kerstbome",
-          "c": "Algemeen"
-        },
-        {
-          "n": "16 aanbiedingen vanUSD1961USD1961",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD620USD620",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1757USD1757",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Schuerzenfabrik E10 puntige kaars 34V 3W 10 stuks lichtboog vervangende lampen g",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3 aanbiedingen vanUSD933USD933",
+          "n": "11 aanbiedingen vanUSD2954USD2954",
           "c": "Algemeen"
         }
       ]
