@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T09:03:13.263849+00:00",
-  "updated_fmt": "4 December 2026 om 09:03",
+  "updated": "2026-12-04T19:29:58.445332+00:00",
+  "updated_fmt": "4 December 2026 om 19:29",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 4 Dec 2026 09:03 UTC",
+      "note": "bol.com — gescraped 4 Dec 2026 19:29 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 4 Dec 2026 09:03 UTC",
+      "note": "amazon.nl — gescraped 4 Dec 2026 19:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 4 Dec 2026 09:03 UTC",
+      "note": "amazon.com.be — gescraped 4 Dec 2026 19:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1170,22 +1170,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Lexibook, Stitch & Angel Nachtlampje, RL800D1 | Geluiden en melodieën, LCD-displ",
-          "c": "Algemeen"
-        },
-        {
           "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
           "c": "Algemeen"
         },
@@ -1199,6 +1183,22 @@
         },
         {
           "n": "Caffè Borbone koffiepad, composteerbaar, recyclebaar, blauw, 100 dranken, ESE-sy",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Lexibook, Stitch & Angel Nachtlampje, RL800D1 | Geluiden en melodieën, LCD-displ",
           "c": "Algemeen"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 4 Dec 2026 09:03 UTC",
+      "note": "amazon.de — gescraped 4 Dec 2026 19:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1517,15 +1517,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1517USD1517",
-          "c": "Algemeen"
-        },
-        {
           "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,81",
           "c": "Algemeen"
         },
         {
@@ -1533,15 +1525,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 26,39",
-          "c": "Algemeen"
-        },
-        {
           "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD3249USD3249",
           "c": "Algemeen"
         },
         {
@@ -1549,15 +1533,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 16,31",
-          "c": "Algemeen"
-        },
-        {
           "n": "Dedoles lustige Socken Unisex Damen Herren Kinder Baumwolle coole Designs | kleu",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1105USD1105",
           "c": "Algemeen"
         },
         {
@@ -1565,15 +1541,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD1811USD1811",
-          "c": "Algemeen"
-        },
-        {
           "n": "Jacobson jersey hoeslaken, katoen, antraciet, 140x200 - 160x200 cm",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1192USD1192",
           "c": "Algemeen"
         },
         {
@@ -1581,19 +1549,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD5954USD5954",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD1124USD1124",
-          "c": "Algemeen"
-        },
-        {
           "n": "Philips Pluisscheerapparaat, blauw, 2 hoogte-instellingen | 8800 tpm, 3 maasmate",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 8,19/eenheid)",
           "c": "Algemeen"
         },
         {
@@ -1601,19 +1557,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 34,62",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 12,76",
-          "c": "Algemeen"
-        },
-        {
           "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,22",
           "c": "Algemeen"
         },
         {
@@ -1621,15 +1565,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 20,26",
-          "c": "Algemeen"
-        },
-        {
           "n": "Schüttel den Weihnachtsbaum. Ein Weihnachts-Mitmachbuch zum Schütteln, Schaukeln",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 10,13",
           "c": "Algemeen"
         },
         {
@@ -1637,15 +1573,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 26,36",
-          "c": "Algemeen"
-        },
-        {
           "n": "Maybelline New York Black Mascara voor extreem lange wimpers, wimper sensationel",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 911,83/l)",
           "c": "Algemeen"
         },
         {
@@ -1653,27 +1581,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1654USD1654",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD2056USD2056",
-          "c": "Algemeen"
-        },
-        {
           "n": "Mixa Urea Cica Repair Crème voor droge, ruwe en oneffen huid, 400 ml | Met 10% u",
           "c": "Algemeen"
         },
         {
-          "n": "(USD 15,00/l)",
-          "c": "Algemeen"
-        },
-        {
           "n": "The Ordinary Niacinamide 10% + zink 1%, 30 ml",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD521USD521",
           "c": "Algemeen"
         },
         {
@@ -1685,19 +1597,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "12 aanbiedingen vanUSD1897USD1897",
-          "c": "Algemeen"
-        },
-        {
           "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD758USD758",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1734USD1734",
           "c": "Algemeen"
         },
         {
@@ -1705,12 +1605,112 @@
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD964USD964",
+          "n": "hellum 10-delige lichtketting voor binnen, stekker, warmwit, boog | Lichtsnoer k",
           "c": "Algemeen"
         },
         {
-          "n": "hellum 10-delige lichtketting voor binnen, stekker, warmwit, boog | Lichtsnoer k",
+          "n": "Moxled Lichtsnoer voor buiten, 10 m, 100 leds, warmwit, lichtketting voor buiten",
           "c": "Algemeen"
+        },
+        {
+          "n": "100 x ARNOMED® wegwerphandschoenen, zwart, nitril handschoenen, maat L | Wegwerp",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Hama Stekkerdoos 3-voudig, kabel 1,4 m, GS-getest | Meervoudig stopcontact wit m",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Tapo P100 WLAN Smart stopcontact, 4 stuks, Smart Home wifi-stopcontact, Alexa ac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Tapo Smart WLAN-stopcontact P110 met energieverbruikregeling | Smart Home Alexa ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Fischer Duopower Plug",
+          "c": "Algemeen"
+        },
+        {
+          "n": "HBN Mechanische tijdschakelaar, stopcontact, 2-delige set, dagtimer, analoge tij",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon.de Visa-card(niet beschikbaar in Nederland/België)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "PayPal Ratenzahlung",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon Business Amex-kaart",
+          "c": "Algemeen"
+        },
+        {
+          "n": "com-four® 150 x haken voor kerstboomversiering, snelle ophanging | Dubbele haken",
+          "c": "Keuken"
+        },
+        {
+          "n": "Mepal - Mueslibeker Ellipse - 500 ml - Nordic sage | Praktische yoghurtbeker om ",
+          "c": "Keuken"
+        },
+        {
+          "n": "tesa Powerstrips DECO Haken SMALL - 200 g - 1 x 5 decoratieve haken | Zelfkleven",
+          "c": "Keuken"
+        },
+        {
+          "n": "Ninja Foodi Max Dual Zone heteluchtfriteuse, 9,5 l, 6-in-1, koper/zwart | 2 vakk",
+          "c": "Keuken"
+        },
+        {
+          "n": "Philips Kalk CA6903 / 22 Aqua Clean-waterfilter voor koffiemachines, dubbel pak,",
+          "c": "Keuken"
+        },
+        {
+          "n": "Tefal Jamie Oliver Cook's Direct On braadpan 28 cm, thermo-signaal | Roestvrijst",
+          "c": "Keuken"
+        },
+        {
+          "n": "Siemens Ontkalkingstabletten TZ80002A, 3 stuks, verwijdert kalkaanslag en besche",
+          "c": "Keuken"
+        },
+        {
+          "n": "BEDSURE Sherpa knuffeldeken pluizig 150x200 - bankdeken, grijs | Dikke wollen de",
+          "c": "Keuken"
+        },
+        {
+          "n": "LEGO Botanicals mini-orchidee 10343 | Bouwpakket voor volwassenen, set met kunst",
+          "c": "Keuken"
+        },
+        {
+          "n": "Bolsius Rustieke stompkaarsen - groen - 4 stuks - 8 x 7 cm - decoratieve kaarsen",
+          "c": "Keuken"
+        },
+        {
+          "n": "roborock Qrevo S Pro Robotstofzuiger met dweilfunctie, 18.500 Pa zuigkracht | Ve",
+          "c": "Keuken"
+        },
+        {
+          "n": "BEDSURE Hoodiedeken met mouwen - grijs 95 x 85 cm, knuffeldeken als cadeau | Dra",
+          "c": "Keuken"
+        },
+        {
+          "n": "Bolsius D-light Theelichtjes, 75 stuks, in zak, lengte brandduur 4 uur, decorati",
+          "c": "Keuken"
+        },
+        {
+          "n": "Pritt Lijmstift, kindvriendelijke lijm voor school en kantoor, 4 x 43 g | 97% na",
+          "c": "Keuken"
+        },
+        {
+          "n": "Buseu Plissé Klemmfix zonder boren 80x120cm wit vouwgordijn plissé | Zonwering v",
+          "c": "Keuken"
+        },
+        {
+          "n": "Swiffer Stofmagneet-navulverpakking, 25er comfortpakket (5 x 5 doeken) | Vangt s",
+          "c": "Keuken"
         }
       ]
     }
