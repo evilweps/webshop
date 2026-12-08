@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T16:29:05.215545+00:00",
-  "updated_fmt": "7 December 2026 om 16:29",
+  "updated": "2026-12-08T05:29:15.811444+00:00",
+  "updated_fmt": "8 December 2026 om 05:29",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 7 Dec 2026 16:29 UTC",
+      "note": "bol.com — gescraped 8 Dec 2026 05:29 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 7 Dec 2026 16:29 UTC",
+      "note": "amazon.nl — gescraped 8 Dec 2026 05:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -671,6 +671,30 @@
       ],
       "bestsellers": [
         {
+          "n": "Oplaadbare Elektrische Handwarmer 2 stuks, 4 Standen | Opwarmen in 3s, magnetisc",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Elektrische handwarmers, set van 2, 8000 mAh, USB-C, oplaadbaar | Super ergonomi",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Oplaadbare handwarmers, 2 stuks, 4 instelbare warmtestanden, dubbelzijdige warmt",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Elektrische Handwarmer 2stuks Magneet 5000mAh USB-C oplaadbaar | 3 seconden snel",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Fitgriff® Lifting Straps Gym (Gewatteerd) - Polsbanden Fitness voor Gewichtheffe",
+          "c": "Algemeen"
+        },
+        {
+          "n": "THE HEAT COMPANY Insole warmers - 5, 10 of 30 paar - EXTRA WARM - verwarmingszol",
+          "c": "Algemeen"
+        },
+        {
           "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
           "c": "Algemeen"
         },
@@ -699,15 +723,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "Real Techniques Blends Set, 10-Piece Makeup Brush Collection with Beauty Bag for",
+          "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips OneBlade Original 360 mesjes, geschikt voor alle OneBlade- en Pro-modell",
           "c": "Algemeen"
         },
         {
           "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Exfoliërende met glycolzuur, ve",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
           "c": "Algemeen"
         },
         {
@@ -735,67 +759,51 @@
           "c": "Algemeen"
         },
         {
-          "n": "Amazon digitale cadeaubon | Amazon Designs",
+          "n": "Amazon Kindle 16 GB (nieuwste generatie), nu dunner, lichter en sneller, scherm ",
           "c": "Algemeen"
         },
         {
-          "n": "Amazon digitale cadeaubon | Kerstmis",
+          "n": "Amazon Fire TV Stick 4K (nieuwste generatie), eenvoudig streamen in 4K, nieuwe F",
           "c": "Algemeen"
         },
         {
-          "n": "Amazon digitale cadeaubon | Verjaardag",
+          "n": "Amazon Echo Show 8 (nieuwste generatie), kleurrijk HD-scherm van 8,7 inch met ru",
           "c": "Algemeen"
         },
         {
-          "n": "Zalando Cadeaubon - voor Nederland - per e-mail",
+          "n": "Amazon Kindle Paperwhite 16 GB (nieuwste generatie), nu dunner en lichter, scher",
           "c": "Algemeen"
         },
         {
-          "n": "Roblox Cadeaubon - voor Nederland - per e-mail",
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
           "c": "Algemeen"
         },
         {
-          "n": "Amazon digitale cadeaubon | Gefeliciteerd",
+          "n": "Amazon Kindle Paperwhite 16 GB (model 2024) – 7‘‘ ontspiegeld display en weken b",
           "c": "Algemeen"
         },
         {
-          "n": "Oplaadbare Elektrische Handwarmer 2 stuks, 4 Standen | Opwarmen in 3s, magnetisc",
+          "n": "Sakura Gelly Roll Basic White Gel Pen Set van 3, Assorti Maten | Dekkende Stifte",
           "c": "Algemeen"
         },
         {
-          "n": "Elektrische handwarmers, set van 2, 8000 mAh, USB-C, oplaadbaar | Super ergonomi",
+          "n": "Scotch - Verzwaarde dispenser SCOTCH C38 - Zwart - Rollen van 33 m x 19 mm - Hal",
           "c": "Algemeen"
         },
         {
-          "n": "Oplaadbare handwarmers, 2 stuks, 4 instelbare warmtestanden, dubbelzijdige warmt",
+          "n": "NIEUWE Kodak SlideTag Sleutelhanger Fotodisplay en Tracker Blind Box Enkele Doos",
           "c": "Algemeen"
         },
         {
-          "n": "Elektrische Handwarmer 2stuks Magneet 5000mAh USB-C oplaadbaar | 3 seconden snel",
+          "n": "Parker 1953170 Jotter Balpen, Roestvrij Staal, Zilver",
           "c": "Algemeen"
         },
         {
-          "n": "Fitgriff® Lifting Straps Gym (Gewatteerd) - Polsbanden Fitness voor Gewichtheffe",
+          "n": "Pentel BL77-CO gel-inktroller EnerGel met drukmechanisme A 1 Stuk zwart",
           "c": "Algemeen"
         },
         {
-          "n": "DARKBEAM COB Floodlight Hoofdlampen USB oplaadbaar met rood licht | 2000 Lumen L",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Back to Black",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Songs in the Key of Life",
-          "c": "Algemeen"
-        },
-        {
-          "n": "The Best of Sade",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Happier Than Ever",
+          "n": "WISYOK 4 Krijtstift Whiteboard Markers, 6mm dubbelzijdig, uitwisbaarc | Whiteboa",
           "c": "Algemeen"
         },
         {
@@ -811,15 +819,15 @@
           "c": "Elektronica"
         },
         {
-          "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
-          "c": "Elektronica"
-        },
-        {
           "n": "DURACELL Plus AA Alkaline batterijen, 24 Stuks, 1.5V, LR06 | Gaan Tot 150% Lange",
           "c": "Elektronica"
         },
         {
           "n": "Apple AirTag (2e generatie): Tracker voor sleutelhanger, portemonnee en meer; Lo",
+          "c": "Elektronica"
+        },
+        {
+          "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
           "c": "Elektronica"
         },
         {
@@ -835,27 +843,15 @@
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Basics 40 stuks industriële AA-alkalinebatterijen, 1,5 volt, 5 jaar houdb",
-          "c": "Elektronica"
-        },
-        {
           "n": "INIU 240W USB-C kabel, [2-pack, 2m] Snellaadkabel USBC naar USBC | Gevlochten ny",
           "c": "Elektronica"
         },
         {
+          "n": "Amazon Basics 40 stuks industriële AA-alkalinebatterijen, 1,5 volt, 5 jaar houdb",
+          "c": "Elektronica"
+        },
+        {
           "n": "Apple AirPods 5 Draadloze oortjes | Bluetooth-koptelefoon, Actieve Ruisonderdruk",
-          "c": "Elektronica"
-        },
-        {
-          "n": "DURACELL AA Oplaadbare Batterijen, 4 Stuks, 1.2V, 2500 mAh NiMH | Vooraf Opgelad",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Brennenstuhl Bremounta Stekkerdoos, 6-Voudig (Stekkerblok voor bevestiging , 3m ",
-          "c": "Elektronica"
-        },
-        {
-          "n": "PremiumCord Patchkabel UTP RJ45-RJ45 Cat6 5m Zwart",
           "c": "Elektronica"
         },
         {
@@ -867,7 +863,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
+          "n": "Brennenstuhl Bremounta Stekkerdoos, 6-Voudig (Stekkerblok voor bevestiging , 3m ",
+          "c": "Elektronica"
+        },
+        {
+          "n": "PremiumCord Patchkabel UTP RJ45-RJ45 Cat6 5m Zwart",
           "c": "Elektronica"
         }
       ]
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 7 Dec 2026 16:29 UTC",
+      "note": "amazon.com.be — gescraped 8 Dec 2026 05:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1142,11 +1142,71 @@
           "c": "Algemeen"
         },
         {
+          "n": "adidas Cushioned Sportswear Crew Socks 3 paar sokken uniseks (1 stuk)",
+          "c": "Algemeen"
+        },
+        {
           "n": "FLYWIND Humoristische herensokken, maat 43-46, cadeau voor heren, fantasiesokken",
           "c": "Algemeen"
         },
         {
-          "n": "adidas Cushioned Sportswear Crew Socks 3 paar sokken uniseks (1 stuk)",
+          "n": "Gritin Oplaadbare leeslamp voor in bed, 4 kleuren en 5 helderheid | 80 uur + bat",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Meision Led-lichtketting voor buiten, met timer, 8 modi, geheugenfunctie, IP44, ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Shelly Plug M Gen3 wit - Matter en wifi, 13 A (3000 W) type F, met stroomverbrui",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Set van 2 lichtsnoeren op batterijen met timer, lichtketting op batterijen, 8 mo",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Arnomed Nitril handschoenen maat L, zwarte nitril handschoen, 100 stuks/doos, zw",
+          "c": "Algemeen"
+        },
+        {
+          "n": "ELRO FC5003 koolmonoxidemelder met display, 10 jaar sensor, batterijen sinds 3 j",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
+          "c": "Algemeen"
+        },
+        {
+          "n": "ESSENCE MÁSCARA VOLUMINIZADORA I LOVE EXTREME CRAZY 9ML | Extreem volume, langho",
+          "c": "Algemeen"
+        },
+        {
+          "n": "KIKO Milano Glossy Lip Set Mini | Lippenset, 3D-volumeffect, hydraterend, cadeau",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Dr.Althea Ontluchtingscrème 345, Koreaanse huidverzorging, 15 ml | PDRN, hyaluro",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Cosi Home Elektrische deken, verwarmde deken voor tweepersoonsbed, XXL, 200 x 15",
+          "c": "Algemeen"
+        },
+        {
+          "n": "COM-FOUR® 150 x haken voor kerstboomversieringen | Ideaal voor decoratieve hange",
           "c": "Algemeen"
         },
         {
@@ -1174,83 +1234,27 @@
           "c": "Algemeen"
         },
         {
-          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
+          "n": "Amazon Kindle 16 GB (nieuwste generatie), nu dunner, lichter en sneller, scherm ",
           "c": "Algemeen"
         },
         {
-          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
           "c": "Algemeen"
         },
         {
-          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
+          "n": "Echo Dot (model 2022) | Krachtig, levendig geluid – Wifi en Bluetooth-luidspreke",
           "c": "Algemeen"
         },
         {
-          "n": "Cosi Home Elektrische deken, verwarmde deken voor tweepersoonsbed, XXL, 200 x 15",
+          "n": "Amazon Kindle Paperwhite 16 GB (nieuwste generatie), nu dunner en lichter, scher",
           "c": "Algemeen"
         },
         {
-          "n": "COM-FOUR® 150 x haken voor kerstboomversieringen | Ideaal voor decoratieve hange",
+          "n": "Amazon Echo Show 8 (nieuwste generatie), kleurrijk HD-scherm van 8,7 inch met ru",
           "c": "Algemeen"
         },
         {
-          "n": "Gritin Oplaadbare leeslamp voor in bed, 4 kleuren en 5 helderheid | 80 uur + bat",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Meision Led-lichtketting voor buiten, met timer, 8 modi, geheugenfunctie, IP44, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Set van 2 lichtsnoeren op batterijen met timer, lichtketting op batterijen, 8 mo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Shelly Plug M Gen3 wit - Matter en wifi, 13 A (3000 W) type F, met stroomverbrui",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ELRO FC5003 koolmonoxidemelder met display, 10 jaar sensor, batterijen sinds 3 j",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Arnomed Nitril handschoenen maat L, zwarte nitril handschoen, 100 stuks/doos, zw",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ESSENCE MÁSCARA VOLUMINIZADORA I LOVE EXTREME CRAZY 9ML | Extreem volume, langho",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Dr.Althea Ontluchtingscrème 345, Koreaanse huidverzorging, 15 ml | PDRN, hyaluro",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KIKO Milano Glossy Lip Set Mini | Lippenset, 3D-volumeffect, hydraterend, cadeau",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Lutti Long Fizz 200 g (1 stuk)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Creano® \"Organic Herbal Tea\" Bio Set 27 zakjes 9 verschillende soorten* | Buiten",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Caffè Borbone Café koffiepad, composteerbaar, recyclebaar, rood-mix, 150 dranken",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ScrapCooking - Witte chocostift - Voedselpotlood voor gebak 25 g - Eetbare decor",
+          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
           "c": "Algemeen"
         },
         {
@@ -1286,11 +1290,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Basics 36 x 1,5 V krachtige AAA alkalinebatterijen (uiterlijk kan variëre",
+          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
           "c": "Elektronica"
         },
         {
-          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
+          "n": "Amazon Basics 36 x 1,5 V krachtige AAA alkalinebatterijen (uiterlijk kan variëre",
           "c": "Elektronica"
         },
         {
@@ -1302,15 +1306,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "JETech Gehard glas tegen spionage voor iPhone 15, 2 stuks | 9H displaybeschermin",
-          "c": "Elektronica"
-        },
-        {
           "n": "UGREEN 60W USB C Kabel PD Oplaadkabel Compatibel met MacBook Air/iPad Pro 2020, ",
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Basics NiMh oplaadbare AA-batterijen, hoge capaciteit, 2400 mAh, 16 stuks",
+          "n": "JETech Gehard glas tegen spionage voor iPhone 15, 2 stuks | 9H displaybeschermin",
           "c": "Elektronica"
         },
         {
@@ -1318,11 +1318,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "DURACELL Oplaadbare AA-batterijen (8 stuks) 1,2 V, 2500 mAh, NiMH | Voorgeladen ",
+          "n": "Amazon Basics NiMh oplaadbare AA-batterijen, hoge capaciteit, 2400 mAh, 16 stuks",
           "c": "Elektronica"
         },
         {
-          "n": "LEGRAND - Drievoudige verdeelstekker - 3 stopcontacten met aarde - Horizontale p",
+          "n": "DURACELL Oplaadbare AA-batterijen (8 stuks) 1,2 V, 2500 mAh, NiMH | Voorgeladen ",
           "c": "Elektronica"
         }
       ]
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 7 Dec 2026 16:29 UTC",
+      "note": "amazon.de — gescraped 8 Dec 2026 05:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1517,7 +1517,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD2121USD2121",
+          "n": "2 aanbiedingen vanUSD2125USD2125",
           "c": "Algemeen"
         },
         {
@@ -1525,7 +1525,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD3251USD3251",
+          "n": "3 aanbiedingen vanUSD3259USD3259",
           "c": "Algemeen"
         },
         {
@@ -1533,7 +1533,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 17,34",
+          "n": "USD 17,36",
           "c": "Algemeen"
         },
         {
@@ -1541,7 +1541,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD976USD976",
+          "n": "2 aanbiedingen vanUSD978USD978",
           "c": "Algemeen"
         },
         {
@@ -1549,7 +1549,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD1596USD1596",
+          "n": "3 aanbiedingen vanUSD1598USD1598",
           "c": "Algemeen"
         },
         {
@@ -1557,87 +1557,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 16,34",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 12,77",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,24",
-          "c": "Algemeen"
-        },
-        {
-          "n": "tiptoi® Liederbücher - Rolf Zuckowskis Liederwelt | Interaktives Liederbuch | Ge",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 20,29",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Ultra-Selbstheilung: Mit Hochfrequenz-Energetik zu ganzheitlicher Gesundheit auf",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 28,43",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 26,39",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Jacobson jersey hoeslaken, katoen, antraciet, 140x200 - 160x200 cm",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1845USD1845",
-          "c": "Algemeen"
-        },
-        {
-          "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD1734USD1734",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Pluisscheerapparaat, zwart, 2 hoogte-instellingen | 8800 tpm, 3 maasmate",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 10,49",
-          "c": "Algemeen"
-        },
-        {
-          "n": "JURA Originele CLARIS Smart+ waterfilter 3-pack (24233) | Filterpatroon met RFID",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 34,67",
-          "c": "Algemeen"
-        },
-        {
-          "n": "the carpet the carpet Relax pluizig laagpolig tapijt, antislip onderkant, wasbaa",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD3814USD3814",
-          "c": "Algemeen"
-        },
-        {
-          "n": "34 aanbiedingen vanUSD5421USD5421",
+          "n": "USD 16,36",
           "c": "Algemeen"
         },
         {
@@ -1645,11 +1565,19 @@
           "c": "Algemeen"
         },
         {
-          "n": "(USD 831,63/l)",
+          "n": "(USD 833,01/l)",
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD3146USD3146",
+          "n": "4 aanbiedingen vanUSD3150USD3150",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Biodance Bio-Collageen Real Deep Mask Gezichtsmasker, gezichtsmasker, gezichtsma",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD1661USD1661",
           "c": "Algemeen"
         },
         {
@@ -1657,15 +1585,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD521USD521",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Rituals Sakura kleine cadeauset, kersenbloesem-bad- en lichaamsverzorging | Prem",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD2813USD2813",
+          "n": "1 aanbieding voorUSD522USD522",
           "c": "Algemeen"
         },
         {
@@ -1673,15 +1593,95 @@
           "c": "Algemeen"
         },
         {
-          "n": "(USD 1.376,96/l)",
+          "n": "(USD 1.379,25/l)",
           "c": "Algemeen"
         },
         {
-          "n": "Jean & Len Handzeep, rozemarijn en gember, zonder parabenen, 250 ml | Reinigt be",
+          "n": "Rituals Sakura kleine cadeauset, kersenbloesem-bad- en lichaamsverzorging | Prem",
           "c": "Algemeen"
         },
         {
-          "n": "(USD 13,73/l)",
+          "n": "3 aanbiedingen vanUSD2818USD2818",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 12,79",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 16,27",
+          "c": "Algemeen"
+        },
+        {
+          "n": "tiptoi® Liederbücher - Rolf Zuckowskis Liederwelt | Interaktives Liederbuch | Ge",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 20,32",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 26,44",
+          "c": "Algemeen"
+        },
+        {
+          "n": "GUINNESS WORLD RECORDS 2027: Das beliebte Rekorde-Buch für Kinder und Erwachsene",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 25,42",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Jacobson jersey hoeslaken, katoen, antraciet, 140x200 - 160x200 cm",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1849USD1849",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD1736USD1736",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Pluisscheerapparaat, zwart, 2 hoogte-instellingen | 8800 tpm, 3 maasmate",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 10,51",
+          "c": "Algemeen"
+        },
+        {
+          "n": "JURA Originele CLARIS Smart+ waterfilter 3-pack (24233) | Filterpatroon met RFID",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 34,73",
+          "c": "Algemeen"
+        },
+        {
+          "n": "the carpet the carpet Relax pluizig laagpolig tapijt, antislip onderkant, wasbaa",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD3820USD3820",
+          "c": "Algemeen"
+        },
+        {
+          "n": "31 aanbiedingen vanUSD5646USD5646",
           "c": "Algemeen"
         },
         {
@@ -1689,7 +1689,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "12 aanbiedingen vanUSD1900USD1900",
+          "n": "12 aanbiedingen vanUSD1903USD1903",
           "c": "Algemeen"
         },
         {
@@ -1697,7 +1697,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD759USD759",
+          "n": "1 aanbieding voorUSD646USD646",
           "c": "Algemeen"
         },
         {
@@ -1705,7 +1705,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD1074USD1074",
+          "n": "3 aanbiedingen vanUSD1076USD1076",
           "c": "Algemeen"
         },
         {
