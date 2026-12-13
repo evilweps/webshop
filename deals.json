@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T02:27:06.629466+00:00",
-  "updated_fmt": "13 December 2026 om 02:27",
+  "updated": "2026-12-13T19:36:10.875587+00:00",
+  "updated_fmt": "13 December 2026 om 19:36",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 13 Dec 2026 02:27 UTC",
+      "note": "bol.com — gescraped 13 Dec 2026 19:36 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 13 Dec 2026 02:27 UTC",
+      "note": "amazon.nl — gescraped 13 Dec 2026 19:36 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 13 Dec 2026 02:27 UTC",
+      "note": "amazon.com.be — gescraped 13 Dec 2026 19:36 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1130,11 +1130,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "WESTWOOD FOX Winddichte thermische winterhandschoenen, voor touchscreen, antisli",
+          "n": "Calvin Klein Set van 3 boxershorts voor heren",
           "c": "Algemeen"
         },
         {
-          "n": "Calvin Klein Set van 3 boxershorts voor heren",
+          "n": "WESTWOOD FOX Winddichte thermische winterhandschoenen, voor touchscreen, antisli",
           "c": "Algemeen"
         },
         {
@@ -1154,7 +1154,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Gründl Cotton Quick wol voor breien en haken, 100% katoen, 1 bol van 50 g/125 m,",
+          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
           "c": "Algemeen"
         },
         {
@@ -1162,7 +1162,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
+          "n": "Gründl Cotton Quick wol voor breien en haken, 100% katoen, 1 bol van 50 g/125 m,",
+          "c": "Algemeen"
+        },
+        {
+          "n": "SCRIB3D P1 3D-printpen met display, bevat 3D-pen, 3 kleuren PLA-filament, sjablo",
           "c": "Algemeen"
         },
         {
@@ -1170,15 +1174,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Ballonnen voor verjaardag, zwart en goud, 62 stuks, goud en zwart voor | Ballonn",
+          "n": "GOTCOZY Verwarmde deken, 130 x 180 cm, flanel, verwarmde deken, roze | 9 warmte-",
           "c": "Algemeen"
         },
         {
           "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
-          "c": "Algemeen"
-        },
-        {
-          "n": "GOTCOZY Verwarmde deken, 130 x 180 cm, flanel, verwarmde deken, grijs | 9 warmte",
           "c": "Algemeen"
         },
         {
@@ -1187,6 +1187,10 @@
         },
         {
           "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Giftgarden fotolijst 40×60 cm zwart aluminium – Fotolijst 60×40 cm voor prints, ",
           "c": "Algemeen"
         },
         {
@@ -1206,19 +1210,43 @@
           "c": "Algemeen"
         },
         {
+          "n": "Je suis né dans la tempête",
+          "c": "Algemeen"
+        },
+        {
           "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
           "c": "Algemeen"
         },
         {
-          "n": "Des Boum et des Paf",
+          "n": "Bitdefender Total Security 2027 | 5 appareils | 1 an | PC/Mac/Smartphone | Code ",
           "c": "Algemeen"
         },
         {
-          "n": "Biodance Real Deep Mask Bio Collageen Mask, 34 g | Origineel Koreaans hydrogel g",
+          "n": "Bitdefender Total Security | 10 appareils | 2 ans | PC/Mac/Smartphone | Code env",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Mullvad VPN 6 Mois pour 5 Appareils - VPN sans Logs pour Votre Vie Privée | Wind",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Bitdefender Internet Security | 1 Appareil | 1 An | PC | Code d'activation envoy",
+          "c": "Algemeen"
+        },
+        {
+          "n": "McAfee Total Protection, Antivirus, VPN, Beveiligingssoftware | 1 apparaat, 12 m",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Nero Video Studio 2026 | Logiciel Professionnel de Montage Vidéo | Édition Multi",
           "c": "Algemeen"
         },
         {
           "n": "L'Oréal Paris - Telescopic mascara - zwart - 8 ml | Verlengend effect tot + 71%,",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Biodance Real Deep Mask Bio Collageen Mask, 34 g | Origineel Koreaans hydrogel g",
           "c": "Algemeen"
         },
         {
@@ -1230,27 +1258,11 @@
           "c": "Algemeen"
         },
         {
+          "n": "KIKO Milano Glossy Lip Set Mini | Lippenset, 3D-volumeffect, hydraterend, cadeau",
+          "c": "Algemeen"
+        },
+        {
           "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Creano® \"Organic Herbal Tea\" Bio Set 27 zakjes 9 verschillende soorten* | Buiten",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Lutti Long Fizz 200 g (1 stuk)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Creano Cadeauset met theebloemen in magnetische doos, “Witte, groene en zwarte t",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ScrapCooking - Witte chocostift - Voedselpotlood voor gebak 25 g - Eetbare decor",
           "c": "Algemeen"
         },
         {
@@ -1262,7 +1274,7 @@
           "c": "Elektronica"
         },
         {
-          "n": "JETech Gehard glas voor iPhone 18 Pro Max/17 Pro Max, 3 stuks | 9H displaybesche",
+          "n": "JETech Gehard glas voor iPhone 18 Pro/17 Pro, 3 stuks | 9H displaybescherming, t",
           "c": "Elektronica"
         },
         {
@@ -1274,11 +1286,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL Beschermhoes voor iPhone 17, compatibel met MagSafe, zwart | Geïntegreerde",
+          "n": "Amazon Basics Industriële AA-alkalinebatterijen, 40 stuks",
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Basics Industriële AA-alkalinebatterijen, 40 stuks",
+          "n": "TOCOL Beschermhoes voor iPhone 17, compatibel met MagSafe, zwart | Geïntegreerde",
           "c": "Elektronica"
         },
         {
@@ -1290,23 +1302,7 @@
           "c": "Elektronica"
         },
         {
-          "n": "SanDisk 128 GB Ultra microSDXC UHS-I kaart + SD-adapter, tot 140 MB/s, klasse 10",
-          "c": "Elektronica"
-        },
-        {
           "n": "Apple AirTag (2e generatie): tracker voor sleutelhangers, portemonnee en meer; l",
-          "c": "Elektronica"
-        },
-        {
-          "n": "NEW'C 3 Stuks, Screen Protector voor iPhone 14, 13, 13 Pro (6,1\"), Gehard Glass ",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Trust Velora ID-kaartlezer eID/DNIe 4.0 / eDowod/CIE | USB-C & USB-A, voldoet aa",
-          "c": "Elektronica"
-        },
-        {
-          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
           "c": "Elektronica"
         },
         {
@@ -1314,15 +1310,19 @@
           "c": "Elektronica"
         },
         {
+          "n": "SanDisk 128 GB Ultra microSDXC UHS-I kaart + SD-adapter, tot 140 MB/s, klasse 10",
+          "c": "Elektronica"
+        },
+        {
+          "n": "NEW'C 3 Stuks, Screen Protector voor iPhone 14, 13, 13 Pro (6,1\"), Gehard Glass ",
+          "c": "Elektronica"
+        },
+        {
+          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
+          "c": "Elektronica"
+        },
+        {
           "n": "Echo Dot (model 2022) | Krachtig, levendig geluid – Wifi en Bluetooth-luidspreke",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
-          "c": "Elektronica"
-        },
-        {
-          "n": "UGREEN Cat 8 Ethernet-netwerkkabel RJ45 supersnelheid 40 Gbit/s 2000 MHz (1 | Ge",
           "c": "Elektronica"
         }
       ]
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 13 Dec 2026 02:27 UTC",
+      "note": "amazon.de — gescraped 13 Dec 2026 19:36 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
