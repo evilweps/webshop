@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T08:05:46.479441+00:00",
-  "updated_fmt": "15 December 2026 om 08:05",
+  "updated": "2026-12-16T04:53:39.068595+00:00",
+  "updated_fmt": "16 December 2026 om 04:53",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 15 Dec 2026 08:05 UTC",
+      "note": "bol.com — gescraped 16 Dec 2026 04:53 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 15 Dec 2026 08:05 UTC",
+      "note": "amazon.nl — gescraped 16 Dec 2026 04:53 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -715,30 +715,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "AUAUY LED-lichte halsband, USB oplaadbare in lengte verstelbare huisdierveilighe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Earth Rated Huisdierdoekjes voor Honden, Hypoallergeen, Reinigend en Hydrerend, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Vitakraft Vloeibare snack voor katten, kattenlekkernijen in mega-verpakking (48 ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Migipaws Interactief MigiMouse Kattenspeeltje, 360° Rollend en Draaiend met Wieb",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Simple Solution Extreme Vlek- & Geurverwijderaar Drievoudige Kracht 750ml | Extr",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gourmet Perle Mini Filets in Saus Kip - Katten natvoer - (60 x 85g)",
-          "c": "Algemeen"
-        },
-        {
           "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
           "c": "Algemeen"
         },
@@ -775,15 +751,35 @@
           "c": "Algemeen"
         },
         {
+          "n": "Castrol EDGE 5W-30 LL Geavanceerde Volsynthetische Motorolie, 5L",
+          "c": "Algemeen"
+        },
+        {
           "n": "Parkeerschijf Kangaro in blauwe kunstlederen behouder, K-0035D220, 13x10.5x0.2",
           "c": "Algemeen"
         },
         {
-          "n": "RD9 Sneeuwkettingen van metaal, RD9 mm, maat nr. 130, set van 2 stuks, handschoe",
+          "n": "Amazon Kindle 16 GB (nieuwste generatie), nu dunner, lichter en sneller, scherm ",
           "c": "Algemeen"
         },
         {
-          "n": "A Dictionary of Color Combinations",
+          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon Kindle Paperwhite Signature Edition 32 GB (2024-model) – Automatisch aanp",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon Fire TV Stick 4K (nieuwste generatie), eenvoudig streamen in 4K, nieuwe F",
           "c": "Algemeen"
         },
         {
@@ -799,15 +795,15 @@
           "c": "Elektronica"
         },
         {
+          "n": "JETech Screen Protector voor iPhone 18 Pro/17 Pro, 3 Stuks | 9H Gehard Glas, HD ",
+          "c": "Elektronica"
+        },
+        {
           "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
           "c": "Elektronica"
         },
         {
           "n": "instax Fujifilm mini Instant Film, 2x 10 vellen, 20 vellen, White border",
-          "c": "Elektronica"
-        },
-        {
-          "n": "JETech Screen Protector voor iPhone 18 Pro/17 Pro, 3 Stuks | 9H Gehard Glas, HD ",
           "c": "Elektronica"
         },
         {
@@ -843,11 +839,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Anker 735 Oplader (Nano II), 65W, PPS, 3-Poorts, Opvouwbaar | Compact, voor MacB",
+          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
+          "n": "Anker 735 Oplader (Nano II), 65W, PPS, 3-Poorts, Opvouwbaar | Compact, voor MacB",
           "c": "Elektronica"
         },
         {
@@ -863,11 +859,15 @@
           "c": "Elektronica"
         },
         {
+          "n": "PremiumCord Patchkabel UTP RJ45-RJ45 Cat6 5m Zwart",
+          "c": "Elektronica"
+        },
+        {
           "n": "PNY 64GB Elite C10 U1 microSDXC Flash-geheugenkaart + Adapter | Microkaart, kaar",
           "c": "Elektronica"
         },
         {
-          "n": "PremiumCord Patchkabel UTP RJ45-RJ45 Cat6 5m Zwart",
+          "n": "FRAMEO Digitale fotolijst, wifi, 32 GB, digitale fotolijst, 10,1 inch, 1280 x 80",
           "c": "Elektronica"
         }
       ]
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 15 Dec 2026 08:05 UTC",
+      "note": "amazon.com.be — gescraped 16 Dec 2026 04:53 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1134,11 +1134,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "FLYWIND Humoristische herensokken, maat 43-46, cadeau voor heren, fantasiesokken",
+          "n": "WESTWOOD FOX Winddichte thermische winterhandschoenen, voor touchscreen, antisli",
           "c": "Algemeen"
         },
         {
-          "n": "WESTWOOD FOX Winddichte thermische winterhandschoenen, voor touchscreen, antisli",
+          "n": "FLYWIND Humoristische herensokken, maat 43-46, cadeau voor heren, fantasiesokken",
           "c": "Algemeen"
         },
         {
@@ -1147,6 +1147,30 @@
         },
         {
           "n": "【Niorasen sokken van merinowol voor dames en heren, warme en comfortabele sokken",
+          "c": "Algemeen"
+        },
+        {
+          "n": "ATM Gaming Mouton, gezelschapsspel familie en vrienden, geef dezelfde antwoorden",
+          "c": "Algemeen"
+        },
+        {
+          "n": "RUSPEPA Omkeerbaar cadeaupapier voor Kerstmis, kleine rol van 43,2 cm x 10 m, mo",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gründl Cotton Quick wol voor breien en haken, 100% katoen, 1 bol van 50 g/125 m,",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FIXCHORD Strijkband, strijkband voor zoom, Wonder Web zoomband, naadloos opstrij",
+          "c": "Algemeen"
+        },
+        {
+          "n": "SCRIB3D P1 3D-printpen met display, bevat 3D-pen, 3 kleuren PLA-filament, sjablo",
           "c": "Algemeen"
         },
         {
@@ -1170,31 +1194,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Oh Happy Games - Ken je je familie echt? Het leuke familiespel vol raadsels, qui",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ATM Gaming Mouton, gezelschapsspel familie en vrienden, geef dezelfde antwoorden",
-          "c": "Algemeen"
-        },
-        {
-          "n": "RUSPEPA Omkeerbaar cadeaupapier voor Kerstmis, kleine rol van 43,2 cm x 10 m, mo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gründl Cotton Quick wol voor breien en haken, 100% katoen, 1 bol van 50 g/125 m,",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SCRIB3D P1 3D-printpen met display, bevat 3D-pen, 3 kleuren PLA-filament, sjablo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FIXCHORD Strijkband, strijkband voor zoom, Wonder Web zoomband, naadloos opstrij",
+          "n": "Des Boum et des Paf",
           "c": "Algemeen"
         },
         {
@@ -1211,6 +1211,30 @@
         },
         {
           "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Lot de 2 chauffe-mains électriques rechargeables USB | Chauffe-mains magnétique ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Blukar Oplaadbare hoofdlamp, 2000 lm, zeer krachtig | 10 verlichtingsmodi en hel",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Flintronic Fitnessaccessoires voor dames, heren, kinderen",
+          "c": "Algemeen"
+        },
+        {
+          "n": "COTOP Raynauds USB-handwarmer, oplaadbaar, cadeau voor mannen en vrouwen, 6000 m",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2-in-1 magnetische oplaadbare handwarmer, 4 niveaus, USB-C | Snel opwarmen in 3 ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "TRESKO Trainingsmat voor fitness, yoga, pilates en gymnastiek, afmetingen 185 x ",
           "c": "Algemeen"
         },
         {
@@ -1238,26 +1262,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "Draadloze autobandenpomp, draagbare luchtcompressor met digitale manometer (150 ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "URAQT Set van 6 microvezel autopoetsdoeken, twee lagen, dikke, pluisvrije, super",
-          "c": "Algemeen"
-        },
-        {
-          "n": "OSRAM Cool Blue Intense H7, 100% meer helderheid, tot 5000 K | halogeen koplamp,",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Bosch H7 Pure Light koplamp 12 V 55 W PX26d 1 lamp | Originele kwaliteit, type f",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Pancellent - Endoscoop voor slangeninspectie, 1920p, endoscoop type C, reikwijdt",
-          "c": "Algemeen"
-        },
-        {
           "n": "Duracell Specialty 2032 Lithium-knoopcelbatterij 3V, verpakking van 4 stuks (DL2",
           "c": "Elektronica"
         },
@@ -1274,11 +1278,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Fujifilm INSTAX Mini WW 2 Fuji 16386016 MINI Instant Film geschikt voor polaroid",
+          "n": "TOCOL Beschermhoes voor iPhone 17, compatibel met MagSafe, zwart | Geïntegreerde",
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL Beschermhoes voor iPhone 17, compatibel met MagSafe, zwart | Geïntegreerde",
+          "n": "Fujifilm INSTAX Mini WW 2 Fuji 16386016 MINI Instant Film geschikt voor polaroid",
           "c": "Elektronica"
         },
         {
@@ -1306,11 +1310,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
+          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro Max, 2 stuks | Privacy, 9H gehard",
           "c": "Elektronica"
         },
         {
-          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro Max, 2 stuks | Privacy, 9H gehard",
+          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
           "c": "Elektronica"
         },
         {
@@ -1319,10 +1323,6 @@
         },
         {
           "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Amazon Basics NiMh oplaadbare AA-batterijen, hoge capaciteit, 2400 mAh, 16 stuks",
           "c": "Elektronica"
         }
       ]
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 15 Dec 2026 08:05 UTC",
+      "note": "amazon.de — gescraped 16 Dec 2026 04:53 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1513,63 +1513,7 @@
       ],
       "bestsellers": [
         {
-          "n": "Dedoles lustige Socken Unisex Damen Herren Kinder Baumwolle coole Designs | kleu",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD808USD808",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD2656USD2656",
-          "c": "Algemeen"
-        },
-        {
-          "n": "THE HEAT COMPANY Zoolverwarmer, extra warm, 8 uur warme voeten, warmtezolen | 10",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD2484USD2484",
-          "c": "Algemeen"
-        },
-        {
-          "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,33",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 4,05/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "TODO Colours Lustige Socken mit Motiv - Mehrfarbige, Bunte, Verrückte für die Le",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD751USD751",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 12,70",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,15",
+          "n": "USD 12,68",
           "c": "Algemeen"
         },
         {
@@ -1577,7 +1521,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 14,13",
+          "n": "USD 14,10",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 16,12",
           "c": "Algemeen"
         },
         {
@@ -1585,7 +1537,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 26,25",
+          "n": "USD 26,20",
           "c": "Algemeen"
         },
         {
@@ -1593,11 +1545,59 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 25,24",
+          "n": "USD 25,18",
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD3947USD3947",
+          "n": "Dedoles lustige Socken Unisex Damen Herren Kinder Baumwolle coole Designs | kleu",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD806USD806",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD2710USD2710",
+          "c": "Algemeen"
+        },
+        {
+          "n": "THE HEAT COMPANY Zoolverwarmer, extra warm, 8 uur warme voeten, warmtezolen | 10",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD2478USD2478",
+          "c": "Algemeen"
+        },
+        {
+          "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 16,30",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 4,04/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "TODO Colours Lustige Socken mit Motiv - Mehrfarbige, Bunte, Verrückte für die Le",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD749USD749",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD3939USD3939",
           "c": "Algemeen"
         },
         {
@@ -1605,7 +1605,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD642USD642",
+          "n": "1 aanbieding voorUSD640USD640",
           "c": "Algemeen"
         },
         {
@@ -1613,7 +1613,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "13 aanbiedingen vanUSD1727USD1727",
+          "n": "14 aanbiedingen vanUSD1508USD1508",
           "c": "Algemeen"
         },
         {
@@ -1621,15 +1621,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "6 aanbiedingen vanUSD1727USD1727",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3 aanbiedingen vanUSD1943USD1943",
+          "n": "6 aanbiedingen vanUSD1724USD1724",
           "c": "Algemeen"
         },
         {
@@ -1637,7 +1629,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "5 aanbiedingen vanUSD1088USD1088",
+          "n": "6 aanbiedingen vanUSD1086USD1086",
+          "c": "Algemeen"
+        },
+        {
+          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
+          "c": "Algemeen"
+        },
+        {
+          "n": "3 aanbiedingen vanUSD1939USD1939",
           "c": "Algemeen"
         },
         {
@@ -1645,7 +1645,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1649USD1649",
+          "n": "2 aanbiedingen vanUSD1645USD1645",
           "c": "Algemeen"
         },
         {
@@ -1653,7 +1653,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "(USD 827,11/l)",
+          "n": "(USD 825,35/l)",
           "c": "Algemeen"
         },
         {
@@ -1661,7 +1661,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD2798USD2798",
+          "n": "3 aanbiedingen vanUSD2792USD2792",
           "c": "Algemeen"
         },
         {
@@ -1669,7 +1669,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "(USD 339,84/kg)",
+          "n": "(USD 339,12/kg)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD2043USD2043",
           "c": "Algemeen"
         },
         {
@@ -1681,27 +1685,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "5 aanbiedingen vanUSD1501USD1501",
-          "c": "Algemeen"
-        },
-        {
           "n": "Jacobson jersey hoeslaken, katoen, antraciet, 90x200 - 100x200 cm",
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD1079USD1079",
-          "c": "Algemeen"
-        },
-        {
-          "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
-          "c": "Algemeen"
-        },
-        {
-          "n": "5 aanbiedingen vanUSD1403USD1403",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD993USD993",
+          "n": "1 aanbieding voorUSD1077USD1077",
           "c": "Algemeen"
         },
         {
@@ -1709,7 +1697,19 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 31,77",
+          "n": "USD 31,70",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "5 aanbiedingen vanUSD1400USD1400",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD991USD991",
           "c": "Algemeen"
         }
       ]
