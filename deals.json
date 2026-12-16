@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T15:41:54.248355+00:00",
-  "updated_fmt": "16 December 2026 om 15:41",
+  "updated": "2026-12-16T23:17:14.301715+00:00",
+  "updated_fmt": "16 December 2026 om 23:17",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 16 Dec 2026 15:41 UTC",
+      "note": "bol.com — gescraped 16 Dec 2026 23:17 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 16 Dec 2026 15:41 UTC",
+      "note": "amazon.nl — gescraped 16 Dec 2026 23:17 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -671,116 +671,112 @@
       ],
       "bestsellers": [
         {
-          "n": "Oplaadbare handwarmers, 2 stuks, 4 instelbare warmtestanden, dubbelzijdige warmt",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Oplaadbare Elektrische Handwarmer 2 stuks, 4 Standen | Opwarmen in 3s, magnetisc",
-          "c": "Algemeen"
-        },
-        {
-          "n": "AOHAN Waterfles van 1 liter met lekvrije klapdeksel, BPA-vrije sportdrinkfles me",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Fitgriff® Lifting Straps Gym (Gewatteerd) - Polsbanden Fitness voor Gewichtheffe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Loop Experience 2 Oordopjes – Gecertificeerde Gehoorbescherming | 17 dB (SNR) ge",
-          "c": "Algemeen"
-        },
-        {
-          "n": "POWEROWL Handwarmer, elektrisch, oplaadbaar, 2 stuks, 6000 mAh | 3 warmtestanden",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Victorinox Dunschiller \"Ypso\", dunschiller voor groenten, fruit, gekarteld, twee",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Victorinox Swiss Classic, Schil- en groentemes set, 2-delig, extra scherp lemmet",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Bedsure Knuffeldeken Pluizige Bubbeldeken - Beige, 130x170 cm | Bankdeken, dikke",
-          "c": "Algemeen"
-        },
-        {
           "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "Philips OneBlade Original 360 mesjes, geschikt voor alle OneBlade- en Pro-modell",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "Maybelline Lash Sensational Sky High Black 7.2ml | Lengte mascara verlengt de wi",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "L'Oréal Paris Infaillible 3-second Setting Mist | Fixeermist zorgt voor een lang",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "MEDICUBE Collagen Night Wrapping Mask 75Ml | Vochtverzorging en elasticiteit met",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "essence JUICY BOMB mini glanzende lipgloss set, direct effect (30ml) | Lipgloss,",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
-          "n": "AUAUY LED-lichte halsband, USB oplaadbare in lengte verstelbare huisdierveilighe",
-          "c": "Algemeen"
+          "n": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Pepti",
+          "c": "Beauty"
         },
         {
-          "n": "Earth Rated Huisdierdoekjes voor Honden, Hypoallergeen, Reinigend en Hydrerend, ",
-          "c": "Algemeen"
+          "n": "Neutrogena Hydro Boost Aqua Gel 50 ml | vochtinbrengende gel, vochtinbrengende c",
+          "c": "Beauty"
         },
         {
-          "n": "Vitakraft Vloeibare snack voor katten, kattenlekkernijen in mega-verpakking (48 ",
-          "c": "Algemeen"
+          "n": "KIKO Milano 3D Hydra Lipgloss 17 | Verzachtende lipgloss met 3D-effect | Hydrate",
+          "c": "Beauty"
         },
         {
-          "n": "Gourmet Perle Mini Filets in Saus Kip - Katten natvoer - (60 x 85g)",
-          "c": "Algemeen"
+          "n": "Medicube Salmon DNA PDRN Roze Collageen Capsulecrème, Gezichtscrème | Lichtgewic",
+          "c": "Beauty"
         },
         {
-          "n": "Simple Solution Extreme Vlek- & Geurverwijderaar Drievoudige Kracht 750ml | Extr",
-          "c": "Algemeen"
+          "n": "Dove Men+Care Advanced Extra Fresh Anti-Transpirant Deodorant Spray, biedt tot 7",
+          "c": "Beauty"
         },
         {
-          "n": "Migipaws Interactief MigiMouse Kattenspeeltje, 360° Rollend en Draaiend met Wieb",
-          "c": "Algemeen"
+          "n": "Philips OneBlade 360 Authentiek Face & Body Elektrische Baardtrimmer, Scheerappa",
+          "c": "Beauty"
         },
         {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
-          "c": "Algemeen"
+          "n": "UNA GELLA Nageltips, 504 stuks heldere kunstnagels medium amandelvorm voor gel v",
+          "c": "Beauty"
         },
         {
-          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
-          "c": "Algemeen"
+          "n": "medicube PDRN Pink Peptide Serum met zalm-DNA 30ml | Glow Serum, peptide, niacin",
+          "c": "Beauty"
         },
         {
-          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
+          "n": "Medicube Zero Pore Blackhead Mud Mask",
+          "c": "Beauty"
         },
         {
-          "n": "Parkeerschijf Kangaro in blauwe kunstlederen behouder, K-0035D220, 13x10.5x0.2",
-          "c": "Algemeen"
+          "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Exfoliërende met glycolzuur, ve",
+          "c": "Beauty"
         },
         {
-          "n": "RD9 Sneeuwkettingen van metaal, RD9 mm, maat nr. 130, set van 2 stuks, handschoe",
-          "c": "Algemeen"
+          "n": "Olivia Garden Fingerbrush Boar & Nylon Detangling Brush",
+          "c": "Beauty"
+        },
+        {
+          "n": "Olaplex N°.7 Bonding Oil™ High Shine & Heat Protectant Hair Oil, 30 mL | Instant",
+          "c": "Beauty"
+        },
+        {
+          "n": "BUTBU Kunstmatige nepnagels tips,zachte gel volledige dekking nagel tip,heldere ",
+          "c": "Beauty"
+        },
+        {
+          "n": "L'Oréal Paris Telescopic Mascara Black | Mascara geeft lift en lengte aan de wim",
+          "c": "Beauty"
+        },
+        {
+          "n": "Philips Neustrimmer 5000 Serie - Trim neus-, oor- en wenkbrauwhaar - Volledig af",
+          "c": "Beauty"
+        },
+        {
+          "n": "L'Oréal Filler Glass Skin Hydrogel Masker | Hydrogel masker geeft intense hydrat",
+          "c": "Beauty"
+        },
+        {
+          "n": "MEDICUBE Deep Vita C Pad (70Pcs) | Diep hydraterende en resurfacing pad met vita",
+          "c": "Beauty"
+        },
+        {
+          "n": "KIKO Milano Lip Volume Tutu Rose, 30 g | Lippenverzorging | Volume-Effect | Natu",
+          "c": "Beauty"
+        },
+        {
+          "n": "Rexona Men Advanced Protection Quantum Dry Anti-Transpirant Spray, biedt tot 72 ",
+          "c": "Beauty"
+        },
+        {
+          "n": "The Ordinary Niacinamide 10% + Zinc 1%, Verhelderend en egaliserend serum met ni",
+          "c": "Beauty"
+        },
+        {
+          "n": "Maybelline New York Grippy Serum Primer - Fixeert make-up voor 24 uur lang - For",
+          "c": "Beauty"
         },
         {
           "n": "Outsmarted Ultimate Editie Incl. 10 Superleuke Extra Categorieën | Kinderen, Tie",
@@ -869,6 +865,10 @@
         {
           "n": "Bitzee - Harry Potter Wizarding World - Interactief speelgoed met 20 personages ",
           "c": "Speelgoed"
+        },
+        {
+          "n": "USAopoly|Hues and Cues|Bordspel|Vanaf 8 jaar|Aantal spelers: 3-6|Speelduur: 30 m",
+          "c": "Speelgoed"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 16 Dec 2026 15:41 UTC",
+      "note": "amazon.com.be — gescraped 16 Dec 2026 23:17 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1126,30 +1126,6 @@
       ],
       "bestsellers": [
         {
-          "n": "ATM Gaming Mouton, gezelschapsspel familie en vrienden, geef dezelfde antwoorden",
-          "c": "Algemeen"
-        },
-        {
-          "n": "12 kerstcadeauzakjes, 23 x 17 x 10 cm, model 4 | Cadeauzakjes met handgrepen en ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
-          "c": "Algemeen"
-        },
-        {
-          "n": "RUSPEPA Omkeerbaar cadeaupapier voor Kerstmis, kleine rol van 43,2 cm x 10 m, mo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Grundl 865-11 Cotton Quick Uni breigaren 50 g zwart | Fijne haakwol, glanzend, h",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Buki 5426 Professionele Pottenbakker Studio",
-          "c": "Algemeen"
-        },
-        {
           "n": "Calvin Klein Set van 3 boxershorts voor heren",
           "c": "Algemeen"
         },
@@ -1174,51 +1150,27 @@
           "c": "Algemeen"
         },
         {
-          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
+          "n": "ATM Gaming Mouton, gezelschapsspel familie en vrienden, geef dezelfde antwoorden",
           "c": "Algemeen"
         },
         {
-          "n": "A Dictionary of Color Combinations",
+          "n": "12 kerstcadeauzakjes, 23 x 17 x 10 cm, model 4 | Cadeauzakjes met handgrepen en ",
           "c": "Algemeen"
         },
         {
-          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
+          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
           "c": "Algemeen"
         },
         {
-          "n": "Morsures: Nouveauté thriller 2026 - Maxime Chattam",
+          "n": "RUSPEPA Omkeerbaar cadeaupapier voor Kerstmis, kleine rol van 43,2 cm x 10 m, mo",
           "c": "Algemeen"
         },
         {
-          "n": "INFLUENCER LES MASSES: Les techniques psychologiques grâce auxquelles quelques p",
+          "n": "Grundl 865-11 Cotton Quick Uni breigaren 50 g zwart | Fijne haakwol, glanzend, h",
           "c": "Algemeen"
         },
         {
-          "n": "Changer l'eau des fleurs - Édition Film: Roman",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Flintronic Thermometer, hygrometer, binnen, kleine thermometer, digitale hygrome",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ALLBASA Muizenval, rattenval, lijm, muizenval, muisvanger, anti-muis, kleverige ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "NOKLEAD Hygrometer, indoor thermometer, digitale kantoorthermometer met temperat",
-          "c": "Algemeen"
-        },
-        {
-          "n": "PoolLeader Waterdichte douchelamp met aanraakbediening en afstandsbediening, opl",
-          "c": "Algemeen"
-        },
-        {
-          "n": "🌿 Cultivea® Mini - Klaar om te groeien Kit Bonsaï - Kwaliteitszaden - Tuinieren ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "PIC Anti-mottenval voor levensmiddelen – 12 x feromonenval voor keuken en | Vrij",
+          "n": "Buki 5426 Professionele Pottenbakker Studio",
           "c": "Algemeen"
         },
         {
@@ -1259,6 +1211,50 @@
         },
         {
           "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Creano® \"Organic Herbal Tea\" Bio Set 27 zakjes 9 verschillende soorten* | Buiten",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Creano Cadeauset met theebloemen in magnetische doos, “Witte, groene en zwarte t",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Lutti Long Fizz 200 g (1 stuk)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Creano® Biologische thee \"Organic Herbal Tea\" - Doos met 27 zakjes* | 9 soorten ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Changer l'eau des fleurs - Édition Film: Roman",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Morsures: Nouveauté thriller 2026 - Maxime Chattam",
+          "c": "Algemeen"
+        },
+        {
+          "n": "A Dictionary of Color Combinations",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Des Boum et des Paf",
           "c": "Algemeen"
         },
         {
@@ -1324,6 +1320,10 @@
         {
           "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
           "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
+          "c": "Elektronica"
         }
       ]
     },
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 16 Dec 2026 15:41 UTC",
+      "note": "amazon.de — gescraped 16 Dec 2026 23:17 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1541,7 +1541,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD6419USD6419",
+          "n": "1 aanbieding voorUSD6419USD6419",
           "c": "Algemeen"
         },
         {
@@ -1565,19 +1565,19 @@
           "c": "Algemeen"
         },
         {
-          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,12",
-          "c": "Algemeen"
-        },
-        {
           "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
           "c": "Algemeen"
         },
         {
           "n": "USD 26,20",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 16,12",
           "c": "Algemeen"
         },
         {
@@ -1637,50 +1637,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD3939USD3939",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD640USD640",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Salcar Lichtketting met 360 leds, laagspanning, waterdicht, decoratieve verlicht",
-          "c": "Algemeen"
-        },
-        {
-          "n": "6 aanbiedingen vanUSD1724USD1724",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SALCAR 2 m kerstboomverlichting met ring en 8 slingers, warmwit | Lichtsnoer met",
-          "c": "Algemeen"
-        },
-        {
-          "n": "11 aanbiedingen vanUSD1508USD1508",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3 aanbiedingen vanUSD1939USD1939",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gritin Leeslamp boek klem, USB oplaadbare boeklamp met 19 leds | 3 kleurtemperat",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3 aanbiedingen vanUSD1344USD1344",
-          "c": "Algemeen"
-        },
-        {
           "n": "BIODANCE Bio-collageen echt diep masker voor poriënbehandeling (4ea) | Kollagen ",
           "c": "Algemeen"
         },
@@ -1709,7 +1665,51 @@
           "c": "Algemeen"
         },
         {
+          "n": "3 aanbiedingen vanUSD1939USD1939",
+          "c": "Algemeen"
+        },
+        {
           "n": "(USD 0,63/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "5 aanbiedingen vanUSD1497USD1497",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD3939USD3939",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD640USD640",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Salcar Lichtketting met 360 leds, laagspanning, waterdicht, decoratieve verlicht",
+          "c": "Algemeen"
+        },
+        {
+          "n": "7 aanbiedingen vanUSD1724USD1724",
+          "c": "Algemeen"
+        },
+        {
+          "n": "SALCAR 2 m kerstboomverlichting met ring en 8 slingers, warmwit | Lichtsnoer met",
+          "c": "Algemeen"
+        },
+        {
+          "n": "11 aanbiedingen vanUSD1508USD1508",
+          "c": "Algemeen"
+        },
+        {
+          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gritin Leeslamp boek klem, USB oplaadbare boeklamp met 19 leds | 3 kleurtemperat",
           "c": "Algemeen"
         }
       ]
