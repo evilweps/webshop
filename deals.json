@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T11:19:22.309478+00:00",
-  "updated_fmt": "17 December 2026 om 11:19",
+  "updated": "2026-12-17T20:51:29.857732+00:00",
+  "updated_fmt": "17 December 2026 om 20:51",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 17 Dec 2026 11:19 UTC",
+      "note": "bol.com — gescraped 17 Dec 2026 20:51 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 17 Dec 2026 11:19 UTC",
+      "note": "amazon.nl — gescraped 17 Dec 2026 20:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -763,22 +763,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
-          "c": "Algemeen"
-        },
-        {
-          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "RD9 Sneeuwkettingen van metaal, RD9 mm, maat nr. 130, set van 2 stuks, handschoe",
-          "c": "Algemeen"
-        },
-        {
           "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
           "c": "Algemeen"
         },
@@ -800,6 +784,22 @@
         },
         {
           "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
+          "c": "Algemeen"
+        },
+        {
+          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
+          "c": "Algemeen"
+        },
+        {
+          "n": "RD9 Sneeuwkettingen van metaal, RD9 mm, maat nr. 130, set van 2 stuks, handschoe",
           "c": "Algemeen"
         },
         {
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 17 Dec 2026 11:19 UTC",
+      "note": "amazon.com.be — gescraped 17 Dec 2026 20:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1150,6 +1150,30 @@
           "c": "Algemeen"
         },
         {
+          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Changer l'eau des fleurs - Édition Film: Roman",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Morsures: Nouveauté thriller 2026 - Maxime Chattam",
+          "c": "Algemeen"
+        },
+        {
+          "n": "A Dictionary of Color Combinations",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Des Boum et des Paf",
+          "c": "Algemeen"
+        },
+        {
           "n": "Blukar Oplaadbare hoofdlamp, 2000 lm, zeer krachtig | 10 verlichtingsmodi en hel",
           "c": "Algemeen"
         },
@@ -1174,50 +1198,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Changer l'eau des fleurs - Édition Film: Roman",
-          "c": "Algemeen"
-        },
-        {
-          "n": "A Dictionary of Color Combinations",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Des Boum et des Paf",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Morsures: Nouveauté thriller 2026 - Maxime Chattam",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
-          "c": "Algemeen"
-        },
-        {
-          "n": "GOTCOZY Verwarmde deken, 130 x 180 cm, flanel, verwarmde deken, roze | 9 warmte-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
-          "c": "Algemeen"
-        },
-        {
           "n": "ATM Gaming Mouton, gezelschapsspel familie en vrienden, geef dezelfde antwoorden",
           "c": "Algemeen"
         },
@@ -1239,6 +1219,26 @@
         },
         {
           "n": "OWill 12 vellen cadeaupapier van kraftpapier, recyclebaar met koord",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
+          "c": "Algemeen"
+        },
+        {
+          "n": "GOTCOZY Verwarmde deken, 130 x 180 cm, flanel, verwarmde deken, roze | 9 warmte-",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
           "c": "Algemeen"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 17 Dec 2026 11:19 UTC",
+      "note": "amazon.de — gescraped 17 Dec 2026 20:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1517,23 +1517,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 44,27",
-          "c": "Algemeen"
-        },
-        {
           "n": "Jacobson jersey hoeslaken, katoen, antraciet, 90x200 - 100x200 cm",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1076USD1076",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD990USD990",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD6416USD6416",
           "c": "Algemeen"
         },
         {
@@ -1541,19 +1525,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD1807USD1807",
-          "c": "Algemeen"
-        },
-        {
           "n": "Couchbar Snackbox van bamboe - bankbar personaliseerbaar incl. geschenkdoos | Ba",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD3006USD3006",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 12,67",
           "c": "Algemeen"
         },
         {
@@ -1561,19 +1533,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 26,18",
-          "c": "Algemeen"
-        },
-        {
           "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,11",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 13,59",
           "c": "Algemeen"
         },
         {
@@ -1581,15 +1541,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 14,09",
-          "c": "Algemeen"
-        },
-        {
           "n": "Dedoles lustige Socken Unisex Damen Herren Kinder Baumwolle coole Designs | kleu",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD806USD806",
           "c": "Algemeen"
         },
         {
@@ -1597,15 +1549,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD2709USD2709",
-          "c": "Algemeen"
-        },
-        {
           "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 19,01",
           "c": "Algemeen"
         },
         {
@@ -1613,15 +1557,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1280USD1280",
-          "c": "Algemeen"
-        },
-        {
           "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 4,04/eenheid)",
           "c": "Algemeen"
         },
         {
@@ -1629,15 +1565,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD1395USD1395",
-          "c": "Algemeen"
-        },
-        {
           "n": "BIODANCE Bio-collageen echt diep masker voor poriënbehandeling (4ea) | Kollagen ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD1644USD1644",
           "c": "Algemeen"
         },
         {
@@ -1645,15 +1573,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD2790USD2790",
-          "c": "Algemeen"
-        },
-        {
           "n": "Maybelline New York Black Mascara voor extreem lange wimpers, wimper sensationel",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 824,89/l)",
           "c": "Algemeen"
         },
         {
@@ -1661,27 +1581,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD1938USD1938",
-          "c": "Algemeen"
-        },
-        {
-          "n": "5 aanbiedingen vanUSD1497USD1497",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 0,62/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD3937USD3937",
-          "c": "Algemeen"
-        },
-        {
           "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD640USD640",
           "c": "Algemeen"
         },
         {
@@ -1693,15 +1593,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD1344USD1344",
-          "c": "Algemeen"
-        },
-        {
           "n": "Salcar Lichtketting met 360 leds, laagspanning, waterdicht, decoratieve verlicht",
-          "c": "Algemeen"
-        },
-        {
-          "n": "8 aanbiedingen vanUSD1550USD1550",
           "c": "Algemeen"
         },
         {
@@ -1709,8 +1601,116 @@
           "c": "Algemeen"
         },
         {
-          "n": "10 aanbiedingen vanUSD1550USD1550",
+          "n": "FUJIFILM INSTAX mini 13™ Instant Camera voor volwassenen, camera met onmiddellij",
           "c": "Algemeen"
+        },
+        {
+          "n": "Frameo Digitale fotolijst, wifi, 10,1 inch, HD 1280 x 800 IPS touchscreen, elekt",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Frameo Digitale fotolijst, hout, wifi, met 32 GB, 10,1 inch, elektronische fotol",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DJI Mic Mini (2 zenders, 1 ontvanger, oplaadschaal), draadloze lavaliermicrofoon",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Frameo 10,1 inch WiFi digitale fotolijst, 1280 x 800 HD IPS touchscreen, 32 GB g",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Frameo Digitale fotolijst WLAN 10.1\" walnoot 1280x800 HD IPS 32G | Lijst van Noo",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon.de Visa-card(niet beschikbaar in Nederland/België)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "PayPal Ratenzahlung",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Amazon Business Amex-kaart",
+          "c": "Algemeen"
+        },
+        {
+          "n": "EMSA Reismok, klassieke thermobeker, dubbelwandige vacuüm-isolatie | Shopper cat",
+          "c": "Keuken"
+        },
+        {
+          "n": "the carpet the carpet Relax pluizig laagpolig tapijt, antislip onderkant, wasbaa",
+          "c": "Keuken"
+        },
+        {
+          "n": "Philips Pluisscheerapparaat, zwart, 2 hoogte-instellingen | 8800 tpm, 3 maasmate",
+          "c": "Keuken"
+        },
+        {
+          "n": "JURA Originele CLARIS Smart+ waterfilter 3-pack (24233) | Filterpatroon met RFID",
+          "c": "Keuken"
+        },
+        {
+          "n": "Mepal - Mueslibeker Ellipse - 500 ml - Nordic sage | Praktische yoghurtbeker om ",
+          "c": "Keuken"
+        },
+        {
+          "n": "Beat That, partyspel met 160 vaardigheidsuitdagingen, vanaf 9 jaar | Duitse edit",
+          "c": "Keuken"
+        },
+        {
+          "n": "BEDSURE Hoodiedeken met mouwen - grijs 95 x 85 cm, knuffeldeken als cadeau | Dra",
+          "c": "Keuken"
+        },
+        {
+          "n": "Yankee Candle Christmas Magic Geurkaars in glas (groot), kaars met lange branddu",
+          "c": "Keuken"
+        },
+        {
+          "n": "BEDSURE Sherpa knuffeldeken pluizig 150x200 - bankdeken, grijs | Dikke wollen de",
+          "c": "Keuken"
+        },
+        {
+          "n": "BEDSURE Verwarmingsdeken elektrische knuffeldeken - 200x180cm, grijs | Met autom",
+          "c": "Keuken"
+        },
+        {
+          "n": "BASICBIRD® Couchbar Snackbox, houten dienblad voor bank (zwart lichaam) | Organi",
+          "c": "Keuken"
+        },
+        {
+          "n": "Snort Funny – bekroond \"Wie lacht, verliest\" spel voor groot en klein, 150 belan",
+          "c": "Keuken"
+        },
+        {
+          "n": "Philips HD9350 / 90-waterkoker (2200 watt, 1,7 liter, roestvrij staal) | Met con",
+          "c": "Keuken"
+        },
+        {
+          "n": "MERRYXMAS 100 x kerstboomhaken: boomhaken in goud en zilver - S-vormige hangers ",
+          "c": "Keuken"
+        },
+        {
+          "n": "SCRIB3D P1 3D-printpen met display, PLA-filament en sjablonenboekset | PLA-filam",
+          "c": "Keuken"
+        },
+        {
+          "n": "BARBONS Hoeslaken 180x200cm - 100% katoen hoeslaken donkergrijs | Oeko-Tex-gecer",
+          "c": "Keuken"
+        },
+        {
+          "n": "sleepling Hoofdkussen 80x80 cm, allergiekussen, comfort 100 | Groot slaapkussen ",
+          "c": "Keuken"
+        },
+        {
+          "n": "Amazon Basics Jersey hoeslaken 180cm x 200cm, 100% katoen, tot 30 cm matrashoogt",
+          "c": "Keuken"
+        },
+        {
+          "n": "JURA originele reinigingstabletten koffiemachine 6 stuks (24225) | 3-fasen: rein",
+          "c": "Keuken"
         }
       ]
     }
