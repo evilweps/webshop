@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T20:51:29.857732+00:00",
-  "updated_fmt": "17 December 2026 om 20:51",
+  "updated": "2026-12-18T01:51:01.430835+00:00",
+  "updated_fmt": "18 December 2026 om 01:51",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 17 Dec 2026 20:51 UTC",
+      "note": "bol.com — gescraped 18 Dec 2026 01:51 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 17 Dec 2026 20:51 UTC",
+      "note": "amazon.nl — gescraped 18 Dec 2026 01:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -695,23 +695,27 @@
           "c": "Algemeen"
         },
         {
-          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
+          "n": "AUAUY LED-lichte halsband, USB oplaadbare in lengte verstelbare huisdierveilighe",
           "c": "Algemeen"
         },
         {
-          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
+          "n": "Simple Solution Extreme Vlek- & Geurverwijderaar Drievoudige Kracht 750ml | Extr",
           "c": "Algemeen"
         },
         {
-          "n": "Victorinox Dunschiller \"Ypso\", dunschiller voor groenten, fruit, gekarteld, twee",
+          "n": "Vitakraft Vloeibare snack voor katten, kattenlekkernijen in mega-verpakking (48 ",
           "c": "Algemeen"
         },
         {
-          "n": "Victorinox Swiss Classic, Schil- en groentemes set, 2-delig, extra scherp lemmet",
+          "n": "Earth Rated Huisdierdoekjes voor Honden, Hypoallergeen, Reinigend en Hydrerend, ",
           "c": "Algemeen"
         },
         {
-          "n": "Bedsure Knuffeldeken Pluizige Bubbeldeken - Beige, 130x170 cm | Bankdeken, dikke",
+          "n": "Migipaws Interactief MigiMouse Kattenspeeltje voor Binnenkatten, 360° Rollend en",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gourmet Perle Mini Filets in Saus Kip - Katten natvoer - (60 x 85g)",
           "c": "Algemeen"
         },
         {
@@ -735,31 +739,43 @@
           "c": "Algemeen"
         },
         {
-          "n": "MEDICUBE Collagen Night Wrapping Mask 75Ml | Vochtverzorging en elasticiteit met",
+          "n": "Neutrogena Hydro Boost Aqua Gel 50 ml | vochtinbrengende gel, vochtinbrengende c",
           "c": "Algemeen"
         },
         {
-          "n": "AUAUY LED-lichte halsband, USB oplaadbare in lengte verstelbare huisdierveilighe",
+          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
           "c": "Algemeen"
         },
         {
-          "n": "Migipaws Interactief MigiMouse Kattenspeeltje voor Binnenkatten, 360° Rollend en",
+          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
           "c": "Algemeen"
         },
         {
-          "n": "Simple Solution Extreme Vlek- & Geurverwijderaar Drievoudige Kracht 750ml | Extr",
+          "n": "Victorinox Dunschiller \"Ypso\", dunschiller voor groenten, fruit, gekarteld, twee",
           "c": "Algemeen"
         },
         {
-          "n": "Vitakraft Vloeibare snack voor katten, kattenlekkernijen in mega-verpakking (48 ",
+          "n": "TrendPlain Oil Spray Bottle, Olie Spray Fles 470 ml Zwart-1 | Oil dispenser, oli",
           "c": "Algemeen"
         },
         {
-          "n": "Earth Rated Huisdierdoekjes voor Honden, Hypoallergeen, Reinigend en Hydrerend, ",
+          "n": "Bedsure Knuffeldeken Pluizige Bubbeldeken - Beige, 130x170 cm | Bankdeken, dikke",
           "c": "Algemeen"
         },
         {
-          "n": "Gourmet Perle Mini Filets in Saus Kip - Katten natvoer - (60 x 85g)",
+          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
+          "c": "Algemeen"
+        },
+        {
+          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
+          "c": "Algemeen"
+        },
+        {
+          "n": "RD9 Sneeuwkettingen van metaal, RD9 mm, maat nr. 130, set van 2 stuks, handschoe",
           "c": "Algemeen"
         },
         {
@@ -787,27 +803,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
-          "c": "Algemeen"
-        },
-        {
-          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "RD9 Sneeuwkettingen van metaal, RD9 mm, maat nr. 130, set van 2 stuks, handschoe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Apple AirTag (2e generatie): Tracker voor sleutelhanger, portemonnee en meer; Lo",
+          "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
+          "n": "Apple AirTag (2e generatie): Tracker voor sleutelhanger, portemonnee en meer; Lo",
           "c": "Elektronica"
         },
         {
@@ -831,11 +831,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
+          "n": "Apple EarPods met Lightning-connector ​​​​​​​",
           "c": "Elektronica"
         },
         {
-          "n": "Apple EarPods met Lightning-connector ​​​​​​​",
+          "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
           "c": "Elektronica"
         },
         {
@@ -843,19 +843,19 @@
           "c": "Elektronica"
         },
         {
-          "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 2M | Alum",
-          "c": "Elektronica"
-        },
-        {
           "n": "INIU 240W USB-C kabel, [2-pack, 2m] Snellaadkabel USBC naar USBC | Gevlochten ny",
           "c": "Elektronica"
         },
         {
-          "n": "FRAMEO Digitale fotolijst, wifi, 32 GB, digitale fotolijst, 10,1 inch, 1280 x 80",
+          "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 2M | Alum",
           "c": "Elektronica"
         },
         {
           "n": "Brennenstuhl Bremounta Stekkerdoos, 6-Voudig (Stekkerblok voor bevestiging , 3m ",
+          "c": "Elektronica"
+        },
+        {
+          "n": "FRAMEO Digitale fotolijst, wifi, 32 GB, digitale fotolijst, 10,1 inch, 1280 x 80",
           "c": "Elektronica"
         },
         {
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 17 Dec 2026 20:51 UTC",
+      "note": "amazon.com.be — gescraped 18 Dec 2026 01:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1126,204 +1126,124 @@
       ],
       "bestsellers": [
         {
-          "n": "Calvin Klein Set van 3 boxershorts voor heren",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ROCKBROS Fleece bivakmuts, balaclava, halswarmer, winter, dames en heren, winddi",
-          "c": "Algemeen"
-        },
-        {
-          "n": "NxnChc Grappige sokken voor dames en heren, uniseks, diverse motieven, dieren, e",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FLYWIND Humoristische herensokken, maat 43-46, cadeau voor heren, fantasiesokken",
-          "c": "Algemeen"
-        },
-        {
-          "n": "WESTWOOD FOX Winddichte thermische winterhandschoenen, voor touchscreen, antisli",
-          "c": "Algemeen"
-        },
-        {
-          "n": "MASSA Paillettensokken – eenheidsmaat – perfect, uniek, Wesh, Tana, prinses, pip",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Changer l'eau des fleurs - Édition Film: Roman",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Morsures: Nouveauté thriller 2026 - Maxime Chattam",
-          "c": "Algemeen"
-        },
-        {
-          "n": "A Dictionary of Color Combinations",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Des Boum et des Paf",
-          "c": "Algemeen"
-        },
-        {
           "n": "Blukar Oplaadbare hoofdlamp, 2000 lm, zeer krachtig | 10 verlichtingsmodi en hel",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Muzikale boksmachine 2025 voor volwassenen en kinderen, intelligente bluetooth-b",
-          "c": "Algemeen"
+          "c": "Sport"
         },
         {
           "n": "Flintronic Fitnessaccessoires voor dames, heren, kinderen",
-          "c": "Algemeen"
+          "c": "Sport"
+        },
+        {
+          "n": "Muzikale boksmachine 2025 voor volwassenen en kinderen, intelligente bluetooth-b",
+          "c": "Sport"
         },
         {
           "n": "COTOP Raynauds USB-handwarmer, oplaadbaar, cadeau voor mannen en vrouwen, 6000 m",
-          "c": "Algemeen"
+          "c": "Sport"
         },
         {
           "n": "TRESKO Trainingsmat voor fitness, yoga, pilates en gymnastiek, afmetingen 185 x ",
-          "c": "Algemeen"
+          "c": "Sport"
         },
         {
           "n": "Chauffe Main Portable, 2 en 1 Magnétiques,8000mAh Longue Durée,Double USB-C Rech",
-          "c": "Algemeen"
+          "c": "Sport"
         },
         {
-          "n": "ATM Gaming Mouton, gezelschapsspel familie en vrienden, geef dezelfde antwoorden",
-          "c": "Algemeen"
+          "n": "Intex Classic DuraBeam Luchtbed Compact | Opblaasbaar matras met golfstructuur v",
+          "c": "Sport"
         },
         {
-          "n": "12 kerstcadeauzakjes, 23 x 17 x 10 cm, model 4 | Cadeauzakjes met handgrepen en ",
-          "c": "Algemeen"
+          "n": "Garmin HRM 200 - Moniteur de fréquence cardiaque – Taille M–XL | Hr en HR in rea",
+          "c": "Sport"
         },
         {
-          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
-          "c": "Algemeen"
+          "n": "2-in-1 magnetische oplaadbare handwarmer, 4 niveaus, USB-C | Snel opwarmen in 3 ",
+          "c": "Sport"
         },
         {
-          "n": "Grundl 865-11 Cotton Quick Uni breigaren 50 g zwart | Fijne haakwol, glanzend, h",
-          "c": "Algemeen"
+          "n": "Lot de 2 chauffe-mains électriques rechargeables USB | Chauffe-mains magnétique ",
+          "c": "Sport"
         },
         {
-          "n": "RUSPEPA Omkeerbaar cadeaupapier voor Kerstmis, kleine rol van 43,2 cm x 10 m, mo",
-          "c": "Algemeen"
+          "n": "Blukar Hoofdlamp, oplaadbaar, 2000 l, superhelder, licht, led | Krachtige voorla",
+          "c": "Sport"
         },
         {
-          "n": "OWill 12 vellen cadeaupapier van kraftpapier, recyclebaar met koord",
-          "c": "Algemeen"
+          "n": "2 en 1 Magnétiques Chauffe Mains Rechargeables, 3000 mAh Chaufferette | Portable",
+          "c": "Sport"
         },
         {
-          "n": "Matrasbeschermer, 90 x 200 cm, waterdicht, hoeslaken van katoen en microvezel, b",
-          "c": "Algemeen"
+          "n": "Gritin Bande Élastique Fitness, 5 Bandes de Résistance Élastique en Latex | Équi",
+          "c": "Sport"
         },
         {
-          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
-          "c": "Algemeen"
+          "n": "Eastpak Padded Pak'R Rugzak, 40 Cm, 24 L | Gevoerde achterkant, waterbestendig, ",
+          "c": "Sport"
         },
         {
-          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
-          "c": "Algemeen"
+          "n": "Snel opladen handwarmer met 10 uur looptijd, snelle verwarming in 3 seconden | C",
+          "c": "Sport"
         },
         {
-          "n": "GOTCOZY Verwarmde deken, 130 x 180 cm, flanel, verwarmde deken, roze | 9 warmte-",
-          "c": "Algemeen"
+          "n": "Intex Queen 64428ND Opblaasbaar pluche matras met RP-technologievezel, 152 x 203",
+          "c": "Sport"
         },
         {
-          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
-          "c": "Algemeen"
+          "n": "Blukar Oplaadbare LED-hoofdlamp, 8000 lm Zoombaar, 3 Lichten 5 Modi | 4400 mAh, ",
+          "c": "Sport"
         },
         {
-          "n": "L'Oréal Paris - Telescopic mascara - zwart - 8 ml | Verlengend effect tot + 71%,",
-          "c": "Algemeen"
+          "n": "UNBON Led-hoofdlamp, ultrakrachtig, oplaadbaar, USB C, met bewegingsmelder en ma",
+          "c": "Sport"
         },
         {
-          "n": "Biodance Real Deep Mask Bio Collageen Mask, 34 g | Origineel Koreaans hydrogel g",
-          "c": "Algemeen"
+          "n": "Hy-Pro Officieel gelicentieerd voetbal Champions League maat 5",
+          "c": "Sport"
         },
         {
-          "n": "Maybelline New York Lash Sensational Sky High Mascara, zwart voor extreem lange ",
-          "c": "Algemeen"
+          "n": "Lampe de Poitrine pour Course à Pied, LED USB-C Rechargeable, 3 Modes | Lampe de",
+          "c": "Sport"
         },
         {
-          "n": "Philips OneBlade 360 authentiek gezicht + lichaam - elektrische baardtrimmer, li",
-          "c": "Algemeen"
+          "n": "OCOOPA UT5 Nano Oplaadbare handwarmers, 2 stuks, elektrische handwarmer, herbrui",
+          "c": "Sport"
         },
         {
-          "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
-          "c": "Algemeen"
+          "n": "Under Armour UA Charged Commit TR 3 Hardloopschoenen voor heren met maximale dem",
+          "c": "Sport"
         },
         {
-          "n": "BIODANCE 60 stuks collageenpeptide hydrogel patches onder de ogen | Diepe absorp",
-          "c": "Algemeen"
+          "n": "Oplaadbare handwarmer, 2-in-1 herbruikbare handwarmer, herbruikbare elektrische ",
+          "c": "Sport"
         },
         {
-          "n": "Duracell Specialty 2032 Lithium-knoopcelbatterij 3V, verpakking van 4 stuks (DL2",
-          "c": "Elektronica"
+          "n": "FLINTRONIC Enkelbanden met D-ringen, uniseks, voor fitness en beentraining",
+          "c": "Sport"
         },
         {
-          "n": "Duracell AA Plus Alkaline Batterijen (Verpakking van 24) 1,5V, LR06 | Gaan tot 1",
-          "c": "Elektronica"
+          "n": "WESTWOOD FOX Winddichte thermische winterhandschoenen, voor touchscreen, antisli",
+          "c": "Sport"
         },
         {
-          "n": "JETech Gehard glas voor iPhone 17, 3 stuks | 9H displaybescherming, transparant,",
-          "c": "Elektronica"
+          "n": "Elektrische handwarmers, oplaadbaar via USB, herbruikbare elektrische handwarmer",
+          "c": "Sport"
         },
         {
-          "n": "TOCOL Beschermhoes voor iPhone 18 Pro Max, compatibel met MagSafe | Geïntegreerd",
-          "c": "Elektronica"
+          "n": "COZII Chaussettes chauffantes pour homme et femme, 5 V, 5000 mAh, grande batteri",
+          "c": "Sport"
         },
         {
-          "n": "Fujifilm INSTAX Mini WW 2 Fuji 16386016 MINI Instant Film geschikt voor polaroid",
-          "c": "Elektronica"
+          "n": "Speedo Biofuse 2.0 Zwembril, uniseks, 1 stuk",
+          "c": "Sport"
         },
         {
-          "n": "VARTA AA-batterijen, 40 stuks, Industrial Pro, alkalinebatterij, 1,5 V, opbergpa",
-          "c": "Elektronica"
+          "n": "2 stuks 10000 mAh oplaadbare elektrische handwarmers met dubbelzijdige verwarmin",
+          "c": "Sport"
         },
         {
-          "n": "Apple EarPods met Lightning-aansluiting​​​​​​",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple AirTag (2e generatie): tracker voor sleutelhangers, portemonnee en meer; l",
-          "c": "Elektronica"
-        },
-        {
-          "n": "SanDisk 128 GB Ultra microSDXC UHS-I kaart + SD-adapter, tot 140 MB/s, klasse 10",
-          "c": "Elektronica"
-        },
-        {
-          "n": "CANSHN Magnetische beschermhoes voor iPhone 18 Pro (6,3 inch), compatibel met Ma",
-          "c": "Elektronica"
-        },
-        {
-          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro Max, 2 stuks | Privacy, 9H gehard",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
-          "c": "Elektronica"
-        },
-        {
-          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
-          "c": "Elektronica"
-        },
-        {
-          "n": "NEW'C 3 Stuks, Screen Protector voor iPhone 14, 13, 13 Pro (6,1\"), Gehard Glass ",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Amazon Basics Industriële AA-alkalinebatterijen, 40 stuks",
-          "c": "Elektronica"
+          "n": "Sparrow FlipFlow Thermosfles, 500 ml/750 ml/1 l/1,2 l, roestvrij staal | Waterfl",
+          "c": "Sport"
         }
       ]
     },
@@ -1334,7 +1254,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 17 Dec 2026 20:51 UTC",
+      "note": "amazon.de — gescraped 18 Dec 2026 01:51 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
