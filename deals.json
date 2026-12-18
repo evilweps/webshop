@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T16:31:19.372820+00:00",
-  "updated_fmt": "18 December 2026 om 16:31",
+  "updated": "2026-12-18T20:52:41.622267+00:00",
+  "updated_fmt": "18 December 2026 om 20:52",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 18 Dec 2026 16:31 UTC",
+      "note": "bol.com — gescraped 18 Dec 2026 20:52 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 18 Dec 2026 16:31 UTC",
+      "note": "amazon.nl — gescraped 18 Dec 2026 20:52 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -671,142 +671,6 @@
       ],
       "bestsellers": [
         {
-          "n": "Oplaadbare handwarmers, 2 stuks, 4 instelbare warmtestanden, dubbelzijdige warmt",
-          "c": "Algemeen"
-        },
-        {
-          "n": "AOHAN Waterfles van 1 liter met lekvrije klapdeksel, BPA-vrije sportdrinkfles me",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Oplaadbare Elektrische Handwarmer 2 stuks, 4 Standen | Opwarmen in 3s, magnetisc",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Fitgriff® Lifting Straps Gym (Gewatteerd) - Polsbanden Fitness voor Gewichtheffe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "RED DRAGON | Darts Axis 24g Steeltip | Wolfraam | Flights, Schachten en Etui Inb",
-          "c": "Algemeen"
-        },
-        {
-          "n": "POWEROWL Handwarmer, elektrisch, oplaadbaar, 2 stuks, 6000 mAh | 3 warmtestanden",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "TrendPlain Oil Spray Bottle, Olie Spray Fles 470 ml Zwart-1 | Oil dispenser, oli",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Kaasdoek Tafelloper Donkerrood, 300 x 90 CM Boho Gaas Tafelloper voor Bruiloften",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Victorinox Dunschiller \"Ypso\", dunschiller voor groenten, fruit, gekarteld, twee",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Maybelline Lash Sensational Sky High Black 7.2ml | Lengte mascara verlengt de wi",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips OneBlade Original 360 mesjes, geschikt voor alle OneBlade- en Pro-modell",
-          "c": "Algemeen"
-        },
-        {
-          "n": "L'Oréal Paris Infaillible 3-second Setting Mist | Fixeermist zorgt voor een lang",
-          "c": "Algemeen"
-        },
-        {
-          "n": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Pepti",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KIKO Milano 3D Hydra Lipgloss - Kleur 44 Disruptive Brown | Hydraterend | 3D Vol",
-          "c": "Algemeen"
-        },
-        {
-          "n": "AUAUY LED-lichte halsband, USB oplaadbare in lengte verstelbare huisdierveilighe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Earth Rated Huisdierdoekjes voor Honden, Hypoallergeen, Reinigend en Hydrerend, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gourmet Perle Mini Filets in Saus Kip - Katten natvoer - (60 x 85g)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Migipaws Interactief MigiMouse Kattenspeeltje voor Binnenkatten, 360° Rollend en",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Simple Solution Extreme Vlek- & Geurverwijderaar Drievoudige Kracht 750ml | Extr",
-          "c": "Algemeen"
-        },
-        {
-          "n": "IAMS Junior kattendroogvoer met kip - droogvoer voor kittens van 1-12 maanden, 3",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
-          "c": "Algemeen"
-        },
-        {
-          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Parkeerschijf Kangaro in blauwe kunstlederen behouder, K-0035D220, 13x10.5x0.2",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Castrol EDGE 5W-30 LL Geavanceerde Volsynthetische Motorolie, 5L",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Fire TV Stick HD (nieuwste generatie), gratis en live tv, Alexa-spraakafs",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Kindle (nieuwste generatie), Scherm van 6 inch, 16 GB, Ube | Nu dunner, l",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Fire TV Stick 4K (nieuwste generatie), eenvoudig streamen in 4K, nieuwe F",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Echo Show 8 (nieuwste generatie), kleurrijk HD-scherm van 8,7 inch met ru",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
-          "c": "Algemeen"
-        },
-        {
           "n": "Apple AirTag (2e generatie): Tracker voor sleutelhanger, portemonnee en meer; Lo",
           "c": "Elektronica"
         },
@@ -855,6 +719,10 @@
           "c": "Elektronica"
         },
         {
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie) | Begin met streamen in snelle HD, ",
+          "c": "Elektronica"
+        },
+        {
           "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 3M | Alum",
           "c": "Elektronica"
         },
@@ -869,6 +737,134 @@
         {
           "n": "Anker 735 Oplader (Nano II), 65W, PPS, 3-Poorts, Opvouwbaar | Compact, voor MacB",
           "c": "Elektronica"
+        },
+        {
+          "n": "Brennenstuhl Bremounta Stekkerdoos 6-voudig met Schakelaar | Meervoudige stekker",
+          "c": "Elektronica"
+        },
+        {
+          "n": "TOCOL voor iPhone 18 Pro Max Case Compatibel met MagSafe, Bordeaux | Volledige C",
+          "c": "Elektronica"
+        },
+        {
+          "n": "NEW'C Screen Protector voor iPhone 17, 17 Pro/16 Pro met Installatiehulp | 3 Stu",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
+          "c": "Elektronica"
+        },
+        {
+          "n": "DURACELL AA Oplaadbare Batterijen, 4 Stuks, 1.2V, 2500 mAh NiMH | Vooraf Opgelad",
+          "c": "Elektronica"
+        },
+        {
+          "n": "SANDISK Ultra Dual Drive GO 128 GB, USB-C & USB-A, tot 400 MB/s lezen | USB flas",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Kindle (nieuwste generatie), Scherm van 6 inch, 16 GB, Ube | Nu dunner, l",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Anker Powerbank, 20.000mAh, 87W, USB-C Kabel | 1 USB-C en 1 USB-A Port, voor Mac",
+          "c": "Elektronica"
+        },
+        {
+          "n": "INIU Power Bank 20000mAh, Klein 45W PD Snel Opladen Externe Batterij | met Geïnt",
+          "c": "Elektronica"
+        },
+        {
+          "n": "DURACELL Optimum AA Alkaline batterijen, 12 Stuks, 1.5V, LR06 | 200% meer Power ",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Basics 40 stuks industriële AA-alkalinebatterijen, 1,5 volt, 5 jaar houdb",
+          "c": "Elektronica"
+        },
+        {
+          "n": "CANSHN Magnetische Schokbestendige hoes voor iPhone 18 Pro Max, Wijnrood | Volle",
+          "c": "Elektronica"
+        },
+        {
+          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
+          "c": "Boeken"
+        },
+        {
+          "n": "A Dictionary of Color Combinations",
+          "c": "Boeken"
+        },
+        {
+          "n": "Cozy Europe: Cute Coloring Book for Adults and Teens with Charming Characters an",
+          "c": "Boeken"
+        },
+        {
+          "n": "Half-Life 2: Raising the Bar (Revised Edition)",
+          "c": "Boeken"
+        },
+        {
+          "n": "Omdenken scheurkalender 2027",
+          "c": "Boeken"
+        },
+        {
+          "n": "Het cozy puzzelboek voor warme winterdagen",
+          "c": "Boeken"
+        },
+        {
+          "n": "Scheurkalender positieve spreuken 2027: Elke dag positieve energie",
+          "c": "Boeken"
+        },
+        {
+          "n": "Omdat je een geweldig meisje bent: Een bijzonder kinderboek over moed, innerlijk",
+          "c": "Boeken"
+        },
+        {
+          "n": "The Hunger Games Classic 5 Book Paperback Box Set: 1-5",
+          "c": "Boeken"
+        },
+        {
+          "n": "Is This a Plum?: An interactive, rhyming picture book with clever cut-through ho",
+          "c": "Boeken"
+        },
+        {
+          "n": "Cozy Cuties: A Cute and Comfy Colouring Book",
+          "c": "Boeken"
+        },
+        {
+          "n": "Pocket Sudoku & Aesthetic Ink Tracing: Volume 1 | 100 Medium Sudoku Puzzles & In",
+          "c": "Boeken"
+        },
+        {
+          "n": "Coloriages Mystères Disney - Très grands classiques Tome 2: Colorie les chiffres",
+          "c": "Boeken"
+        },
+        {
+          "n": "Red Rising: Book 1 of the Red Rising Saga",
+          "c": "Boeken"
+        },
+        {
+          "n": "Switchwords: How to Use One Word to Get What You Want",
+          "c": "Boeken"
+        },
+        {
+          "n": "Whistler: A Novel",
+          "c": "Boeken"
+        },
+        {
+          "n": "Cozy Friends: A relaxing cosy colouring book, from the bestselling author",
+          "c": "Boeken"
+        },
+        {
+          "n": "Lovely Places Cute & Easy Coloring Book: Adorable Travel Scenes, Cozy Moments, a",
+          "c": "Boeken"
+        },
+        {
+          "n": "AVENGERS SECRET WARS [MARVEL PREMIER COLLECTION]: 1",
+          "c": "Boeken"
+        },
+        {
+          "n": "How to Draw Patterns: Easy and Fun Step-by-Step Guide for Unique Creations",
+          "c": "Boeken"
         }
       ]
     },
@@ -879,7 +875,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 18 Dec 2026 16:31 UTC",
+      "note": "amazon.com.be — gescraped 18 Dec 2026 20:52 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1334,7 +1330,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 18 Dec 2026 16:31 UTC",
+      "note": "amazon.de — gescraped 18 Dec 2026 20:52 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
