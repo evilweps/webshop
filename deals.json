@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T15:54:37.610567+00:00",
-  "updated_fmt": "20 December 2026 om 15:54",
+  "updated": "2026-12-20T20:21:45.908643+00:00",
+  "updated_fmt": "20 December 2026 om 20:21",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 20 Dec 2026 15:54 UTC",
+      "note": "bol.com — gescraped 20 Dec 2026 20:21 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 20 Dec 2026 15:54 UTC",
+      "note": "amazon.nl — gescraped 20 Dec 2026 20:21 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -763,6 +763,10 @@
           "c": "Algemeen"
         },
         {
+          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
+          "c": "Algemeen"
+        },
+        {
           "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
           "c": "Algemeen"
         },
@@ -865,10 +869,6 @@
         {
           "n": "Anker Powerbank, 20.000mAh, 87W, USB-C Kabel | 1 USB-C en 1 USB-A Port, voor Mac",
           "c": "Elektronica"
-        },
-        {
-          "n": "NEW'C Screen Protector voor iPhone 14, iPhone 13, iPhone 13 Pro | 3 Stuks, Trans",
-          "c": "Elektronica"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 20 Dec 2026 15:54 UTC",
+      "note": "amazon.com.be — gescraped 20 Dec 2026 20:21 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1126,30 +1126,6 @@
       ],
       "bestsellers": [
         {
-          "n": "EA Sports FC 27",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Dune : deuxième partie",
-          "c": "Algemeen"
-        },
-        {
-          "n": "L'Odyssée",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Hunger games - l'intégrale - 5 films",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Spider-Man: Brand New Day",
-          "c": "Algemeen"
-        },
-        {
-          "n": "House of the Dragon - Saison 3",
-          "c": "Algemeen"
-        },
-        {
           "n": "Calvin Klein Set van 3 boxershorts voor heren",
           "c": "Algemeen"
         },
@@ -1190,7 +1166,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "A Dictionary of Color Combinations",
+          "n": "Des Boum et des Paf",
           "c": "Algemeen"
         },
         {
@@ -1259,6 +1235,30 @@
         },
         {
           "n": "Gründl Cotton Quick Uni katoengaren, 1 x 50 g / 125 m, Eierschaal | Fijn haak- e",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Giftgarden fotolijst 20×30 cm modern zwart – Fotolijst 20×30 cm, ideaal voor fot",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Flowen Matrasbeschermer 90 x 200 cm Waterdicht Katoenen Hoeslaken | Microvezelho",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "TrendPlain 470 ml Oliespuitfles, 2-in-1 Dispenser en Sproeier, Zwart | Olijfolie",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Cadeau voor dames, dubbelwandig, personaliseerbaar, geschenken, verjaardag, dame",
           "c": "Algemeen"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 20 Dec 2026 15:54 UTC",
+      "note": "amazon.de — gescraped 20 Dec 2026 20:21 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1577,47 +1577,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD3112USD3112",
+          "n": "4 aanbiedingen vanUSD2037USD2037",
           "c": "Algemeen"
         },
         {
           "n": "(USD 0,62/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD4621USD4621",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD638USD638",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gritin 19 LED Oplaadbare Boeklamp, Clip-on Leeslamp voor in Bed | Oogvriendelijk",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD1326USD1326",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
-          "c": "Algemeen"
-        },
-        {
-          "n": "hellum 100-delige lichtketting kerstboom binnen, warm wit, kabel groen | Lichtsn",
-          "c": "Algemeen"
-        },
-        {
-          "n": "6 aanbiedingen vanUSD2149USD2149",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Schuerzenfabrik E10 puntige kaars 34V 3W 10 stuks lichtboog vervangende lampen g",
           "c": "Algemeen"
         },
         {
@@ -1657,7 +1621,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "48 aanbiedingen vanUSD7806USD7806",
+          "n": "45 aanbiedingen vanUSD7806USD7806",
           "c": "Algemeen"
         },
         {
@@ -1666,6 +1630,42 @@
         },
         {
           "n": "1 aanbieding voorUSD10747USD10747",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD4621USD4621",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Jsdoin Led-mini-lichtketting met batterij, 6 x 20 micro lichtketting voor | 2 m ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD638USD638",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gritin 19 LED Oplaadbare Boeklamp, Clip-on Leeslamp voor in Bed | Oogvriendelijk",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD1326USD1326",
+          "c": "Algemeen"
+        },
+        {
+          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
+          "c": "Algemeen"
+        },
+        {
+          "n": "hellum 100-delige lichtketting kerstboom binnen, warm wit, kabel groen | Lichtsn",
+          "c": "Algemeen"
+        },
+        {
+          "n": "6 aanbiedingen vanUSD2149USD2149",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Schuerzenfabrik E10 puntige kaars 34V 3W 10 stuks lichtboog vervangende lampen g",
           "c": "Algemeen"
         },
         {
@@ -1689,7 +1689,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD2999USD2999",
+          "n": "2 aanbiedingen vanUSD3214USD3214",
           "c": "Algemeen"
         },
         {
