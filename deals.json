@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T11:54:54.206512+00:00",
-  "updated_fmt": "23 December 2026 om 11:54",
+  "updated": "2026-12-23T21:41:20.752692+00:00",
+  "updated_fmt": "23 December 2026 om 21:41",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 23 Dec 2026 11:54 UTC",
+      "note": "bol.com — gescraped 23 Dec 2026 21:41 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 23 Dec 2026 11:54 UTC",
+      "note": "amazon.nl — gescraped 23 Dec 2026 21:41 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -739,14 +739,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Omdenken scheurkalender 2027",
-          "c": "Algemeen"
-        },
-        {
           "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
           "c": "Algemeen"
         },
@@ -764,6 +756,14 @@
         },
         {
           "n": "Parkeerschijf Kangaro in blauwe kunstlederen behouder, K-0035D220, 13x10.5x0.2",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Omdenken scheurkalender 2027",
+          "c": "Algemeen"
+        },
+        {
+          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
           "c": "Algemeen"
         },
         {
@@ -851,10 +851,6 @@
           "c": "Elektronica"
         },
         {
-          "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 2M | Alum",
-          "c": "Elektronica"
-        },
-        {
           "n": "Brennenstuhl Bremounta Stekkerdoos 6-voudig met Schakelaar | Meervoudige stekker",
           "c": "Elektronica"
         },
@@ -869,6 +865,10 @@
         {
           "n": "Apple AirPods 5 Draadloze oortjes | Bluetooth-koptelefoon, Actieve Ruisonderdruk",
           "c": "Elektronica"
+        },
+        {
+          "n": "UGREEN USB C kabel 100W laadkabel USB-C PD 3.0 snelladekabel | PPS USB C naar US",
+          "c": "Elektronica"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 23 Dec 2026 11:54 UTC",
+      "note": "amazon.com.be — gescraped 23 Dec 2026 21:41 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1166,30 +1166,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "ATM Gaming Mouton Mouton - Grappig Snel Partygame - 3-9 Spelers - 12+ | Vind dez",
-          "c": "Algemeen"
-        },
-        {
-          "n": "12 kerstcadeauzakjes, 23 x 17 x 10 cm, model 2 | Cadeauzakjes met handgrepen en ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FullJoyHut Cadeaupapier, Kerstmis, glanzend, groen, 6 vellen, 50 x 70 cm | Cadea",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FIXCHORD Strijkband, strijkband voor zoom, Wonder Web zoomband, naadloos opstrij",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FullJoyHut Kerstcadeaupapier, kraftpapier, 10 vellen, 50 x 70 cm | 10 vintage mo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Ballonnen voor verjaardag, zwart en goud, 62 stuks, goud en zwart voor | Ballonn",
-          "c": "Algemeen"
-        },
-        {
           "n": "COTOP Raynauds USB-handwarmer, oplaadbaar, cadeau voor mannen en vrouwen, 6000 m",
           "c": "Algemeen"
         },
@@ -1214,6 +1190,30 @@
           "c": "Algemeen"
         },
         {
+          "n": "ATM Gaming Mouton Mouton - Grappig Snel Partygame - 3-9 Spelers - 12+ | Vind dez",
+          "c": "Algemeen"
+        },
+        {
+          "n": "12 kerstcadeauzakjes, 23 x 17 x 10 cm, model 2 | Cadeauzakjes met handgrepen en ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FullJoyHut Cadeaupapier, Kerstmis, glanzend, groen, 6 vellen, 50 x 70 cm | Cadea",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FIXCHORD Strijkband, strijkband voor zoom, Wonder Web zoomband, naadloos opstrij",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FullJoyHut Kerstcadeaupapier, kraftpapier, 10 vellen, 50 x 70 cm | 10 vintage mo",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Ballonnen voor verjaardag, zwart en goud, 62 stuks, goud en zwart voor | Ballonn",
+          "c": "Algemeen"
+        },
+        {
           "n": "Changer l'eau des fleurs: roman",
           "c": "Algemeen"
         },
@@ -1230,11 +1230,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
+          "n": "Le royaume de Nubie",
           "c": "Algemeen"
         },
         {
-          "n": "100% quiz foot",
+          "n": "Instinct - Tome 3 (3)",
           "c": "Algemeen"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 23 Dec 2026 11:54 UTC",
+      "note": "amazon.de — gescraped 23 Dec 2026 21:41 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1569,7 +1569,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD3104USD3104",
+          "n": "5 aanbiedingen vanUSD1489USD1489",
           "c": "Algemeen"
         },
         {
@@ -1673,43 +1673,43 @@
           "c": "Algemeen"
         },
         {
-          "n": "Amazon.de cadeaubon om te printen (verschillende motieven) | Thuis printen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 53,60",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Fysieke waardebon | in een geschenkdoos - voor elke gelegenheid",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Digitale voucher | Kerstmis",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Fysieke waardebon | Kerstmis",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Physical Amazon voucher - feest | Geburtstag",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 26,80",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon eGift-voucher – (onmiddellijke levering via e-mail of sms) | Amazon Desig",
-          "c": "Algemeen"
-        },
-        {
           "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
           "c": "Algemeen"
         },
         {
           "n": "4 aanbiedingen vanUSD2695USD2695",
+          "c": "Algemeen"
+        },
+        {
+          "n": "TODO Colours Lustige Socken mit Motiv - Mehrfarbige, Bunte, Verrückte für die Le",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1388USD1388",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Dedoles lustige Socken Unisex Damen Herren Kinder Baumwolle coole Designs | kleu",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1092USD1092",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 4,07/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 18,60",
           "c": "Algemeen"
         }
       ]
