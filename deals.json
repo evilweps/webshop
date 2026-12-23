@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T21:43:54.953132+00:00",
-  "updated_fmt": "22 December 2026 om 21:43",
+  "updated": "2026-12-23T02:59:27.188877+00:00",
+  "updated_fmt": "23 December 2026 om 02:59",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 22 Dec 2026 21:43 UTC",
+      "note": "bol.com — gescraped 23 Dec 2026 02:59 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 22 Dec 2026 21:43 UTC",
+      "note": "amazon.nl — gescraped 23 Dec 2026 02:59 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -671,204 +671,112 @@
       ],
       "bestsellers": [
         {
-          "n": "Oplaadbare handwarmers, 2 stuks, 4 instelbare warmtestanden, dubbelzijdige warmt",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Fitgriff® Lifting Straps Gym (Gewatteerd) - Polsbanden Fitness voor Gewichtheffe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "AOHAN Waterfles van 1 liter met lekvrije klapdeksel, BPA-vrije sportdrinkfles me",
-          "c": "Algemeen"
-        },
-        {
-          "n": "LEGO Editions Cristiano Ronaldo – Voetbalhoogtepunten 43012 | Speelgoed 10+ jaar",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Oplaadbare Elektrische Handwarmer 2 stuks, 4 Standen | Opwarmen in 3s, magnetisc",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Owala FreeSip Geïsoleerde roestvrijstalen waterfles met rietje voor sport en rei",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Owalna, kamionkowa podstawka pod łyżkę Le Creuset, Meringue",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
-          "c": "Algemeen"
-        },
-        {
-          "n": "TrendPlain Oil Spray Bottle, Olie Spray Fles 470 ml Zwart-1 | Oil dispenser, oli",
-          "c": "Algemeen"
-        },
-        {
           "n": "Maybelline Lash Sensational Sky High Black 7.2ml | Lengte mascara verlengt de wi",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Pepti",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "Medicube Zero Pore Blackhead Mud Mask",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "L'Oréal Paris Infaillible 3-second Setting Mist | Fixeermist zorgt voor een lang",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
           "n": "Philips OneBlade Original 360 mesjes, geschikt voor alle OneBlade- en Pro-modell",
-          "c": "Algemeen"
+          "c": "Beauty"
         },
         {
-          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
-          "c": "Algemeen"
+          "n": "KIKO Milano 3D Hydra Lipgloss - Kleur 35 Pearly Warm Mauve | Hydraterend | 3D Vo",
+          "c": "Beauty"
         },
         {
-          "n": "Omdenken scheurkalender 2027",
-          "c": "Algemeen"
+          "n": "Neutrogena Hydro Boost Aqua Gel 50 ml | vochtinbrengende gel, vochtinbrengende c",
+          "c": "Beauty"
         },
         {
-          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
-          "c": "Algemeen"
+          "n": "Medicube Salmon DNA PDRN Roze Collageen Capsulecrème, Gezichtscrème | Lichtgewic",
+          "c": "Beauty"
         },
         {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
-          "c": "Algemeen"
+          "n": "MEDICUBE Collagen Night Wrapping Mask 75Ml | Vochtverzorging en elasticiteit met",
+          "c": "Beauty"
         },
         {
-          "n": "Castrol EDGE 5W-30 LL Geavanceerde Volsynthetische Motorolie, 1L",
-          "c": "Algemeen"
+          "n": "L'Oréal Paris Telescopic Mascara Black | Mascara geeft lift en lengte aan de wim",
+          "c": "Beauty"
         },
         {
-          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
+          "n": "Dove Men+Care Advanced Invisible Dry Anti-Transpirant Deodorant Spray, biedt tot",
+          "c": "Beauty"
         },
         {
-          "n": "Parkeerschijf Kangaro in blauwe kunstlederen behouder, K-0035D220, 13x10.5x0.2",
-          "c": "Algemeen"
+          "n": "Olivia Garden Fingerbrush Boar & Nylon Detangling Brush",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Fire TV Stick HD (nieuwste generatie) | Begin met streamen in snelle HD, ",
-          "c": "Algemeen"
+          "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Exfoliërende met glycolzuur, ve",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
-          "c": "Algemeen"
+          "n": "The Ordinary Niacinamide 10% + Zinc 1%, Verhelderend en egaliserend serum met ni",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Fire TV Stick 4K (nieuwste generatie) | Eenvoudig streamen in 4K, Volledi",
-          "c": "Algemeen"
+          "n": "medicube PDRN Pink Peptide Serum met zalm-DNA 30ml | Glow Serum, peptide, niacin",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
-          "c": "Algemeen"
+          "n": "Philips OneBlade 360 Authentiek Face & Body Elektrische Baardtrimmer, Scheerappa",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Kindle (nieuwste generatie), Scherm van 6 inch, 16 GB, Grafiet | Nu dunne",
-          "c": "Algemeen"
+          "n": "L'Oréal Filler Glass Skin Hydrogel Masker | Hydrogel masker geeft intense hydrat",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Echo Show 8 (nieuwste generatie), kleurrijk HD-scherm van 8,7 inch met ru",
-          "c": "Algemeen"
+          "n": "Olaplex N°.7 Bonding Oil™ High Shine & Heat Protectant Hair Oil, 30 mL | Instant",
+          "c": "Beauty"
         },
         {
-          "n": "Apple AirTag (2e generatie): Tracker voor sleutelhanger, portemonnee en meer; Lo",
-          "c": "Elektronica"
+          "n": "BIODANCE Biologisch collageen Real Deep Mask, hydrogelmasker, poriënminimalisati",
+          "c": "Beauty"
         },
         {
-          "n": "JETech Screen Protector voor iPhone 18 Pro/17 Pro, 3 Stuks | 9H Gehard Glas, HD ",
-          "c": "Elektronica"
+          "n": "Maybelline New York Grippy Serum Primer - Fixeert make-up voor 24 uur lang - For",
+          "c": "Beauty"
         },
         {
-          "n": "DURACELL Plus AAA Alkaline batterijen, 18 Stuks, 1.5V, LR03 | Gaan Tot 100% Lang",
-          "c": "Elektronica"
+          "n": "Bruno Banani Magic Man Eau de Toilette 50 ml",
+          "c": "Beauty"
         },
         {
-          "n": "DURACELL 2032 Lithium-knoopcelbatterijen, 4 Stuks, 3V, CR2032 | Gaan Tot 70% Lan",
-          "c": "Elektronica"
+          "n": "BaByliss 32mm Krultang - Pro Satin Touch, 10 Temperatuurinstellingen, Snelle Opw",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
-          "c": "Elektronica"
+          "n": "L'Oréal Men Expert Barber Club Wash 200ml | Wasgel reinigt de huid",
+          "c": "Beauty"
         },
         {
-          "n": "FRAMEO Digitale fotolijst, wifi, 32 GB, digitale fotolijst, 10,1 inch, 1280 x 80",
-          "c": "Elektronica"
+          "n": "BUTBU Kunstmatige nepnagels tips,zachte gel volledige dekking nagel tip,heldere ",
+          "c": "Beauty"
         },
         {
-          "n": "instax Fujifilm mini Instant Film, 2x 10 vellen, 20 vellen, White border",
-          "c": "Elektronica"
+          "n": "UNA GELLA Amandel Nageltips, 504 stuks korte amandel kunstnagels, helder acryl p",
+          "c": "Beauty"
         },
         {
-          "n": "Amazon Basics 16 stuks oplaadbare AA NiMH-batterijen, 2000 mAh, 1000x op te lade",
-          "c": "Elektronica"
-        },
-        {
-          "n": "SANDISK Extreme microSD kaart 128 GB + adapter, tot 190 MB/s lezen | UHS-I, V30,",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple EarPods met Lightning-connector ​​​​​​​",
-          "c": "Elektronica"
-        },
-        {
-          "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
-          "c": "Elektronica"
-        },
-        {
-          "n": "INIU 240W USB-C kabel, [2-pack, 2m] Snellaadkabel USBC naar USBC | Gevlochten ny",
-          "c": "Elektronica"
-        },
-        {
-          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Brennenstuhl Bremounta Stekkerdoos 6-voudig met Schakelaar | Meervoudige stekker",
-          "c": "Elektronica"
-        },
-        {
-          "n": "NEW'C Screen Protector voor iPhone 17, 17 Pro/16 Pro met Installatiehulp | 3 Stu",
-          "c": "Elektronica"
-        },
-        {
-          "n": "PremiumCord Patchkabel UTP RJ45-RJ45 Cat6 5m Zwart",
-          "c": "Elektronica"
-        },
-        {
-          "n": "UGREEN HDMI 2.1 Kabel, 8K@60Hz, 4K@240Hz, HDMI Gecertificeerd, 48Gbps, 2M | Alum",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple AirPods 4 draadloze oortjes, Bluetooth-koptelefoon, persoonlijke ruimtelij",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple AirPods 5 Draadloze oortjes | Bluetooth-koptelefoon, Actieve Ruisonderdruk",
-          "c": "Elektronica"
-        },
-        {
-          "n": "CANSHN Magnetische Schokbestendige hoes voor iPhone 18 Pro, Wijnrood | Volledige",
-          "c": "Elektronica"
+          "n": "URAQT Hair Bun Shaper, 2 Stks Easy Donut Bun Maker Voor Haar, French Twist Fold ",
+          "c": "Beauty"
         }
       ]
     },
@@ -879,7 +787,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 22 Dec 2026 21:43 UTC",
+      "note": "amazon.com.be — gescraped 23 Dec 2026 02:59 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1138,7 +1046,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "The Art of Loving",
+          "n": "You Seem Pretty Sad for a Girl So in Love",
           "c": "Algemeen"
         },
         {
@@ -1206,15 +1114,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Draagbare handwarmer, 2-in-1, magnetisch, lange levensduur, 6000 mAh, 3 standen,",
-          "c": "Algemeen"
-        },
-        {
           "n": "Blukar Hoofdlamp, oplaadbaar, 2000 l, superhelder, licht, led | Krachtige hoofdl",
           "c": "Algemeen"
         },
         {
-          "n": "Énigmes à Résoudre en Faisant Caca: Idée cadeau de Noël drôle et original pour h",
+          "n": "Draagbare handwarmer, 2-in-1, magnetisch, lange levensduur, 6000 mAh, 3 standen,",
           "c": "Algemeen"
         },
         {
@@ -1222,15 +1126,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "Dailycieux: 150 recettes pour se régaler tous les jours",
-          "c": "Algemeen"
-        },
-        {
           "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
           "c": "Algemeen"
         },
         {
-          "n": "Chère Debbie",
+          "n": "Énigmes à Résoudre en Faisant Caca: Idée cadeau de Noël drôle et original pour h",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Dailycieux: 150 recettes pour se régaler tous les jours",
           "c": "Algemeen"
         },
         {
@@ -1238,19 +1142,27 @@
           "c": "Algemeen"
         },
         {
-          "n": "1000X draagbare digitale microscoop voor kinderen met 2 inch IPS-scherm, draagba",
+          "n": "100% quiz foot",
           "c": "Algemeen"
         },
         {
-          "n": "eSUN PLA Basic filament 1,75 mm voor 3D-printers, 1 kg, zwart | Nauwkeurigheid +",
+          "n": "L'Oréal Paris - Telescopic mascara - zwart - 8 ml | Verlengend effect tot + 71%,",
           "c": "Algemeen"
         },
         {
-          "n": "general merchandising CE-gecertificeerde chirurgische maskers, 100 stuks of 200 ",
+          "n": "Maybelline New York Lash Sensational Sky High Mascara, zwart voor extreem lange ",
           "c": "Algemeen"
         },
         {
-          "n": "Creality Ender Value PLA-filament 1,75 mm, 2 kg, maatnauwkeurigheid ± 0,03 mm, z",
+          "n": "Biodance Real Deep Mask Bio Collageen Mask, 34 g | Poriënversteviging, verbeteri",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips OneBlade 360 authentiek gezicht + lichaam - elektrische baardtrimmer, li",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
           "c": "Algemeen"
         },
         {
@@ -1282,19 +1194,19 @@
           "c": "Elektronica"
         },
         {
-          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro, 2 stuks | Privacy, 9H gehard gla",
-          "c": "Elektronica"
-        },
-        {
-          "n": "CANSHN Magnetische Schokbestendige Hoes voor iPhone 18 Pro, Wijnrood | 6,3 inch,",
-          "c": "Elektronica"
-        },
-        {
           "n": "Apple EarPods met Lightning-aansluiting​​​​​​",
           "c": "Elektronica"
         },
         {
+          "n": "JETech Gehard glas voor iPhone 17, 2 stuks | 9H displaybescherming, eenvoudig in",
+          "c": "Elektronica"
+        },
+        {
           "n": "VARTA Industrial Pro AA Batterijen LR6, 40 stuks, Alkalisch, 1,5 V | Mignon, gem",
+          "c": "Elektronica"
+        },
+        {
+          "n": "CANSHN Magnetische Schokbestendige Hoes voor iPhone 18 Pro, Wijnrood | 6,3 inch,",
           "c": "Elektronica"
         },
         {
@@ -1318,10 +1230,6 @@
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
-          "c": "Elektronica"
-        },
-        {
           "n": "Echo Dot (model 2022) | Krachtig, levendig geluid – Wifi en Bluetooth-luidspreke",
           "c": "Elektronica"
         }
@@ -1334,7 +1242,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 22 Dec 2026 21:43 UTC",
+      "note": "amazon.de — gescraped 23 Dec 2026 02:59 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1517,10 +1425,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 13,52",
-          "c": "Algemeen"
-        },
-        {
           "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
           "c": "Algemeen"
         },
@@ -1529,11 +1433,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Achtsam Ausrasten: Das humorvolle Anti-Stress-Buch für alle mit viel Alltag und ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 15,02",
+          "n": "USD 13,52",
           "c": "Algemeen"
         },
         {
@@ -1545,11 +1445,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Rituals Sakura kleine cadeauset, kersenbloesem-bad- en lichaamsverzorging | Prem",
+          "n": "Achtsam Ausrasten: Das humorvolle Anti-Stress-Buch für alle mit viel Alltag und ",
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD2776USD2776",
+          "n": "USD 15,02",
           "c": "Algemeen"
         },
         {
@@ -1569,6 +1469,14 @@
           "c": "Algemeen"
         },
         {
+          "n": "Rituals Sakura kleine cadeauset, kersenbloesem-bad- en lichaamsverzorging | Prem",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD2776USD2776",
+          "c": "Algemeen"
+        },
+        {
           "n": "GARNIER Water micellaire Ps400 ml gezichtsmaskers en crèmes (verpakking van 2)",
           "c": "Algemeen"
         },
@@ -1577,7 +1485,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "4 aanbiedingen vanUSD3103USD3103",
+          "n": "4 aanbiedingen vanUSD2031USD2031",
           "c": "Algemeen"
         },
         {
@@ -1657,11 +1565,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Beat That, partyspel met 160 vaardigheidsuitdagingen, vanaf 9 jaar | Duitse edit",
+          "n": "JURA Originele CLARIS Smart+ waterfilter 3-pack (24233) | Filterpatroon met RFID",
           "c": "Algemeen"
         },
         {
-          "n": "5 aanbiedingen vanUSD2275USD2275",
+          "n": "USD 34,22",
           "c": "Algemeen"
         },
         {
@@ -1673,43 +1581,43 @@
           "c": "Algemeen"
         },
         {
-          "n": "Frameo Digitale fotolijst, wifi, 10,1 inch, HD 1280 x 800 IPS touchscreen, elekt",
+          "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
           "c": "Algemeen"
         },
         {
-          "n": "3 aanbiedingen vanUSD8574USD8574",
+          "n": "4 aanbiedingen vanUSD2695USD2695",
           "c": "Algemeen"
         },
         {
-          "n": "Fujifilm instax mini 13 Instant Camera, Selfiespiegel, Timer, Candy Pink | Autom",
+          "n": "Dedoles lustige Socken Unisex Damen Herren Kinder Baumwolle coole Designs | kleu",
           "c": "Algemeen"
         },
         {
-          "n": "USD 72,65",
+          "n": "1 aanbieding voorUSD1092USD1092",
           "c": "Algemeen"
         },
         {
-          "n": "Frameo 10,1 inch WiFi digitale fotolijst, 1280 x 800 HD IPS touchscreen, 32 GB g",
+          "n": "TODO Colours Lustige Socken mit Motiv - Mehrfarbige, Bunte, Verrückte für die Le",
           "c": "Algemeen"
         },
         {
-          "n": "2 aanbiedingen vanUSD7503USD7503",
+          "n": "1 aanbieding voorUSD1388USD1388",
           "c": "Algemeen"
         },
         {
-          "n": "Frameo Digitale fotolijst, hout, wifi, met 32 GB, 10,1 inch, elektronische fotol",
+          "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD9647USD9647",
+          "n": "(USD 5,04/eenheid)",
           "c": "Algemeen"
         },
         {
-          "n": "INSTAX Square ISO 800 film met witte rand, 2 x 10 shot pack",
+          "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
           "c": "Algemeen"
         },
         {
-          "n": "(USD 1,66/eenheid)",
+          "n": "USD 18,60",
           "c": "Algemeen"
         }
       ]
