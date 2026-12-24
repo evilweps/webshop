@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T11:59:56.800161+00:00",
-  "updated_fmt": "24 December 2026 om 11:59",
+  "updated": "2026-12-24T21:43:27.773039+00:00",
+  "updated_fmt": "24 December 2026 om 21:43",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 24 Dec 2026 11:59 UTC",
+      "note": "bol.com — gescraped 24 Dec 2026 21:43 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 24 Dec 2026 11:59 UTC",
+      "note": "amazon.nl — gescraped 24 Dec 2026 21:43 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -835,7 +835,7 @@
           "c": "Elektronica"
         },
         {
-          "n": "Apple EarPods met Lightning-connector ​​​​​​​",
+          "n": "Apple EarPods met Lightning-connector ​​​​​​​ | 1,2 m kabel, geïntegreerde micro",
           "c": "Elektronica"
         },
         {
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 24 Dec 2026 11:59 UTC",
+      "note": "amazon.com.be — gescraped 24 Dec 2026 21:43 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1234,23 +1234,27 @@
           "c": "Algemeen"
         },
         {
-          "n": "L'Oréal Paris - Telescopic mascara - zwart - 8 ml | Verlengend effect tot + 71%,",
+          "n": "Lakestone - tome 2 - edition collector",
           "c": "Algemeen"
         },
         {
-          "n": "Maybelline New York Lash Sensational Sky High Mascara, zwart voor extreem lange ",
+          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
           "c": "Algemeen"
         },
         {
-          "n": "Philips Originele OneBlade 360 reservemesjes, voor OneBlade elektrisch scheerapp",
+          "n": "Changer l'eau des fleurs: roman",
           "c": "Algemeen"
         },
         {
-          "n": "NYX PROFESSIONAL MAKEUP - Blush in poeder, verrijkt met mangoboter | Blush is ve",
+          "n": "Comment dire aux gens d'aller se faire foutre poliment: Savoir dire non, oser di",
           "c": "Algemeen"
         },
         {
-          "n": "Biodance Real Deep Mask Bio Collageen Mask, 34 g | Poriënversteviging, verbeteri",
+          "n": "Énigmes à Résoudre en Faisant Caca: Idée cadeau de Noël drôle et original pour h",
+          "c": "Algemeen"
+        },
+        {
+          "n": "INFLUENCER LES MASSES: Les techniques psychologiques grâce auxquelles quelques p",
           "c": "Algemeen"
         },
         {
@@ -1302,7 +1306,7 @@
           "c": "Elektronica"
         },
         {
-          "n": "Apple EarPods met Lightning-aansluiting​​​​​​",
+          "n": "Apple EarPods met Lightning-aansluiting​​​​​​ | 1,2 m kabel, geïntegreerde micro",
           "c": "Elektronica"
         },
         {
@@ -1320,10 +1324,6 @@
         {
           "n": "Amazon Basics 12 x AA oplaadbare batterijen met hoge capaciteit van 2400 mAh, vo",
           "c": "Elektronica"
-        },
-        {
-          "n": "UGREEN 60W USB C Kabel PD Oplaadkabel Compatibel met MacBook Air/iPad Pro 2020, ",
-          "c": "Elektronica"
         }
       ]
     },
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 24 Dec 2026 11:59 UTC",
+      "note": "amazon.de — gescraped 24 Dec 2026 21:43 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1601,6 +1601,10 @@
           "c": "Algemeen"
         },
         {
+          "n": "USD 13,51",
+          "c": "Algemeen"
+        },
+        {
           "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
           "c": "Algemeen"
         },
@@ -1609,7 +1613,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "USD 13,51",
+          "n": "WELT MACHT GESCHICHTE: Alles was du nicht lernen durftest! – Wie Geschichte, Mac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 29,03",
           "c": "Algemeen"
         },
         {
@@ -1618,14 +1626,6 @@
         },
         {
           "n": "USD 16,01",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Der Unfall – Kannst du deinen Rettern trauen?: Thriller - Lesespannung zu Weihna",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 17,02",
           "c": "Algemeen"
         },
         {
@@ -1661,7 +1661,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "1 aanbieding voorUSD1391USD1391",
+          "n": "2 aanbiedingen vanUSD1391USD1391",
           "c": "Algemeen"
         },
         {
