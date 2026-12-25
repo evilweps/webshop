@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T21:43:27.773039+00:00",
-  "updated_fmt": "24 December 2026 om 21:43",
+  "updated": "2026-12-25T02:50:32.941187+00:00",
+  "updated_fmt": "25 December 2026 om 02:50",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 24 Dec 2026 21:43 UTC",
+      "note": "bol.com — gescraped 25 Dec 2026 02:50 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 24 Dec 2026 21:43 UTC",
+      "note": "amazon.nl — gescraped 25 Dec 2026 02:50 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -683,35 +683,15 @@
           "c": "Algemeen"
         },
         {
-          "n": "Garmin HRM-200, Heart Rate Monitor with HRV data, 3ATM water rating, up to 1 yea",
-          "c": "Algemeen"
-        },
-        {
           "n": "Oplaadbare Elektrische Handwarmer 2 stuks, 4 Standen | Opwarmen in 3s, magnetisc",
           "c": "Algemeen"
         },
         {
-          "n": "Owala FreeSip Geïsoleerde roestvrijstalen waterfles met rietje voor sport en rei",
+          "n": "Garmin HRM-200, Heart Rate Monitor with HRV data, 3ATM water rating, up to 1 yea",
           "c": "Algemeen"
         },
         {
-          "n": "Owalna, kamionkowa podstawka pod łyżkę Le Creuset, Meringue",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Stanley 1913 Flip Straw Tumbler 1.0 Waterfles Met Rietje 0.89L - Houdt 12+ Uur K",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
+          "n": "LEGO Editions Cristiano Ronaldo – Voetbalhoogtepunten 43012 | Speelgoed 10+ jaar",
           "c": "Algemeen"
         },
         {
@@ -739,7 +719,31 @@
           "c": "Algemeen"
         },
         {
+          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Owalna, kamionkowa podstawka pod łyżkę Le Creuset, Meringue",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Stanley 1913 Flip Straw Tumbler 1.0 Waterfles Met Rietje 0.89L - Houdt 12+ Uur K",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Vleesthermometer, DOQAUS Keukenthermometer Barbecuethermometer, Digitale Instant",
+          "c": "Algemeen"
+        },
+        {
           "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
           "c": "Algemeen"
         },
         {
@@ -748,10 +752,6 @@
         },
         {
           "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
           "c": "Algemeen"
         },
         {
@@ -767,11 +767,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Amazon Fire TV Stick 4K (nieuwste generatie) | Eenvoudig streamen in 4K, Volledi",
+          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
           "c": "Algemeen"
         },
         {
-          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
+          "n": "Amazon Fire TV Stick 4K (nieuwste generatie) | Eenvoudig streamen in 4K, Volledi",
           "c": "Algemeen"
         },
         {
@@ -785,90 +785,6 @@
         {
           "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
           "c": "Algemeen"
-        },
-        {
-          "n": "JETech Screen Protector voor iPhone 18 Pro/17 Pro, 3 Stuks | 9H Gehard Glas, HD ",
-          "c": "Elektronica"
-        },
-        {
-          "n": "DURACELL 2032 Lithium-knoopcelbatterijen, 4 Stuks, 3V, CR2032 | Gaan Tot 70% Lan",
-          "c": "Elektronica"
-        },
-        {
-          "n": "DURACELL Plus AAA Alkaline batterijen, 18 Stuks, 1.5V, LR03 | Gaan Tot 100% Lang",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple AirTag (2e generatie): Tracker voor sleutelhanger, portemonnee en meer; Lo",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
-          "c": "Elektronica"
-        },
-        {
-          "n": "instax Fujifilm mini Instant Film, 2x 10 vellen, 20 vellen, White border",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Amazon Basics 16 stuks oplaadbare AA NiMH-batterijen, 2000 mAh, 1000x op te lade",
-          "c": "Elektronica"
-        },
-        {
-          "n": "INIU 240W USB-C kabel, [2-pack, 2m] Snellaadkabel USBC naar USBC | Gevlochten ny",
-          "c": "Elektronica"
-        },
-        {
-          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
-          "c": "Elektronica"
-        },
-        {
-          "n": "VARTA Batterijen AA, grootverpakking, 40 stuks, Industrial Pro, alkaline | AA-ba",
-          "c": "Elektronica"
-        },
-        {
-          "n": "NEW'C Screen Protector voor iPhone 17, 17 Pro/16 Pro met Installatiehulp | 3 Stu",
-          "c": "Elektronica"
-        },
-        {
-          "n": "SANDISK Extreme microSD kaart 128 GB + adapter, tot 190 MB/s lezen | UHS-I, V30,",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple EarPods met Lightning-connector ​​​​​​​ | 1,2 m kabel, geïntegreerde micro",
-          "c": "Elektronica"
-        },
-        {
-          "n": "PremiumCord Patchkabel UTP RJ45-RJ45 Cat6 5m Zwart",
-          "c": "Elektronica"
-        },
-        {
-          "n": "UGREEN USB C kabel 100W laadkabel USB-C PD 3.0 snelladekabel | PPS USB C naar US",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Brennenstuhl Bremounta Stekkerdoos 6-voudig met Schakelaar | Meervoudige stekker",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple USB‑C-oplaadkabel 240 W (2 m) ​​​​​​​",
-          "c": "Elektronica"
-        },
-        {
-          "n": "DURACELL AA Oplaadbare Batterijen, 4 Stuks, 1.2V, 2500 mAh NiMH | Vooraf Opgelad",
-          "c": "Elektronica"
-        },
-        {
-          "n": "FRAMEO Digitale fotolijst, wifi, 32 GB, digitale fotolijst, 10,1 inch, 1280 x 80",
-          "c": "Elektronica"
-        },
-        {
-          "n": "SANDISK Ultra Dual Drive GO 128 GB, USB-C & USB-A, tot 400 MB/s lezen | USB flas",
-          "c": "Elektronica"
-        },
-        {
-          "n": "Apple USB‑C-naar-Lightning-kabel (1 m) ​​​​​​​ | tot 60 W, 3 A",
-          "c": "Elektronica"
         }
       ]
     },
@@ -879,7 +795,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 24 Dec 2026 21:43 UTC",
+      "note": "amazon.com.be — gescraped 25 Dec 2026 02:50 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1130,11 +1046,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "NxnChc Grappige sokken voor dames en heren, uniseks, diverse motieven, dieren, e",
+          "n": "ROCKBROS Fleece bivakmuts, balaclava, halswarmer, winter, dames en heren, winddi",
           "c": "Algemeen"
         },
         {
-          "n": "ROCKBROS Fleece bivakmuts, balaclava, halswarmer, winter, dames en heren, winddi",
+          "n": "NxnChc Grappige sokken voor dames en heren, uniseks, diverse motieven, dieren, e",
           "c": "Algemeen"
         },
         {
@@ -1146,7 +1062,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Skechers Uno Stand On Air Sneakers voor heren | Skech-Air vrijetijdsschoenen, lu",
+          "n": "Misolin Pantoffels voor dames, heren, warm, comfortabel, traagschuim, voor herfs",
           "c": "Algemeen"
         },
         {
@@ -1170,7 +1086,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Decoratieset Nieuwjaar 2027 zwart en goud - Happy New Year vlaggetjesslinger, ci",
+          "n": "Legami Kawaii, Meerkleurig, Diameter 6,4 cm, maximale hoogte 20 cm, IJsbeer | Ka",
           "c": "Algemeen"
         },
         {
@@ -1194,7 +1110,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "LifeStraw Personal Waterfilter voor Wandelen, Kamperen, Blauw, 1 stuk | Noodvoor",
+          "n": "Muzikale boksmachine 2025 voor volwassenen en kinderen, intelligente bluetooth-b",
           "c": "Algemeen"
         },
         {
@@ -1206,7 +1122,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Philips Saeco Pastille AquaClean waterfilter voor koffiemachine met gemalen | Aq",
+          "n": "Philips Kalk- en waterfilter AquaClean - Geschikt voor Philips Espresso machines",
           "c": "Algemeen"
         },
         {
@@ -1222,11 +1138,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Random Access Memories",
+          "n": "You Seem Pretty Sad for a Girl So in Love",
           "c": "Algemeen"
         },
         {
-          "n": "You Seem Pretty Sad for a Girl So in Love",
+          "n": "Random Access Memories",
           "c": "Algemeen"
         },
         {
@@ -1250,7 +1166,7 @@
           "c": "Algemeen"
         },
         {
-          "n": "Énigmes à Résoudre en Faisant Caca: Idée cadeau de Noël drôle et original pour h",
+          "n": "Murdoku l'original: Tome 1, 80 énigmes à résoudre pour démasquer le meurtrier",
           "c": "Algemeen"
         },
         {
@@ -1286,11 +1202,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "CANSHN Magnetische Schokbestendige Hoes voor iPhone 18 Pro, Wijnrood | 6,3 inch,",
+          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro Max, 2 stuks | Privacy, 9H gehard",
           "c": "Elektronica"
         },
         {
-          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro Max, 2 stuks | Privacy, 9H gehard",
+          "n": "CANSHN Magnetische Schokbestendige Hoes voor iPhone 18 Pro, Wijnrood | 6,3 inch,",
           "c": "Elektronica"
         },
         {
@@ -1310,11 +1226,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
+          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
           "c": "Elektronica"
         },
         {
-          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
+          "n": "Amazon Echo Spot, slimme wekker met levendig geluid + Alexa, Zwart",
           "c": "Elektronica"
         },
         {
@@ -1334,7 +1250,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 24 Dec 2026 21:43 UTC",
+      "note": "amazon.de — gescraped 25 Dec 2026 02:50 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
