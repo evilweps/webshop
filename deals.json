@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T21:09:47.777659+00:00",
-  "updated_fmt": "27 December 2026 om 21:09",
+  "updated": "2026-12-28T02:29:23.422031+00:00",
+  "updated_fmt": "28 December 2026 om 02:29",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 27 Dec 2026 21:09 UTC",
+      "note": "bol.com — gescraped 28 Dec 2026 02:29 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 27 Dec 2026 21:09 UTC",
+      "note": "amazon.nl — gescraped 28 Dec 2026 02:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -671,126 +671,6 @@
       ],
       "bestsellers": [
         {
-          "n": "Fitgriff® Lifting Straps Gym (Gewatteerd) - Polsbanden Fitness voor Gewichtheffe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Oplaadbare handwarmers, 2 stuks, 4 instelbare warmtestanden, dubbelzijdige warmt",
-          "c": "Algemeen"
-        },
-        {
-          "n": "AOHAN Waterfles van 1 liter met lekvrije klapdeksel, BPA-vrije sportdrinkfles me",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Garmin HRM-200, Heart Rate Monitor with HRV data, 3ATM water rating, up to 1 yea",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Fit-Flip Microvezel handdoeken - compact, ultralicht & sneldrogend | Microvezel ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "OV9732 Cameramodule, 100 graden voor autodarts, Dart camerasysteem 3 set | 1280 ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Medicube Zero Pore Blackhead Mud Mask",
-          "c": "Algemeen"
-        },
-        {
-          "n": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Pepti",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Maybelline Lash Sensational Sky High Black 7.2ml | Lengte mascara verlengt de wi",
-          "c": "Algemeen"
-        },
-        {
-          "n": "BUTBU Kunstmatige nepnagels tips,zachte gel volledige dekking nagel tip,heldere ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KIKO Milano 3D Hydra Lipgloss - Kleur 32 Pearly Natural Rose | Hydraterend | 3D ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips AquaClean Kalk- en Waterfilter, Geschikt voor Philips Espressomachines, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Pluizentondeuse 8800 TPM - Groot mesoppervlak | Veilig voor alle stoffen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Joseph Joseph Tota - Trio 90-liter wasmand met deksel, 3 uitneembare waszakken m",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Jura 24233 Claris Smart+ filterpatroon set van 3 grijs | Filterpatroon met RFID-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "BRITA Maxtra Pro, Pure Performance Waterfilterpatroon, all-in-1, 4 stuks, origin",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Draagbare Luchtcompressor, Elektrische luchtpomp met dubbel digitaal LCD-display",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Castrol EDGE 5W-30 LL Geavanceerde Volsynthetische Motorolie, 1L",
-          "c": "Algemeen"
-        },
-        {
-          "n": "OSRAM NIGHT BREAKER 220, H7, +220% meer helderheid, halogeenkoplamp, 64210NB220-",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Ijskrabber Auto Messing Murska - Ruitenkrabber Testwinnaar 2024 snel, moeiteloos",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3D-landenvlaggen, stickers, embleem, vlag, set van 2, mini-gel, auto, motorfiets",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Omdenken scheurkalender 2027",
-          "c": "Algemeen"
-        },
-        {
-          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Fire TV Stick HD (nieuwste generatie) | Begin met streamen in snelle HD, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Fire TV Stick 4K (nieuwste generatie) | Eenvoudig streamen in 4K, Volledi",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Kindle (nieuwste generatie), Scherm van 6 inch, 16 GB, Grafiet | Nu dunne",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Amazon Echo Show 8 (nieuwste generatie), kleurrijk HD-scherm van 8,7 inch met ru",
-          "c": "Algemeen"
-        },
-        {
           "n": "JETech Screen Protector voor iPhone 18 Pro/17 Pro, 3 Stuks | 9H Gehard Glas, HD ",
           "c": "Elektronica"
         },
@@ -804,6 +684,10 @@
         },
         {
           "n": "Amazon Basics 36 stuks hoogwaardige AAA-alkalinebatterijen, 1,5 volt, 10 jaar ho",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie) | Begin met streamen in snelle HD, ",
           "c": "Elektronica"
         },
         {
@@ -827,11 +711,11 @@
           "c": "Elektronica"
         },
         {
-          "n": "NEW'C Screen Protector voor iPhone 17, 17 Pro/16 Pro met Installatiehulp | 3 Stu",
+          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
           "c": "Elektronica"
         },
         {
-          "n": "TOCOL voor iPhone 18 Pro Case Compatibel met MagSafe, Bordeaux | Volledige Camer",
+          "n": "NEW'C Screen Protector voor iPhone 17, 17 Pro/16 Pro met Installatiehulp | 3 Stu",
           "c": "Elektronica"
         },
         {
@@ -840,6 +724,14 @@
         },
         {
           "n": "Apple EarPods met Lightning-connector ​​​​​​​ | 1,2 m kabel, geïntegreerde micro",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Fire TV Stick 4K (nieuwste generatie) | Eenvoudig streamen in 4K, Volledi",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Echo Dot (model 2022) – Imposant geluid – Smartspeaker met wifi, bluetoot",
           "c": "Elektronica"
         },
         {
@@ -867,8 +759,116 @@
           "c": "Elektronica"
         },
         {
+          "n": "Amazon Kindle (nieuwste generatie), Scherm van 6 inch, 16 GB, Grafiet | Nu dunne",
+          "c": "Elektronica"
+        },
+        {
+          "n": "SANDISK Ultra Dual Drive GO 128 GB, USB-C & USB-A, tot 400 MB/s lezen | USB flas",
+          "c": "Elektronica"
+        },
+        {
+          "n": "SANDISK Ultra microSD kaart 64 GB + adapter, tot 140 MB/s lezen | UHS-I, Full HD",
+          "c": "Elektronica"
+        },
+        {
           "n": "UGREEN USB C kabel 100W laadkabel USB-C PD 3.0 snelladekabel | PPS USB C naar US",
           "c": "Elektronica"
+        },
+        {
+          "n": "Apple USB‑C-oplaadkabel 240 W (2 m) ​​​​​​​",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Apple USB‑C-naar-Lightning-kabel (1 m) ​​​​​​​ | tot 60 W, 3 A",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Amazon Echo Dot Max (nieuwste generatie), Alexa-speaker met kamervullend geluid,",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Medicube Zero Pore Blackhead Mud Mask",
+          "c": "Beauty"
+        },
+        {
+          "n": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Pepti",
+          "c": "Beauty"
+        },
+        {
+          "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
+          "c": "Beauty"
+        },
+        {
+          "n": "Maybelline Lash Sensational Sky High Black 7.2ml | Lengte mascara verlengt de wi",
+          "c": "Beauty"
+        },
+        {
+          "n": "KIKO Milano 3D Hydra Lipgloss - Kleur 32 Pearly Natural Rose | Hydraterend | 3D ",
+          "c": "Beauty"
+        },
+        {
+          "n": "BUTBU Kunstmatige nepnagels tips,zachte gel volledige dekking nagel tip,heldere ",
+          "c": "Beauty"
+        },
+        {
+          "n": "Philips OneBlade Original 360 mesjes, geschikt voor alle OneBlade- en Pro-modell",
+          "c": "Beauty"
+        },
+        {
+          "n": "Neutrogena Hydro Boost Aqua Gel 50 ml | vochtinbrengende gel, vochtinbrengende c",
+          "c": "Beauty"
+        },
+        {
+          "n": "Medicube Salmon DNA PDRN Roze Collageen Capsulecrème, Gezichtscrème | Lichtgewic",
+          "c": "Beauty"
+        },
+        {
+          "n": "L'Oréal Paris Infaillible 3-second Setting Mist | Fixeermist zorgt voor een lang",
+          "c": "Beauty"
+        },
+        {
+          "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Exfoliërende met glycolzuur, ve",
+          "c": "Beauty"
+        },
+        {
+          "n": "URAQT Magische knot, 4-delige knot Bun Maker set, haaraccessoires, French Twist ",
+          "c": "Beauty"
+        },
+        {
+          "n": "medicube PDRN Pink Collagen Volume Multi Balm Stick | Volufiline, PDRN, NAD, Col",
+          "c": "Beauty"
+        },
+        {
+          "n": "The Ordinary Niacinamide 10% + Zinc 1%, Verhelderend en egaliserend serum met ni",
+          "c": "Beauty"
+        },
+        {
+          "n": "UNA GELLA Amandel Nageltips, 504 stuks korte amandel kunstnagels, helder acryl p",
+          "c": "Beauty"
+        },
+        {
+          "n": "Olivia Garden Fingerbrush Boar & Nylon Detangling Brush",
+          "c": "Beauty"
+        },
+        {
+          "n": "Olaplex N°.7 Bonding Oil™ High Shine & Heat Protectant Hair Oil, 30 mL | Instant",
+          "c": "Beauty"
+        },
+        {
+          "n": "MEDICUBE Collagen Night Wrapping Mask 75Ml | Vochtverzorging en elasticiteit met",
+          "c": "Beauty"
+        },
+        {
+          "n": "Dove Men+Care Advanced Clean Comfort Anti-Transpirant Deodorant Spray, tot 72 uu",
+          "c": "Beauty"
+        },
+        {
+          "n": "Kérastase Genesis, Anti-Chute Fortifiant, Anti-haaruitval haarserum",
+          "c": "Beauty"
+        },
+        {
+          "n": "AOOWU 4 stuks hitteloze krulstangen, satijnen zijden motorkap, flexi bars met ha",
+          "c": "Beauty"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 27 Dec 2026 21:09 UTC",
+      "note": "amazon.com.be — gescraped 28 Dec 2026 02:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1142,11 +1142,11 @@
           "c": "Algemeen"
         },
         {
-          "n": "Crocs Classic Clog K Crocs Rubberen klompen, uniseks, voor kinderen",
+          "n": "NxnChc Grappige sokken voor dames en heren, uniseks, diverse motieven, dieren, e",
           "c": "Algemeen"
         },
         {
-          "n": "NxnChc Grappige sokken voor dames en heren, uniseks, diverse motieven, dieren, e",
+          "n": "FLYWIND Humoristische herensokken, maat 43-46, cadeau voor heren, fantasiesokken",
           "c": "Algemeen"
         },
         {
@@ -1158,43 +1158,19 @@
           "c": "Algemeen"
         },
         {
-          "n": "DeLonghi DLSC002 waterfilter | Wateronthardingsfilter, geschikt voor ECAM-koffie",
-          "c": "Algemeen"
-        },
-        {
           "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
           "c": "Algemeen"
         },
         {
-          "n": "Flintronic Fitnessaccessoires voor dames, heren, kinderen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Blukar Led-zaklamp, zeer krachtig, superhelder, 5 modi en zoombaar | Led-zaklamp",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Garmin HRM 200 - Moniteur de fréquence cardiaque – Taille M–XL | Hr en HR in rea",
-          "c": "Algemeen"
-        },
-        {
-          "n": "LifeStraw Personal Waterfilter voor Wandelen, Kamperen, Blauw, 1 stuk | Noodvoor",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Blukar Oplaadbare LED-hoofdlamp, 8000 lm Zoombaar, 3 Lichten 5 Modi | 4400 mAh, ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "bemaxx Fitnessmat, vloerbescherming, fitnessstudio, schuimrubberen tegels | Puzz",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Thriller",
+          "n": "DeLonghi DLSC002 waterfilter | Wateronthardingsfilter, geschikt voor ECAM-koffie",
           "c": "Algemeen"
         },
         {
           "n": "Grand Theft Auto VI: the Album (2lp) [Exclusivité Amazon]",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Thriller",
           "c": "Algemeen"
         },
         {
@@ -1210,6 +1186,30 @@
           "c": "Algemeen"
         },
         {
+          "n": "Flintronic Fitnessaccessoires voor dames, heren, kinderen",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Garmin HRM 200 - Moniteur de fréquence cardiaque – Taille M–XL | Hr en HR in rea",
+          "c": "Algemeen"
+        },
+        {
+          "n": "LifeStraw Personal Waterfilter voor Wandelen, Kamperen, Blauw, 1 stuk | Noodvoor",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Blukar Led-zaklamp, zeer krachtig, superhelder, 5 modi en zoombaar | Led-zaklamp",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Blukar Oplaadbare LED-hoofdlamp, 8000 lm Zoombaar, 3 Lichten 5 Modi | 4400 mAh, ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "bemaxx Fitnessmat, vloerbescherming, fitnessstudio, schuimrubberen tegels | Puzz",
+          "c": "Algemeen"
+        },
+        {
           "n": "L'Oréal Paris - Telescopic mascara - zwart - 8 ml | Verlengend effect tot + 71%,",
           "c": "Algemeen"
         },
@@ -1222,108 +1222,108 @@
           "c": "Algemeen"
         },
         {
-          "n": "The Ordinary Acide glycolique 7 % Soin tenseur",
-          "c": "Algemeen"
-        },
-        {
           "n": "Maybelline New York Lash Sensational Sky High Mascara, zwart voor extreem lange ",
           "c": "Algemeen"
         },
         {
-          "n": "Creano® \"Organic Herbal Tea\" Bio Set 27 zakjes 9 verschillende soorten* | Buiten",
+          "n": "The Ordinary Acide glycolique 7 % Soin tenseur",
           "c": "Algemeen"
         },
         {
-          "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
+          "n": "Xbox Manette sans Fil - Carbon Black Pour Series X, Series S, Xbox One, Windows ",
           "c": "Algemeen"
         },
         {
-          "n": "Lutti Long Fizz 200 g (1 stuk)",
+          "n": "Nintendo eShop Card 15 EUR | Nintendo Switch 2 Digital Code",
           "c": "Algemeen"
         },
         {
-          "n": "Caffè Borbone koffiepad, composteerbaar, recyclebaar, blauw, 100 dranken, ESE-sy",
+          "n": "VARTA Industrial Pro AA Batterijen LR6, 40 stuks, Alkalisch, 1,5 V | Mignon, gem",
           "c": "Algemeen"
         },
         {
-          "n": "Twinkle my Drink® Eetbare glitter voor dranken, gouden glitter voor dranken, coc",
+          "n": "Grand Theft Auto VI - PlayStation 5 (Code en boîte)",
           "c": "Algemeen"
         },
         {
-          "n": "ESSENCE MÁSCARA VOLUMINIZADORA I LOVE EXTREME CRAZY 9ML | Extreem volume, langho",
-          "c": "Beauty"
+          "n": "Digitale Roblox-cadeaubon - 800 Robux [exclusief virtueel item inbegrepen] [onli",
+          "c": "Algemeen"
         },
         {
-          "n": "Biodance Bio collageen Real Deep Mask 34 g | Poriënversteviging, verbetering van",
-          "c": "Beauty"
+          "n": "amFilm Gehard Glas Screenprotector voor Nintendo Switch 2 2025, 3 Pack | 7,9 inc",
+          "c": "Algemeen"
         },
         {
-          "n": "L'Oréal Paris Infaillible 3-seconden set-nevel, 150 ml | Tot 36 uur fixatie, zon",
-          "c": "Beauty"
+          "n": "JETech Gehard glas voor iPhone 18 Pro/17 Pro, 3 stuks | 9H displaybescherming, t",
+          "c": "Elektronica"
         },
         {
-          "n": "URAQT Professionele nagelvijl, 16 stuks, dubbelzijdig, 100/180 korrel wasbaar, v",
-          "c": "Beauty"
+          "n": "DURACELL AAA Plus alkalinebatterijen (18 stuks) 1,5 V, LR03 | Gaat tot 100% lang",
+          "c": "Elektronica"
         },
         {
-          "n": "Franck Provost Expert Protection 230°C 4-in-1 Leave-In Spray 190 ml | Pro-Kerati",
-          "c": "Beauty"
+          "n": "Duracell Specialty 2032 Lithium-knoopcelbatterij 3V, verpakking van 4 stuks (DL2",
+          "c": "Elektronica"
         },
         {
-          "n": "Revlon Professional UniqOne - Masque cheveux en Spray 10 en 1 - Protecteur de Ch",
-          "c": "Beauty"
+          "n": "TOCOL Beschermhoes voor iPhone 17, compatibel met MagSafe, zwart | Geïntegreerde",
+          "c": "Elektronica"
         },
         {
-          "n": "NYX PROFESSIONAL MAKEUP - Blush in poeder, verrijkt met mangoboter | Blush is ve",
-          "c": "Beauty"
+          "n": "Amazon Fire TV Stick HD (nieuwste generatie) | Begin met streamen in snelle HD, ",
+          "c": "Elektronica"
         },
         {
-          "n": "BaByliss C325E Krulstring 25 mm voor snelle en veerkrachtige krullen | Satin Tou",
-          "c": "Beauty"
+          "n": "NEW'C 3 Stuks, Screen Protector voor iPhone 14, 13, 13 Pro (6,1\"), Gehard Glass ",
+          "c": "Elektronica"
         },
         {
-          "n": "Philips OneBlade 360 Originele elektrische baardtrimmer en scheerapparaat, 2 x 3",
-          "c": "Beauty"
+          "n": "CANSHN Magnetische Schokbestendige Hoes voor iPhone 18 Pro, Wijnrood | 6,3 inch,",
+          "c": "Elektronica"
         },
         {
-          "n": "Mixa Niacinamide Bright Anti-pigmentvlekkencrème voor de droge huid | Met 9% she",
-          "c": "Beauty"
+          "n": "Fujifilm INSTAX Mini WW 2 Fuji 16386016 MINI Instant Film geschikt voor polaroid",
+          "c": "Elektronica"
         },
         {
-          "n": "ZOVRIXIA 40 kleuren 3 mm Jelly Strasssteentjes, Bedazzling Kit met Lijm | Met pi",
-          "c": "Beauty"
+          "n": "JETech Displaybeschermfolie voor iPhone 18 Pro Max, 2 stuks | Privacy, 9H gehard",
+          "c": "Elektronica"
         },
         {
-          "n": "Dr.Althea Ontluchtingscrème 345, Koreaanse huidverzorging, 15 ml | PDRN, hyaluro",
-          "c": "Beauty"
+          "n": "SanDisk 128 GB Ultra microSDXC UHS-I-geheugenkaart met SD-adapter | leessnelheid",
+          "c": "Elektronica"
         },
         {
-          "n": "ROSALIND Gel Nagellak Set, 6 Kleuren, Paars & Roze Glitter | Glitter, paars, roz",
-          "c": "Beauty"
+          "n": "Apple AirTag (2e generatie): tracker voor sleutelhangers, portemonnee en meer; l",
+          "c": "Elektronica"
         },
         {
-          "n": "The Ordinary Salicylic Acid 2% Solution, Exfoliërend Serum, 30 ml | Bestrijdt on",
-          "c": "Beauty"
+          "n": "UGREEN 60W USB C Kabel PD Oplaadkabel Compatibel met MacBook Air/iPad Pro 2020, ",
+          "c": "Elektronica"
         },
         {
-          "n": "BIODANCE 60 stuks collageenpeptide hydrogel patches onder de ogen | Diepe absorp",
-          "c": "Beauty"
+          "n": "INIU USB C-kabel, 2 m, 100 W, snel opladen, kabel type C naar USB C | PD 3.0 QC ",
+          "c": "Elektronica"
         },
         {
-          "n": "Rexona Clean Scent Antitranspirant-deodorantstick 96 uur, 45 ml, 3 stuks",
-          "c": "Beauty"
+          "n": "Amazon Basics 12 x AA oplaadbare batterijen met hoge capaciteit van 2400 mAh, vo",
+          "c": "Elektronica"
         },
         {
-          "n": "BaByliss D572DE Turbo Smooth 2200 föhn met diffuser, ionische anti-frizz functie",
-          "c": "Beauty"
+          "n": "DURACELL AA Optimum alkalinebatterijen (12 stuks) 1,5 V, LR06 | +200% Power Boos",
+          "c": "Elektronica"
         },
         {
-          "n": "NYX Professional Makeup Bronzer, romig en voedend, 03 Deserve Butta | Met shea, ",
-          "c": "Beauty"
+          "n": "Azororo Beschermhoes voor Samsung Galaxy A57 5G, premium lederen beschermhoes, p",
+          "c": "Elektronica"
         },
         {
-          "n": "Philips OneBlade Pro 360 Hybrid Face + Body - Elektrische baardtrimmer, scheerap",
-          "c": "Beauty"
+          "n": "Amazon Basics Industriële AA-alkalinebatterijen, 40 stuks",
+          "c": "Elektronica"
+        },
+        {
+          "n": "Echo Dot (model 2022) | Krachtig, levendig geluid – Wifi en Bluetooth-luidspreke",
+          "c": "Elektronica"
         }
       ]
     },
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 27 Dec 2026 21:09 UTC",
+      "note": "amazon.de — gescraped 28 Dec 2026 02:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1513,204 +1513,16 @@
       ],
       "bestsellers": [
         {
-          "n": "SANDISK Ultra microSDXC-kaart 128 GB + adapter, tot 140 MB/s lezen | UHS-I, Full",
-          "c": "Algemeen"
+          "n": "Amazon.de Visa-card(niet beschikbaar in Nederland/België)",
+          "c": "Sport"
         },
         {
-          "n": "2 aanbiedingen vanUSD3626USD3626",
-          "c": "Algemeen"
+          "n": "PayPal Ratenzahlung",
+          "c": "Sport"
         },
         {
-          "n": "INIU 240 W USB C-kabel, [2 stuks 2 m] PD snellaadkabel, USB C naar | Nylon gevlo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 4,20/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "JETech Hoes voor iPad (A16) 11e/10e Gen, Navy | Voor 2025/2022 model, slanke doo",
-          "c": "Algemeen"
-        },
-        {
-          "n": "14 aanbiedingen vanUSD707USD707",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SPARIN Beschermfolie voor iPad (A16) 11e/10e generatie, 2 stuks | voor model 202",
-          "c": "Algemeen"
-        },
-        {
-          "n": "6 aanbiedingen vanUSD964USD964",
-          "c": "Algemeen"
-        },
-        {
-          "n": "JETech Beschermfolie voor iPad (A16) 11e/10e generatie, 2 stuks | Voor 2025/2022",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3 aanbiedingen vanUSD856USD856",
-          "c": "Algemeen"
-        },
-        {
-          "n": "INIU 30 W USB C-oplader, dubbele poort GaN snellader met 1,5 m 60 W kabel | Inte",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 6,83/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Maybelline New York Black Mascara voor extreem lange wimpers, wimper sensationel",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 974,76/l)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "GARNIER Water micellaire Ps400 ml gezichtsmaskers en crèmes (verpakking van 2)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 32,08/l)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "5 aanbiedingen vanUSD1489USD1489",
-          "c": "Algemeen"
-        },
-        {
-          "n": "The Ordinary Niacinamide 10% + zink 1%, 30 ml",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD515USD515",
-          "c": "Algemeen"
-        },
-        {
-          "n": "BIODANCE Bio-collageen echt diep masker voor poriënbehandeling (4ea) | Collageen",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD1636USD1636",
-          "c": "Algemeen"
-        },
-        {
-          "n": "medicube Zero Pore Blackhead Mud masker voor poriënreiniging | AHA BHA PHA kleim",
-          "c": "Algemeen"
-        },
-        {
-          "n": "20 aanbiedingen vanUSD2170USD2170",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 12,61",
-          "c": "Algemeen"
-        },
-        {
-          "n": "WELT MACHT GESCHICHTE: Alles was du nicht lernen durftest! – Wie Geschichte, Mac",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 29,05",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 13,52",
-          "c": "Algemeen"
-        },
-        {
-          "n": "DIE MASSEN BEEINFLUSSEN: Die psychologischen Techniken, mit denen wenige gelernt",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 20,01",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 26,05",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD3917USD3917",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Gritin 19 LED Oplaadbare Boeklamp, Clip-on Leeslamp voor in Bed | Oogvriendelijk",
-          "c": "Algemeen"
-        },
-        {
-          "n": "3 aanbiedingen vanUSD1365USD1365",
-          "c": "Algemeen"
-        },
-        {
-          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD1928USD1928",
-          "c": "Algemeen"
-        },
-        {
-          "n": "PHILIPS LED Classic GU10 lamp, 6 stuks | Warmwit ledlicht, reflectorspot, 355 lm",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 1,64/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Schuerzenfabrik E10 puntige kaars 34V 3W 10 stuks lichtboog vervangende lampen g",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD1167USD1167",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Goffii LED-strip 10 m, RGB Bluetooth App en 44-toetsen Afstandsbediening | Muzie",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD1092USD1092",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Oudejaarsdecoratie 2027 set zwart-goud - Happy New Year vlaggetjesslinger, cijfe",
-          "c": "Algemeen"
-        },
-        {
-          "n": "2 aanbiedingen vanUSD1273USD1273",
-          "c": "Algemeen"
-        },
-        {
-          "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD1798USD1798",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Jacobson jersey hoeslaken, katoen, grijs, 90x200 - 100x200 cm",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1071USD1071",
-          "c": "Algemeen"
-        },
-        {
-          "n": "JURA Originele CLARIS Smart+ waterfilter 3-pack (24233) | Filterpatroon met RFID",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 34,22",
-          "c": "Algemeen"
+          "n": "Amazon Business Amex-kaart",
+          "c": "Sport"
         }
       ]
     }
