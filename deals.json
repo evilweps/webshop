@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T13:46:02.712598+00:00",
-  "updated_fmt": "28 December 2026 om 13:46",
+  "updated": "2026-12-29T00:50:22.528969+00:00",
+  "updated_fmt": "29 December 2026 om 00:50",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 28 Dec 2026 13:46 UTC",
+      "note": "bol.com — gescraped 29 Dec 2026 00:50 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 28 Dec 2026 13:46 UTC",
+      "note": "amazon.nl — gescraped 29 Dec 2026 00:50 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 28 Dec 2026 13:46 UTC",
+      "note": "amazon.com.be — gescraped 29 Dec 2026 00:50 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1166,22 +1166,6 @@
           "c": "Algemeen"
         },
         {
-          "n": "Flowen Matrasbeschermer 90 x 200 cm Waterdicht Katoenen Hoeslaken | Microvezelho",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Saeco Pastille AquaClean waterfilter voor koffiemachine met gemalen | Aq",
-          "c": "Algemeen"
-        },
-        {
-          "n": "DeLonghi DLSC002 waterfilter | Wateronthardingsfilter, geschikt voor ECAM-koffie",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
-          "c": "Algemeen"
-        },
-        {
           "n": "Grand Theft Auto VI: the Album (2lp) [Exclusivité Amazon]",
           "c": "Algemeen"
         },
@@ -1199,6 +1183,42 @@
         },
         {
           "n": "Nevermind",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Flowen Matrasbeschermer 90 x 200 cm Waterdicht Katoenen Hoeslaken | Microvezelho",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Saeco Pastille AquaClean waterfilter voor koffiemachine met gemalen | Aq",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DeLonghi DLSC002 waterfilter | Wateronthardingsfilter, geschikt voor ECAM-koffie",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Ontpiller - Pluizenverwijderaar voor Kleding - Zwart en goud (GC026/80) ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Twinkle my Drink® Eetbare glitter voor dranken, gouden glitter voor dranken, coc",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Caffè Borbone koffiepad, composteerbaar, recyclebaar, blauw, 100 dranken, ESE-sy",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Creano® \"Organic Herbal Tea\" Bio Set 27 zakjes 9 verschillende soorten* | Buiten",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Lutti Long Fizz 200 g (1 stuk)",
           "c": "Algemeen"
         },
         {
@@ -1223,26 +1243,6 @@
         },
         {
           "n": "Digitale Roblox-cadeaubon - 800 Robux [exclusief virtueel item inbegrepen] [onli",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Caffè Borbone Café Respresso, blauwe mix – 100 capsules – compatibel met Nespres",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Twinkle my Drink® Eetbare glitter voor dranken, gouden glitter voor dranken, coc",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Caffè Borbone koffiepad, composteerbaar, recyclebaar, blauw, 100 dranken, ESE-sy",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Creano® \"Organic Herbal Tea\" Bio Set 27 zakjes 9 verschillende soorten* | Buiten",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Lutti Long Fizz 200 g (1 stuk)",
           "c": "Algemeen"
         },
         {
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 28 Dec 2026 13:46 UTC",
+      "note": "amazon.de — gescraped 29 Dec 2026 00:50 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1513,16 +1513,204 @@
       ],
       "bestsellers": [
         {
-          "n": "Amazon.de Visa-card(niet beschikbaar in Nederland/België)",
-          "c": "Sport"
+          "n": "2 aanbiedingen vanUSD1083USD1083",
+          "c": "Algemeen"
         },
         {
-          "n": "PayPal Ratenzahlung",
-          "c": "Sport"
+          "n": "7-delige tingieten met tin gieten zoals loodgieten, loodgieten met & lepel & ora",
+          "c": "Algemeen"
         },
         {
-          "n": "Amazon Business Amex-kaart",
-          "c": "Sport"
+          "n": "1 aanbieding voorUSD749USD749",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DeLonghi Ontkalker – SER3018 – 500 ml. | Echt De'Longhi ontkalker, verzorgingsac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD1781USD1781",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Jacobson jersey hoeslaken, katoen, grijs, 90x200 - 100x200 cm",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1071USD1071",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Philips Kalk CA6903 / 22 Aqua Clean-waterfilter voor koffiemachines, dubbel pak,",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 5,40/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2-in-1 raclette-set voor 8 personen met hete stenen plaat met pannetjes en schra",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD4822USD4822",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Maybelline New York Black Mascara voor extreem lange wimpers, wimper sensationel",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 974,76/l)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD2031USD2031",
+          "c": "Algemeen"
+        },
+        {
+          "n": "The Ordinary Niacinamide 10% + zink 1%, 30 ml",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD515USD515",
+          "c": "Algemeen"
+        },
+        {
+          "n": "medicube Zero Pore Blackhead Mud masker voor poriënreiniging | AHA BHA PHA kleim",
+          "c": "Algemeen"
+        },
+        {
+          "n": "20 aanbiedingen vanUSD2170USD2170",
+          "c": "Algemeen"
+        },
+        {
+          "n": "GARNIER Water micellaire Ps400 ml gezichtsmaskers en crèmes (verpakking van 2)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 32,91/l)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Aufhellender und glättender täg",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1233USD1233",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Gritin 19 LED Oplaadbare Boeklamp, Clip-on Leeslamp voor in Bed | Oogvriendelijk",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD1821USD1821",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD3917USD3917",
+          "c": "Algemeen"
+        },
+        {
+          "n": "PHILIPS LED Classic GU10 lamp, 6 stuks | Warmwit ledlicht, reflectorspot, 355 lm",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 1,64/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
+          "c": "Algemeen"
+        },
+        {
+          "n": "2 aanbiedingen vanUSD1928USD1928",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Goffii LED-strip 10 m, RGB Bluetooth App en 44-toetsen Afstandsbediening | Muzie",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD1092USD1092",
+          "c": "Algemeen"
+        },
+        {
+          "n": "86lux Leeslamp boek klem, oplaadbare boeklamp om in bed te lezen | Ultralichte l",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1714USD1714",
+          "c": "Algemeen"
+        },
+        {
+          "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
+          "c": "Algemeen"
+        },
+        {
+          "n": "4 aanbiedingen vanUSD2695USD2695",
+          "c": "Algemeen"
+        },
+        {
+          "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
+          "c": "Algemeen"
+        },
+        {
+          "n": "(USD 4,64/eenheid)",
+          "c": "Algemeen"
+        },
+        {
+          "n": "SINOPHANT Leggings voor dames, hoge taille, legging voor sport | Ondoorzichtige ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD726USD726",
+          "c": "Algemeen"
+        },
+        {
+          "n": "LK Beschermfolie voor Apple Watch Series 12/11/10, 42 mm, 8 stuks | HD helder, a",
+          "c": "Algemeen"
+        },
+        {
+          "n": "3 aanbiedingen vanUSD908USD908",
+          "c": "Algemeen"
+        },
+        {
+          "n": "ROCKBROS Motorbivakmuts, balaclava skimasker voor dames en heren | Winddicht en ",
+          "c": "Algemeen"
+        },
+        {
+          "n": "1 aanbieding voorUSD1049USD1049",
+          "c": "Algemeen"
+        },
+        {
+          "n": "adidas Adilette Aqua Slideslippers, uniseks",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 16,16",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 12,61",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 13,52",
+          "c": "Algemeen"
+        },
+        {
+          "n": "WELT MACHT GESCHICHTE: Alles was du nicht lernen durftest! – Wie Geschichte, Mac",
+          "c": "Algemeen"
+        },
+        {
+          "n": "USD 29,05",
+          "c": "Algemeen"
+        },
+        {
+          "n": "DIE MASSEN BEEINFLUSSEN: Die psychologischen Techniken, mit denen wenige gelernt",
+          "c": "Algemeen"
         }
       ]
     }
