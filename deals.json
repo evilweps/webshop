@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T13:11:40.413537+00:00",
-  "updated_fmt": "29 December 2026 om 13:11",
+  "updated": "2026-12-29T22:30:37.640522+00:00",
+  "updated_fmt": "29 December 2026 om 22:30",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 29 Dec 2026 13:11 UTC",
+      "note": "bol.com — gescraped 29 Dec 2026 22:30 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 29 Dec 2026 13:11 UTC",
+      "note": "amazon.nl — gescraped 29 Dec 2026 22:30 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -783,27 +783,19 @@
           "c": "Algemeen"
         },
         {
-          "n": "Xbox Wireless Controller Robot White",
+          "n": "Omdenken scheurkalender 2027",
           "c": "Algemeen"
         },
         {
-          "n": "Nintendo Switch 2 Pro Controller",
+          "n": "Dictionary Of Color Combinations - Volume 2",
           "c": "Algemeen"
         },
         {
-          "n": "DualSense Wireless Controller - White (PS5)",
+          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
           "c": "Algemeen"
         },
         {
-          "n": "amFilm OneTouch Glass Screen Protector voor Nintendo Switch 2 Model 2025 | 2 Stu",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Nintendo Switch 2 Joy-Con Set (Lichtblauw/Lichtrood)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Nintendo Switch 2 Micro SD Kaart, SanDisk",
+          "n": "Harry Potter - Children's collection: The Complete Collection: The perfect Chris",
           "c": "Algemeen"
         },
         {
@@ -869,6 +861,14 @@
         {
           "n": "CANSHN Magnetische Schokbestendige hoes voor iPhone 18 Pro, Wijnrood | Volledige",
           "c": "Elektronica"
+        },
+        {
+          "n": "Apple AirPods Pro 3 Draadloze oortjes, Actieve Ruisonderdrukking, Hartslagmeting",
+          "c": "Elektronica"
+        },
+        {
+          "n": "SANDISK HIGH Endurance microSD kaart 128 GB + Adapter | UHS-I, V30, 4K UHD, U3, ",
+          "c": "Elektronica"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 29 Dec 2026 13:11 UTC",
+      "note": "amazon.com.be — gescraped 29 Dec 2026 22:30 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1246,84 +1246,84 @@
           "c": "Elektronica"
         },
         {
-          "n": "Flintronic Fitnessaccessoires voor dames, heren, kinderen",
-          "c": "Sport"
+          "n": "Murdoku l'original: Tome 2, 80 énigmes à élucider à travers les âges",
+          "c": "Boeken"
         },
         {
-          "n": "FLINTRONIC Enkelbanden met D-ringen, uniseks, voor fitness en beentraining",
-          "c": "Sport"
+          "n": "Frigobloc, le calendrier mensuel maxi-aimanté pour se simplifier la vie: Avec 1 ",
+          "c": "Boeken"
         },
         {
-          "n": "LifeStraw Personal Waterfilter voor Wandelen, Kamperen, Blauw, 1 stuk | Noodvoor",
-          "c": "Sport"
+          "n": "A Dictionary of Color Combinations",
+          "c": "Boeken"
         },
         {
-          "n": "Blukar Hoofdlamp, oplaadbaar, 2000 l, superhelder, licht, led | Krachtige hoofdl",
-          "c": "Sport"
+          "n": "Changer l'eau des fleurs: roman",
+          "c": "Boeken"
         },
         {
-          "n": "Garmin HRM 200 - Moniteur de fréquence cardiaque – Taille M–XL | Hr en HR in rea",
-          "c": "Sport"
+          "n": "bloedbroeders",
+          "c": "Boeken"
         },
         {
-          "n": "TRESKO Trainingsmat voor fitness, yoga, pilates en gymnastiek, afmetingen 185 x ",
-          "c": "Sport"
+          "n": "Harry Potter à l'école des sorciers: Graphisme et illustrations de MinaLima",
+          "c": "Boeken"
         },
         {
-          "n": "bemaxx Fitnessmat, vloerbescherming, sportschool, schuimtegels | Puzzelmat Yoga ",
-          "c": "Sport"
+          "n": "Le passeur",
+          "c": "Boeken"
         },
         {
-          "n": "Intex - Elektrische luchtpomp, 230 V",
-          "c": "Sport"
+          "n": "500 airfryer gerechten: heerlijke veelzijdige recepten voor elk moment van de da",
+          "c": "Boeken"
         },
         {
-          "n": "Speedo Biofuse 2.0 Zwembril, uniseks, 1 stuk",
-          "c": "Sport"
+          "n": "Le jour où Rose a disparu: Le roman bestseller de Julien Sandrel enfin en poche ",
+          "c": "Boeken"
         },
         {
-          "n": "Blukar Oplaadbare hoofdlamp, 2000 lm, zeer krachtige hoofdlamp | 10 verlichtings",
-          "c": "Sport"
+          "n": "Murdle: Volume 1, 100 mystères pour tous les niveaux à résoudre: 31575",
+          "c": "Boeken"
         },
         {
-          "n": "UNBON Led-hoofdlamp, ultrakrachtig, oplaadbaar, USB C, met bewegingsmelder en ma",
-          "c": "Sport"
+          "n": "LÂCHER PRISE: Arrêter de trop penser, briser les spirales négatives et retrouver",
+          "c": "Boeken"
         },
         {
-          "n": "GRIFEMA GA1201-12 Fietsslot met sleutel voor fiets, motorfiets, scooter, 120 cm,",
-          "c": "Sport"
+          "n": "Ma petite maison cocooning: 5 scènes à créer avec 800 mini stickers. Avec une pi",
+          "c": "Boeken"
         },
         {
-          "n": "Traxenta 5 stuks reddingsdekens, goud/zilver, 160 x 210 cm | Scheurbestendig, wa",
-          "c": "Sport"
+          "n": "300 recettes pour tout cuisiner au airfryer: 39685",
+          "c": "Boeken"
         },
         {
-          "n": "Gritin Bande Élastique Fitness, 5 Bandes de Résistance Élastique en Latex | Équi",
-          "c": "Sport"
+          "n": "INFLUENCER LES MASSES: Les techniques psychologiques grâce auxquelles quelques p",
+          "c": "Boeken"
         },
         {
-          "n": "Blukar Oplaadbare LED-hoofdlamp, 8000 lm Zoombaar, 3 Lichten 5 Modi | 4400 mAh, ",
-          "c": "Sport"
+          "n": "Les 5 blessures qui empêchent d'être soi-même: Rejet, abandon, humiliation, trah",
+          "c": "Boeken"
         },
         {
-          "n": "Garmin HRM-600, moniteur de fréquence cardiaque haut de gamme, VFC, dynamiques d",
-          "c": "Sport"
+          "n": "Les grands classiques: Atelier coloriages mystères",
+          "c": "Boeken"
         },
         {
-          "n": "Amazon Basics",
-          "c": "Sport"
+          "n": "Red Rising 1: Red Rising Series 1",
+          "c": "Boeken"
         },
         {
-          "n": "Blukar Led-zaklamp, zeer krachtig, superhelder, 5 modi en zoombaar | Led-zaklamp",
-          "c": "Sport"
+          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
+          "c": "Boeken"
         },
         {
-          "n": "Oplaadbare handwarmer, 2-in-1 herbruikbare handwarmer, herbruikbare elektrische ",
-          "c": "Sport"
+          "n": "Très grands classiques: Tome 2, Colorie les chiffres et découvre l'image",
+          "c": "Boeken"
         },
         {
-          "n": "Beurer PO 45 pulsoximeter, meting van de zuurstofverzadiging (spoco2), hartslag ",
-          "c": "Sport"
+          "n": "Dungeon Crawler Carl: Tome 1",
+          "c": "Boeken"
         }
       ]
     },
@@ -1334,7 +1334,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 29 Dec 2026 13:11 UTC",
+      "note": "amazon.de — gescraped 29 Dec 2026 22:30 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1513,16 +1513,128 @@
       ],
       "bestsellers": [
         {
+          "n": "Maybelline New York Black Mascara voor extreem lange wimpers, wimper sensationel",
+          "c": "Beauty"
+        },
+        {
+          "n": "The Ordinary Niacinamide 10% + zink 1%, 30 ml",
+          "c": "Beauty"
+        },
+        {
+          "n": "medicube Zero Pore Blackhead Mud masker voor poriënreiniging | AHA BHA PHA kleim",
+          "c": "Beauty"
+        },
+        {
+          "n": "Jean & Len Handzeep, rozemarijn en gember, zonder parabenen, 250 ml | Reinigt be",
+          "c": "Beauty"
+        },
+        {
+          "n": "CeraVe Poridiepe reinigende wasgel voor het gezicht tegen puistjes, 236 ml | Voo",
+          "c": "Beauty"
+        },
+        {
+          "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Aufhellender und glättender täg",
+          "c": "Beauty"
+        },
+        {
+          "n": "BIONOBLE Rozemarijnolie haar bio - haarolie groei, hoofdhuid olie | 100% natuurl",
+          "c": "Beauty"
+        },
+        {
+          "n": "medicube Zero Pore Pad 2.0 Exfolierende Toner Pads, 70 stuks, 155 g | Dubbelzijd",
+          "c": "Beauty"
+        },
+        {
+          "n": "BIODANCE Bio-collageen echt diep masker voor poriënbehandeling (4ea) | Collageen",
+          "c": "Beauty"
+        },
+        {
+          "n": "Wavytalk Thermoborstel, ronde borstel, Blowout Boost voor droog haar | Voor blow",
+          "c": "Beauty"
+        },
+        {
+          "n": "by Amazon Sensitive handzeep navulverpakking, 2 x 1000 ml",
+          "c": "Beauty"
+        },
+        {
+          "n": "La Roche-Posay Cicaplast Baume B5+ Herstellende Kalmerende Balsem, 100 ml | Hers",
+          "c": "Beauty"
+        },
+        {
+          "n": "KIKO Milano 3D Hydra Lipgloss 17 | Vochtinbrengend, 3D-volumeffect, niet plakker",
+          "c": "Beauty"
+        },
+        {
+          "n": "REVLON PROFESSIONAL Equave Hydro Instant Detangling Conditioner 500 ml | Leave-i",
+          "c": "Beauty"
+        },
+        {
+          "n": "Ninabella Haarborstel zonder trekken, ontwarringsborstel, ontwarringsborstel en ",
+          "c": "Beauty"
+        },
+        {
+          "n": "Mixa Urea Cica Repair Crème voor droge, ruwe en oneffen huid, 400 ml | Met 10% u",
+          "c": "Beauty"
+        },
+        {
+          "n": "M. Asam Magic Finish Make-Up Mousse Classic 02 Light to Medium, 30 ml | 4-in-1 p",
+          "c": "Beauty"
+        },
+        {
+          "n": "by Amazon wattenstaafjes, 100% katoen, 200 stuks",
+          "c": "Beauty"
+        },
+        {
+          "n": "Pocvaim Bedazzler Set van 56 kleuren, 45.000 stuks, 3 mm, hars | Bedazzling Kit ",
+          "c": "Beauty"
+        },
+        {
+          "n": "d'alba Piedmont Italiaanse witte truffel First Spray Serum (100 ml) | Hydrateren",
+          "c": "Beauty"
+        },
+        {
+          "n": "Rexona Maximum Protection Anti Transpirant Deo Creme Clean Scent 45 ml | Deodora",
+          "c": "Beauty"
+        },
+        {
+          "n": "UNA GELLA Korte amandelnageltips, 504 stuks | Short Almond Soft Gel Tips voor ge",
+          "c": "Beauty"
+        },
+        {
+          "n": "Wella Professionals KOLESTON PERFECT Pure Naturals - 6/0 donkerblond (60ml) | Pe",
+          "c": "Beauty"
+        },
+        {
+          "n": "Kérastase Genesis Serum ml | Anti-Chute Fortifiant für geschwächtes Haar",
+          "c": "Beauty"
+        },
+        {
+          "n": "DOONAILS® Press On Nails - Mon Cheri Square Extra Short 30-delige set | Soft Gel",
+          "c": "Beauty"
+        },
+        {
+          "n": "CeraVe Feuchtigkeitslotion für trockene Haut, Körper & Gesicht | Leichte Lotion ",
+          "c": "Beauty"
+        },
+        {
+          "n": "GARNIER Water micellaire Ps400 ml gezichtsmaskers en crèmes (verpakking van 2)",
+          "c": "Beauty"
+        },
+        {
+          "n": "Tangle Teezer Wet Detangler Haarborstel met buigzame borstelharen en handige gre",
+          "c": "Beauty"
+        },
+        {
           "n": "Amazon.de Visa-card(niet beschikbaar in Nederland/België)",
-          "c": "Huis & Tuin"
+          "c": "Beauty"
         },
         {
           "n": "PayPal Ratenzahlung",
-          "c": "Huis & Tuin"
+          "c": "Beauty"
         },
         {
           "n": "Amazon Business Amex-kaart",
-          "c": "Huis & Tuin"
+          "c": "Beauty"
         }
       ]
     }
