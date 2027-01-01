@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T13:17:17.130259+00:00",
-  "updated_fmt": "1 January 2027 om 13:17",
+  "updated": "2027-01-01T22:29:31.403838+00:00",
+  "updated_fmt": "1 January 2027 om 22:29",
   "stores": {
     "bol": {
       "name": "bol.com",
@@ -9,7 +9,7 @@
       "badge": "Live gescraped",
       "badgeBg": "#fde8e8",
       "badgeTxt": "#b91c1c",
-      "note": "bol.com — gescraped 1 Jan 2027 13:17 UTC",
+      "note": "bol.com — gescraped 1 Jan 2027 22:29 UTC",
       "deals": [
         {
           "n": "CHiQ L40FT - Smart TV 40 Inch - Full HD - Google TV - Randloos Metal Design - Do",
@@ -424,7 +424,7 @@
       "badge": "Live data",
       "badgeBg": "#d1fae5",
       "badgeTxt": "#065f46",
-      "note": "amazon.nl — gescraped 1 Jan 2027 13:17 UTC",
+      "note": "amazon.nl — gescraped 1 Jan 2027 22:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.)",
@@ -671,204 +671,88 @@
       ],
       "bestsellers": [
         {
-          "n": "Medicube Zero Pore Blackhead Mud Mask",
-          "c": "Beauty"
+          "n": "Omdenken scheurkalender 2027",
+          "c": "Boeken"
         },
         {
-          "n": "medicube NAD EGF Firming Serum for Face & Neck | Anti-Aging Serum with EGF Pepti",
-          "c": "Beauty"
+          "n": "Harry Potter - Children's collection: The Complete Collection: The perfect Chris",
+          "c": "Boeken"
         },
         {
-          "n": "Medicube Zero Pore Pads 2.0, 70 vellen, HA + BHA poriën- en acne-verzorging | Ge",
-          "c": "Beauty"
+          "n": "INFLUENCING THE MASSES: The Psychological Techniques a Handful of People Use to ",
+          "c": "Boeken"
         },
         {
-          "n": "Maybelline Lash Sensational Sky High Black 7.2ml | Lengte mascara verlengt de wi",
-          "c": "Beauty"
+          "n": "Ik maak mezelf niet meer klein: 100 Herinneringen voor de vrouw die alles gaf en",
+          "c": "Boeken"
         },
         {
-          "n": "Kérastase Genesis, Anti-Chute Fortifiant, Anti-haaruitval haarserum",
-          "c": "Beauty"
+          "n": "Scheurkalender positieve spreuken 2027: Elke dag positieve energie",
+          "c": "Boeken"
         },
         {
-          "n": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Exfoliërende met glycolzuur, ve",
-          "c": "Beauty"
+          "n": "Dungeon Crawler Carl: 1",
+          "c": "Boeken"
         },
         {
-          "n": "Philips OneBlade Original 360 mesjes, geschikt voor alle OneBlade- en Pro-modell",
-          "c": "Beauty"
+          "n": "Coloriages mystères - Pokémon: Colorie les chiffres et découvre l'image",
+          "c": "Boeken"
         },
         {
-          "n": "Neutrogena Hydro Boost Aqua Gel 50 ml | vochtinbrengende gel, vochtinbrengende c",
-          "c": "Beauty"
+          "n": "Dirkjan scheurkalender 2027: versie Centraal Boekhuis",
+          "c": "Boeken"
         },
         {
-          "n": "BUTBU Kunstmatige nepnagels tips,zachte gel volledige dekking nagel tip,heldere ",
-          "c": "Beauty"
+          "n": "Harry Potter and the Philosopher’s Stone (Full-Cast Edition)",
+          "c": "Boeken"
         },
         {
-          "n": "The Ordinary Azelaic Acid Suspension 10%, Azelaïnezuursuspensie, verhelderende f",
-          "c": "Beauty"
+          "n": "Scrap a Day: 365-Day Scrap Collage Challenge",
+          "c": "Boeken"
         },
         {
-          "n": "The Ordinary Niacinamide 10% + Zinc 1%, Verhelderend en egaliserend serum met ni",
-          "c": "Beauty"
+          "n": "A Dictionary of Color Combinations",
+          "c": "Boeken"
         },
         {
-          "n": "UNA GELLA Nageltips, 504 stuks heldere kunstnagels medium amandelvorm voor gel v",
-          "c": "Beauty"
+          "n": "Cozy Cuties: A Cute and Comfy Colouring Book",
+          "c": "Boeken"
         },
         {
-          "n": "Medicube Salmon DNA PDRN Roze Collageen Capsulecrème, Gezichtscrème | Lichtgewic",
-          "c": "Beauty"
+          "n": "Miljuschka Scheurkalender 2027: Wat eten we vandaag?",
+          "c": "Boeken"
         },
         {
-          "n": "KIKO Milano 3D Hydra Lipgloss - Kleur 32 Pearly Natural Rose | Hydraterend | 3D ",
-          "c": "Beauty"
+          "n": "A Court of Forgotten Melody",
+          "c": "Boeken"
         },
         {
-          "n": "medicube PDRN Pink Collagen Volume Multi Balm Stick | Volufiline, PDRN, NAD, Col",
-          "c": "Beauty"
+          "n": "How to Draw Patterns: Easy and Fun Step-by-Step Guide for Unique Creations",
+          "c": "Boeken"
         },
         {
-          "n": "L'Oréal Paris Infaillible 3-second Setting Mist | Fixeermist zorgt voor een lang",
-          "c": "Beauty"
+          "n": "The Ransom Note Sticker Book: Thousands of Vintage Alphabet Stickers for Journal",
+          "c": "Boeken"
         },
         {
-          "n": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-",
-          "c": "Beauty"
+          "n": "A Court of Thorns and Roses Paperback Box Set (5 books): A Court of Thorns and R",
+          "c": "Boeken"
         },
         {
-          "n": "URAQT Knot Shaper, 2 stuks Easy Donut Bun Maker voor haar, French Twist Fold Wra",
-          "c": "Beauty"
+          "n": "Coloriages mystères Disney - Grands classiques Tome 13: Colorie les chiffres et ",
+          "c": "Boeken"
         },
         {
-          "n": "medicube Hypochlorous Acid Body Peel Shot, zachte body exfoliator, 280 ml | Seru",
-          "c": "Beauty"
+          "n": "Coloriages Mystères - Pokémon Tome 2: Colorie les chiffres et découvre l'image",
+          "c": "Boeken"
         },
         {
-          "n": "Olivia Garden Fingerbrush Boar & Nylon Detangling Brush",
-          "c": "Beauty"
+          "n": "Dungeon Crawler Carl: Dungeon Crawler Carl, Book 1",
+          "c": "Boeken"
         },
         {
-          "n": "L'Oréal Paris Infaillible Setting Mist 150ml | Setting mist fixeert de make-up",
-          "c": "Beauty"
-        },
-        {
-          "n": "AOOSA Exfoliërende Netsponzen, Sneldrogende Afrikaanse Netspons | Afrikaanse Bad",
-          "c": "Beauty"
-        },
-        {
-          "n": "Medicube MEDICUBE Deep persoonlijke verzorging - dagelijks keuze (769866) | Lipo",
-          "c": "Beauty"
-        },
-        {
-          "n": "Olaplex N°.7 Bonding Oil™ High Shine & Heat Protectant Hair Oil, 30 mL | Instant",
-          "c": "Beauty"
-        },
-        {
-          "n": "Marcel's Green Soap - Handzeep Navulling Sinaasappel & Jasmijn - Refill - Vegan ",
-          "c": "Beauty"
-        },
-        {
-          "n": "Goliath – CLICKEEZ – 12-pack Serie 3 Bubble Pops | 12 schattige knopjes om drukk",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Outsmarted Ultimate Editie Incl. 10 Superleuke Extra Categorieën | Kinderen, Tie",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "AOOSU Visuele Timer voor Kinderen, Visuele Timer voor Kinderen en Volwassenen me",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO Speed Champions McLaren F1 Team MCL38 racewagen 77251 | Speelgoed 10+ jaar,",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Ultra Pro Kaarthoezen, Penny sleeves, standaard, soft, voor verzamelkaarten zoal",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Quickstop | Familie- & Partyspel | Snel en Hilarisch Woordspel | Perfect Kerstca",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Ultra Pro 3 x 4 Clear Regular, 100 stuks Toploader dikke kaarthoezen hoezen - vo",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO Botanicals Lieve plantjes | speelgoed voor meisjes en jongens vanaf 9 jaar,",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO ONE PIECE De schuilplaats van Dr. Hiriluk 75641 | Speelgoed 9+ jaar, jongen",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Ultra Pro Kaarthoezen, Penny sleeves, standaard, soft, voor verzamelkaarten zoal",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Marineblauwe ballonnen, 60 stuks, babyblauwe ballonnen voor verjaardagen | 12inc",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO City Wissels 60238 | Trein speelgoed 5+ jaar, jongens en meisjes, 4 gebogen",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "TCGUARD Verzamelkaartenalbum voor Maximaal 540 Kaarten, 30 Zijkanten, Verzamelal",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Ultra Pro Kaarthoezen, Penny sleeves, standaard, soft, voor verzamelkaarten zoal",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO Speed Champions The Fast and The Furious Toyota Supra MK4 77260 | Speelgoed",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "ROCKBROS Bivakmuts Herfst Winter Bivakmuts voor Buitensporten Fietsen, Snowboard",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO Botanicals Miniorchidee 10343 | Bouwpakket voor volwassenen, planten uit Bo",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO Editions Lionel Messi – Voetbalhoogtepunten 43011 | Speelgoed 10+ jaar, jon",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Verzamelalbum voor 440 kaarten, 55 pagina's, waterdichte PU-lederen kaartenmap m",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "LEGO Disney Classic Lady en de Vagebond 43324 | Bouwpakket voor volwassenen, pop",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Verzamelkaartenalbum, 20 pagina's, capaciteit 360 kaarten | Pokémon-kaarten, wat",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Vicloon DIY 3D Sticker Scèneboek, 20 scènes, 26 PET-stickervellen | Herbruikbare",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Simba - Super Mario - Yoshi - Nintendo - Pluche - Knuffel - 30cm - Vanaf 0 maand",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "Das Klei Wit 1 Kilo | Ondersteunt DAS leren in de klas, knutselen en creatieve a",
-          "c": "Speelgoed"
-        },
-        {
-          "n": "OFFCUP Nummerballon Zilver, Folieballon Nummer 21, 40 Inch Heliumballonnen Verja",
-          "c": "Speelgoed"
+          "n": "Cozy Friends: A relaxing cosy colouring book, from the bestselling author",
+          "c": "Boeken"
         }
       ]
     },
@@ -879,7 +763,7 @@
       "badge": "Live data",
       "badgeBg": "#fff3cd",
       "badgeTxt": "#92400e",
-      "note": "amazon.com.be — gescraped 1 Jan 2027 13:17 UTC",
+      "note": "amazon.com.be — gescraped 1 Jan 2027 22:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5e gen.) Smart Speaker",
@@ -1334,7 +1218,7 @@
       "badge": "Live data",
       "badgeBg": "#dbeafe",
       "badgeTxt": "#1e40af",
-      "note": "amazon.de — gescraped 1 Jan 2027 13:17 UTC",
+      "note": "amazon.de — gescraped 1 Jan 2027 22:29 UTC",
       "deals": [
         {
           "n": "Echo Dot (5. Gen.)",
@@ -1513,204 +1397,196 @@
       ],
       "bestsellers": [
         {
-          "n": "Maybelline New York Black Mascara voor extreem lange wimpers, wimper sensationel",
-          "c": "Algemeen"
+          "n": "Nonstop Cards Grappig kaartspel met app, stads-landrivier, 2-8 spelers | 2000+ t",
+          "c": "Speelgoed"
         },
         {
-          "n": "(USD 1.019,18/l)",
-          "c": "Algemeen"
+          "n": "TK Gruppe Timo Klingler 250 x knallerbsen - Fun Snaps oudejaarsavond zoals knall",
+          "c": "Speelgoed"
         },
         {
-          "n": "medicube Zero Pore Blackhead Mud masker voor poriënreiniging | AHA BHA PHA kleim",
-          "c": "Algemeen"
+          "n": "ATM Gaming Quickstop Het letterduel, kaartspel voor jongeren en volwassenen, sne",
+          "c": "Speelgoed"
         },
         {
-          "n": "20 aanbiedingen vanUSD2153USD2153",
-          "c": "Algemeen"
+          "n": "Flip 7™ Kaartspel, compact familiespel, mix van geluk en strategie, snel te | Sn",
+          "c": "Speelgoed"
         },
         {
-          "n": "The Ordinary Niacinamide 10% + zink 1%, 30 ml",
-          "c": "Algemeen"
+          "n": "Piucrty 12 stuks cadeautjes voor kinderverjaardag 2022 led pop tubes fidget toys",
+          "c": "Speelgoed"
         },
         {
-          "n": "1 aanbieding voorUSD510USD510",
-          "c": "Algemeen"
+          "n": "PYROHELD 4-delige tafelbommen partyset partypoppers voor oudejaarsavond en feest",
+          "c": "Speelgoed"
         },
         {
-          "n": "4 aanbiedingen vanUSD2015USD2015",
-          "c": "Algemeen"
+          "n": "Pili Pili Kaartspel voor volwassenen, gezelschapsspel voor 2 tot 8 spelers | Win",
+          "c": "Speelgoed"
         },
         {
-          "n": "MERODA Changing Foundation SPF 15 [Light to Medium Skin] – Foundation Color Chan",
-          "c": "Algemeen"
+          "n": "Mattel Games UNO kaartspel, vanaf 7 jaar, 2-10 spelers | Klassiek UNO-kleur- en ",
+          "c": "Speelgoed"
         },
         {
-          "n": "1 aanbieding voorUSD2787USD2787",
-          "c": "Algemeen"
+          "n": "TK Gruppe Timo Klingler Jeugdvuurwerk Hans Stoom Kat F1 2026 Party voor oudejaar",
+          "c": "Speelgoed"
         },
         {
-          "n": "Jean & Len Handzeep, rozemarijn en gember, zonder parabenen, 250 ml | Reinigt be",
-          "c": "Algemeen"
+          "n": "Ravensburger tiptoi De pen - educatief speelgoed vanaf 2 jaar | Leersysteem met ",
+          "c": "Speelgoed"
         },
         {
-          "n": "(USD 12,46/l)",
-          "c": "Algemeen"
+          "n": "LEGO Speed Champions Ferrari SF-24 F1 raceauto 77242 | Speelgoed vanaf 10 jaar, ",
+          "c": "Speelgoed"
         },
         {
-          "n": "Govee RGBIC LED-vloerlamp, Wi-Fi, 1000 lm, dimbaar, zwart, 136 cm | Werkt met Al",
-          "c": "Algemeen"
+          "n": "Knallteufel Fun Snaps voor knallplezier voor oudejaarsavond, 500 stuks, geschikt",
+          "c": "Speelgoed"
         },
         {
-          "n": "8 aanbiedingen vanUSD9088USD9088",
-          "c": "Algemeen"
+          "n": "Ravensburger tiptoi laadstation - laadt accu en audiobestanden op | tiptoi® acce",
+          "c": "Speelgoed"
         },
         {
-          "n": "1 aanbieding voorUSD3886USD3886",
-          "c": "Algemeen"
+          "n": "LEGO Botanicals 11508 Madeliefjes | Speelgoed vanaf 9 jaar, meisjes en jongens, ",
+          "c": "Speelgoed"
         },
         {
-          "n": "PHILIPS LED Classic GU10 lamp, 6 stuks | Warmwit ledlicht, reflectorspot, 355 lm",
-          "c": "Algemeen"
+          "n": "FLAME X BURN 4 tafelbommen voor kinderen en jongeren, partypoppers voor oudejaar",
+          "c": "Speelgoed"
         },
         {
-          "n": "(USD 1,63/eenheid)",
-          "c": "Algemeen"
+          "n": "Ravensburger Roll & Go Puzzelmat voor puzzels met maximaal 1000 stukjes | Puzzel",
+          "c": "Speelgoed"
         },
         {
-          "n": "KSIPZE Ledstrip, 30 m, RGB ledstrip met afstandsbediening, bluetooth-app, dimbaa",
-          "c": "Algemeen"
+          "n": "Ziitty Knicklichten, partyset, 7 leuke kleuren, 100 lichtstaafjes met 100 connec",
+          "c": "Speelgoed"
         },
         {
-          "n": "3 aanbiedingen vanUSD1807USD1807",
-          "c": "Algemeen"
+          "n": "Mattel Games UNO Show 'Em No Mercy kaartspel, 7+, 2-6 spelers | Met extra kaarte",
+          "c": "Speelgoed"
         },
         {
-          "n": "AUVON Nachtlampje stopcontact met bewegingssensor en schemeringssensor 2 | 2200 ",
-          "c": "Algemeen"
+          "n": "Mattel Games Skip-BO, vanaf 7 jaar, 2-6 spelers | Klassiek sequentiekaartspel vo",
+          "c": "Speelgoed"
         },
         {
-          "n": "1 aanbieding voorUSD1536USD1536",
-          "c": "Algemeen"
+          "n": "Amazon.de Visa-card(niet beschikbaar in Nederland/België)",
+          "c": "Speelgoed"
         },
         {
-          "n": "Goffii LED-strip 10 m, RGB Bluetooth App en 44-toetsen Afstandsbediening | Muzie",
-          "c": "Algemeen"
+          "n": "PayPal Ratenzahlung",
+          "c": "Speelgoed"
         },
         {
-          "n": "4 aanbiedingen vanUSD1488USD1488",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Calvin Klein Herren 3er Pack Boxershorts Trunks",
-          "c": "Algemeen"
-        },
-        {
-          "n": "4 aanbiedingen vanUSD2685USD2685",
-          "c": "Algemeen"
-        },
-        {
-          "n": "FM London Set van 3 of 5 T-shirts voor heren, 100% katoen, premium kwaliteit",
-          "c": "Algemeen"
-        },
-        {
-          "n": "(USD 3,26/eenheid)",
-          "c": "Algemeen"
-        },
-        {
-          "n": "SINOPHANT Leggings voor dames, hoge taille, legging voor sport | Ondoorzichtige ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD720USD720",
-          "c": "Algemeen"
-        },
-        {
-          "n": "adidas Adilette Aqua Slideslippers, uniseks",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 16,43",
-          "c": "Algemeen"
-        },
-        {
-          "n": "ROCKBROS Motorbivakmuts, balaclava skimasker voor dames en heren | Winddicht en ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "1 aanbieding voorUSD1488USD1488",
-          "c": "Algemeen"
-        },
-        {
-          "n": "adidas Uniseks gewatteerde crew sokken, 6 paar sokken",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 17,87",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 12,51",
-          "c": "Algemeen"
+          "n": "Amazon Business Amex-kaart",
+          "c": "Speelgoed"
         },
         {
           "n": "WELT MACHT GESCHICHTE: Alles was du nicht lernen durftest! – Wie Geschichte, Mac",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 28,82",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 13,41",
-          "c": "Algemeen"
-        },
-        {
-          "n": "Die Briefeschreiberin: Roman - Der gefeierte Nr.1-Bestseller der New York Times ",
-          "c": "Algemeen"
-        },
-        {
-          "n": "USD 13,91",
-          "c": "Algemeen"
+          "c": "Boeken"
         },
         {
           "n": "Der Lebensfreude-Kalender 2027: Der Original-Wandkalender, der meistgekaufte deu",
-          "c": "Algemeen"
+          "c": "Boeken"
         },
         {
-          "n": "USD 8,57",
-          "c": "Algemeen"
+          "n": "Die Briefeschreiberin: Roman - Der gefeierte Nr.1-Bestseller der New York Times ",
+          "c": "Boeken"
         },
         {
-          "n": "7-delige tingieten met tin gieten zoals loodgieten, loodgieten met & lepel & ora",
-          "c": "Algemeen"
+          "n": "Trötsch Familienkalender Waldfreunde 2027: Wandkalender",
+          "c": "Boeken"
         },
         {
-          "n": "1 aanbieding voorUSD743USD743",
-          "c": "Algemeen"
+          "n": "DIE MASSEN BEEINFLUSSEN: Die psychologischen Techniken, mit denen wenige gelernt",
+          "c": "Boeken"
         },
         {
-          "n": "Oudejaarsdecoratie 2027 set zwart-goud - Happy New Year wimpelslinger, cijferbal",
-          "c": "Algemeen"
+          "n": "Cozy Corner: Malbuch für Erwachsene, Teenager und Kinder (Cozy Spaces Coloring) ",
+          "c": "Boeken"
         },
         {
-          "n": "2 aanbiedingen vanUSD1381USD1381",
-          "c": "Algemeen"
+          "n": "Losungen Deutschland 2027 / Die Losungen 2027: Normalausgabe Deutschland",
+          "c": "Boeken"
         },
         {
-          "n": "2-in-1 raclette-set voor 8 personen met hete stenen plaat met pannetjes en schra",
-          "c": "Algemeen"
+          "n": "Abreißkalender 2027: Coming Home: Impulse für jeden Tag",
+          "c": "Boeken"
         },
         {
-          "n": "1 aanbieding voorUSD7443USD7443",
-          "c": "Algemeen"
+          "n": "Finanzen ab 50: Es ist nicht zu spät: Vermögen sichern, richtig vorsorgen und da",
+          "c": "Boeken"
         },
         {
-          "n": "Philips Kalk CA6903 / 22 Aqua Clean-waterfilter voor koffiemachines, dubbel pak,",
-          "c": "Algemeen"
+          "n": "Der große Sudoku Block Band 1: 380 Sudoku-Rätsel für Erwachsene in 3 Schwierigke",
+          "c": "Boeken"
         },
         {
-          "n": "4 aanbiedingen vanUSD2126USD2126",
-          "c": "Algemeen"
+          "n": "tiptoi® Liederbücher - Rolf Zuckowskis Liederwelt | Interaktives Liederbuch | Ge",
+          "c": "Boeken"
+        },
+        {
+          "n": "Der Nachtzug: Psychothriller | Der Jubiläums-Thriller von Bestseller-Autor Sebas",
+          "c": "Boeken"
+        },
+        {
+          "n": "Afrika: Roman",
+          "c": "Boeken"
+        },
+        {
+          "n": "Ultra-Selbstheilung: Mit Hochfrequenz-Energetik zu ganzheitlicher Gesundheit auf",
+          "c": "Boeken"
+        },
+        {
+          "n": "Losungen Deutschland 2027 / Die Losungen 2027: Grossdruck Softcover",
+          "c": "Boeken"
+        },
+        {
+          "n": "Die verschlossene Tür: Ein fesselnder Psychothriller mit Suchtfaktor",
+          "c": "Boeken"
+        },
+        {
+          "n": "Der Unfall – Kannst du deinen Rettern trauen?: Thriller - Lesespannung zu Weihna",
+          "c": "Boeken"
+        },
+        {
+          "n": "Frag doch mal ... die Maus: Tageskalender 2027 – Mein Kalender für jeden Tag!: T",
+          "c": "Boeken"
+        },
+        {
+          "n": "Rage – Du sollst brennen: »The Mindf*ck Series«: Das Thriller-Phänomen – jetzt a",
+          "c": "Boeken"
+        },
+        {
+          "n": "Mondkalender 2027: Der Abreißkalender für Garten, Gesundheit, Schönheit, Ernähru",
+          "c": "Boeken"
+        },
+        {
+          "n": "Gregs Tagebuch 21 - Ach du dickes Ei!: Großer Lesespaß mit Comic-Roman-Held Greg",
+          "c": "Boeken"
+        },
+        {
+          "n": "Revenge – Du sollst flehen: »The Mindf*ck Series«: Das Thriller-Phänomen – jetzt",
+          "c": "Boeken"
+        },
+        {
+          "n": "Häftling: Ein absolut süchtig machender Psychothriller voller Twists",
+          "c": "Boeken"
+        },
+        {
+          "n": "Pain – Du sollst leiden: »The Mindf*ck Series«: Das Thriller-Phänomen – jetzt au",
+          "c": "Boeken"
+        },
+        {
+          "n": "Eat Better. Feel Better. Endlich entzündungsfrei. Mit 3-Wochen-Reset gegen still",
+          "c": "Boeken"
+        },
+        {
+          "n": "ZETTLER Maandkalender 1M/1S 2027: wandkalender A4 30 x 21 cm, 1 maand per pagina",
+          "c": "Boeken"
         }
       ]
     }
